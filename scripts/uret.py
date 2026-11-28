@@ -749,6 +749,18 @@ def ilgili_mi(metin, hayvan):
     if f" sea {bas} " in f" {metin_kok} " and not hayvan_kok.startswith("sea "):
         return 0
     if f" {hayvan_kok} " in f" {metin_kok} ":
+        # Tam ad geçse de etiket listesi başka hayvanlarla doluysa ve hayvanımız ilk
+        # etiketlerde değilse görüntü başka bir şeyi gösteriyor (ör. "milk fish, ...,
+        # shark, ..., octopus" etiketli balık sürüsü). Pixabay etiketleri önemine göre sıralı.
+        if "," in str(metin):
+            etiketler = [" ".join(_kok(k) for k in re.findall(r"[a-z]+", e))
+                         for e in str(metin).lower().split(",")]
+            etiketler = [e for e in etiketler if e]
+            kendi = set(hayvan_kok.split())
+            baska = any(_kok(b) in kelimeler and _kok(b) not in kendi for b in BASKA_HAYVANLAR)
+            ilk = " ".join(etiketler[:ILK_ETIKET_SAYISI])
+            if baska and f" {bas} " not in f" {ilk} ":
+                return 0
         return 2
     if "," in str(metin):
         # Pixabay etiketleri virgülle ayrılır: tür adı bir etiketin SON kelimesi olmalı
@@ -768,11 +780,17 @@ def ilgili_mi(metin, hayvan):
     return 0
 
 
+ILK_ETIKET_SAYISI = 3   # hayvanın adı başka hayvanlar da etiketliyse ilk bu kadar etikette olmalı
+
 # Gerçek hayvan görüntüsü yerine yapay zekâ/fantastik içerik gelmesin
 YASAK_ETIKETLER = ("ai generated", "ai-generated", "generated", "fantasy", "monster", "creature",
                    "alien", "dragon", "demon", "cartoon", "illustration", "3d", "render",
                    "digital art", "animation", "cgi", "sci-fi", "horror", "kraken",
-                   "x-ray", "xray", "skeleton", "drawing", "sketch")
+                   "x-ray", "xray", "skeleton", "drawing", "sketch",
+                   # Lunapark / süs / sanat: "octopus" adlı lunapark aleti, duvar resmi, kostüm
+                   "fairground", "funfair", "folk festival", "carousel", "amusement", "carnival",
+                   "theme park", "mural", "graffiti", "painting", "costume", "mascot",
+                   "balloon", "inflatable", "parade", "souvenir", "figurine")
 # Yemek / mutfak / süs görüntüleri: "shrimp" etiketli suşi, tavada kızaran karides,
 # tabakta ahtapot ya da çiçek süslemeli yemek gelmesin
 YEMEK_ETIKETLERI = ("food", "dish", "meal", "cooking", "cooked", "fried", "grill", "roast", "boil",
