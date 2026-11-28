@@ -11,7 +11,8 @@ Adımlar:
      Sahne geçişleri cümle sonlarında; ilk sahnede hafif yakınlaşma (zoom).
   3. Altyazı: her Türkçe cümle seslendirilirken seçilen dildeki karşılığı (en/tr)
      alt üçte birde, büyük kalın beyaz yazı + siyah kenarlık. Kanca yazısı
-     (3-5 kelime) ilk cümle boyunca ekranın üstünde.
+     (3-5 kelime) ilk iki cümle boyunca ekranın üstünde; ilk cümle boyunca ortada
+     tek kelimelik dev vurgu ("DEV!") ve isteğe bağlı sarı ok (ilk kare durdurucu).
   4. Ses: scripts/ses.py (müzik, ducking, efektler, -14 LUFS)
   5. Çıktılar: video.mp4, youtube.txt, tiktok.txt, meta.json, altyazi.ass
 
@@ -20,7 +21,7 @@ PEXELS_API_KEY); GitHub Actions'ta Secret'lardan gelir. Kodda ya da repoda
 tutulmaz ve loglara yazılmaz.
 
 Kullanım:
-  python scripts/uret.py --senaryo ornek --ses Ahmet --altyazi-dili en \
+  python scripts/uret.py --senaryo ornek --ses Ahmet --altyazi-dili tr \
       --cikti cikti --calisma calisma
 """
 import argparse
@@ -49,6 +50,20 @@ GORUNTU_SATIRI = {"en": "Footage", "tr": "Görüntüler"}
 KANCA_FONT_BOYUTU = 104
 KANCA_UST_BOSLUK = 300
 KANCA_EN_AZ, KANCA_EN_COK = 2.5, 5.5   # ekranda kalma süresi (sn): ilk 2 cümle boyunca
+# İlk kare "durdurucu" (rakip analizi, 28 Kasım 2026): en çok izlenen hayvan Shorts'larının
+# (ör. @eunoversal, 25 videoda 101 B abone) ilk karesinde tek kelimelik dev bir sıfat
+# ("DEV!", "ÜRKÜTÜCÜ!") ve hayvanı gösteren sarı bir ok var. Shorts/TikTok ilk 2 saniyede
+# kaydırılıp kaydırılmamaya göre dağıtım yapıyor; bu ikisi o 2 saniye için.
+VURGU_FONT_BOYUTU = 190
+VURGU_GENISLIK = 960        # vurgu kelimesi bundan genişse font küçültülür
+VURGU_ALT_KENAR = 1190      # yazının alt kenarı (y); altyazı alanının (y<=1440) üstünde
+VURGU_EN_AZ, VURGU_EN_COK = 1.4, 2.6   # ekranda kalma süresi (sn): ilk cümle boyunca
+# Sarı ok: belirtilen köşeden ekranın ortasına (dikey kırpılmış stok görüntüde hayvanın
+# çoğunlukla durduğu yer) doğru bakar; ucu hayvanın üstüne binmesin diye merkezden önce biter.
+OK_YONLERI = {"sol-ust": (110, 640), "sag-ust": (970, 640),
+              "sol-alt": (110, 1230), "sag-alt": (970, 1230)}
+OK_HEDEF = (540, 900)
+OK_UZUNLUK = 330
 # Kanal logosu (assets/logo.png): sol üstte küçük, yarı saydam filigran. Kanca yazısının
 # (y=300) üstünde, TikTok/Shorts'un en üstteki ikon satırının altında kalır. Videolar başka
 # hesaplarda paylaşıldığında da kanal tanınır.
@@ -229,6 +244,7 @@ def yayin_bilgisi(veri, dil):
         "etiketler": etiketler,
         "sabit_yorum": secim("sabit_yorum"),
         "kanca_yazisi": secim("kanca_yazisi"),
+        "vurgu": secim("vurgu"),
     }
 
 
@@ -394,6 +410,8 @@ ScaledBorderAndShadow: yes
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Ana,{FONT_ADI},{FONT_BOYUTU},&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,{KENARLIK},2,2,{ALTYAZI_SOL},{ALTYAZI_SAG},{ALT_BOSLUK},1
+Style: Vurgu,{FONT_ADI},{VURGU_FONT_BOYUTU},&H00FFFFFF,&H00FFFFFF,&H00000000,&H99000000,-1,0,0,0,100,100,0,0,1,{KENARLIK + 6},5,2,40,40,{YUKSEKLIK - VURGU_ALT_KENAR},1
+Style: Ok,{FONT_ADI},20,&H0000E5FF,&H0000E5FF,&H00000000,&H99000000,0,0,0,0,100,100,0,0,1,9,4,7,0,0,0,1
 Style: Kanca,{FONT_ADI},{KANCA_FONT_BOYUTU},&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,{KENARLIK + 2},3,8,{YAN_BOSLUK - 40},{YAN_BOSLUK - 40},{KANCA_UST_BOSLUK},1
 
 [Events]
@@ -414,6 +432,43 @@ def kanca_satiri(yazi, bit):
     """Ekranın üstündeki kanca yazısı: küçükten büyüyerek gelir, sonunda söner."""
     efekt = r"{\fscx70\fscy70\t(0,180,\fscx108\fscy108)\t(180,300,\fscx100\fscy100)\fad(0,250)}"
     return _dialog(0.0, bit, yazi, "Kanca", efekt)
+
+
+def vurgu_satiri(yazi, bit):
+    """Ekranın ortasının altında tek kelimelik dev vurgu: büyükten çarparak oturur, sonunda söner."""
+    boyut = VURGU_FONT_BOYUTU
+    try:
+        from PIL import ImageFont
+        font = ImageFont.truetype(FONT_DOSYASI, max(1, round(boyut * ASS_OLCEK)))
+        genislik = font.getlength(yazi) + 2 * (KENARLIK + 6)
+        if genislik > VURGU_GENISLIK:
+            boyut = max(90, int(boyut * VURGU_GENISLIK / genislik))
+    except Exception:
+        boyut = min(boyut, int(VURGU_FONT_BOYUTU * 8 / max(8, len(yazi))))
+    efekt = (rf"{{\fs{boyut}\frz3\fscx135\fscy135\t(0,150,\fscx94\fscy94)"
+             rf"\t(150,260,\fscx100\fscy100)\fad(0,220)}}")
+    return _dialog(0.0, bit, yazi, "Vurgu", efekt)
+
+
+def ok_satiri(yon, bit):
+    """Belirtilen köşeden ekranın ortasına bakan sarı ok (ASS vektör çizimi)."""
+    import math
+    bas_x, bas_y = OK_YONLERI[yon]
+    aci = math.atan2(OK_HEDEF[1] - bas_y, OK_HEDEF[0] - bas_x)
+    cos_, sin_ = math.cos(aci), math.sin(aci)
+    # +x yönüne bakan ok; kuyruk x=-L, uç (0,0)
+    L = OK_UZUNLUK
+    yerel = [(0, 0), (-125, -100), (-125, -44), (-L, -44), (-L, 44), (-125, 44), (-125, 100)]
+    uc = (bas_x + L * cos_, bas_y + L * sin_)
+    noktalar = [(uc[0] + x * cos_ - y * sin_, uc[1] + x * sin_ + y * cos_) for x, y in yerel]
+    min_x = min(x for x, _ in noktalar)
+    min_y = min(y for _, y in noktalar)
+    goreli = [(round(x - min_x), round(y - min_y)) for x, y in noktalar]
+    cizim = f"m {goreli[0][0]} {goreli[0][1]} l " + " ".join(f"{x} {y}" for x, y in goreli[1:])
+    # Ok kendi yönünde 45 px geriden gelip yerine oturur (hafif "vuruş")
+    gx, gy = round(min_x - 45 * cos_), round(min_y - 45 * sin_)
+    efekt = rf"{{\an7\move({gx},{gy},{round(min_x)},{round(min_y)},0,180)\fad(80,220)\p1}}"
+    return f"Dialogue: 1,{_ass_zaman(0.0)},{_ass_zaman(bit)},Ok,,0,0,0,,{efekt}{cizim}{{\\p0}}"
 
 
 _FONT = None
@@ -517,9 +572,10 @@ def _zaman_bul(cumle_kelimeleri, oran):
     return cumle_kelimeleri[-1][0]
 
 
-def ceviri_altyazi_yaz(kelimeler, cumleler, ses_suresi, ass_yolu, kanca=""):
+def ceviri_altyazi_yaz(kelimeler, cumleler, ses_suresi, ass_yolu, kanca="", vurgu="", ok=None):
     """Her Türkçe cümle seslendirilirken onun altyazısını (en ya da tr) gösterir.
-    kanca verilirse ilk cümle boyunca ekranın üstünde durur.
+    kanca verilirse ilk iki cümle boyunca ekranın üstünde durur; vurgu (tek kelime) ve
+    ok verilirse ilk cümle boyunca ekranın ortasında görünür (ilk kare durdurucu).
     Altyazı satır sayısını döndürür."""
     # Her cümlenin kelimelerini bul
     for c in cumleler:
@@ -560,6 +616,14 @@ def ceviri_altyazi_yaz(kelimeler, cumleler, ses_suresi, ass_yolu, kanca=""):
         # Kanca yazısı ilk iki cümle (kanca + cevap) boyunca ekranda kalır
         ilk_bit = gecerli[min(1, len(gecerli) - 1)]["kelimeler"][-1][1] + 0.3
         satirlar.insert(0, kanca_satiri(kanca, min(KANCA_EN_COK, max(KANCA_EN_AZ, ilk_bit))))
+    if vurgu or ok:
+        # Vurgu ve ok yalnızca ilk cümle boyunca: kanca anı. Altyazı o sırada da görünür;
+        # vurgu altyazı alanının üstünde, ok ise yanlarda durur.
+        vurgu_bit = min(VURGU_EN_COK, max(VURGU_EN_AZ, gecerli[0]["kelimeler"][-1][1] + 0.15))
+        if vurgu:
+            satirlar.insert(0, vurgu_satiri(vurgu, vurgu_bit))
+        if ok in OK_YONLERI:
+            satirlar.insert(0, ok_satiri(ok, vurgu_bit))
     Path(ass_yolu).write_text(_ass_basligi() + "\n".join(satirlar) + "\n", encoding="utf-8")
     return altyazi_sayisi
 
@@ -1038,9 +1102,16 @@ def uret(args):
     # 2. Altyazı + kanca yazısı
     kelimeler = kelimeleri_cikar(metin, sinirlar)
     ass = calisma / "altyazi.ass"
-    kanca = buyuk_harf(yayin_bilgisi(veri, dil)["kanca_yazisi"], dil)
-    altyazi_sayisi = ceviri_altyazi_yaz(kelimeler, cumleler, ses_suresi, ass, kanca)
-    print(f"Altyazı: {altyazi_sayisi} satır ({dil}), kanca yazısı: {kanca or '-'}")
+    bilgi = yayin_bilgisi(veri, dil)
+    kanca = buyuk_harf(bilgi["kanca_yazisi"], dil)
+    vurgu = buyuk_harf(bilgi["vurgu"], dil)
+    ok = str(veri.get("ok") or "").strip().lower() or None
+    if ok and ok not in OK_YONLERI:
+        uyari(f"'ok' geçersiz ({ok}); ok çizilmiyor. Geçerli: {', '.join(OK_YONLERI)}")
+        ok = None
+    altyazi_sayisi = ceviri_altyazi_yaz(kelimeler, cumleler, ses_suresi, ass, kanca, vurgu, ok)
+    print(f"Altyazı: {altyazi_sayisi} satır ({dil}), kanca yazısı: {kanca or '-'}, "
+          f"vurgu: {vurgu or '-'}, ok: {ok or '-'}")
 
     # 3. Sahne sınırları (cümle sonlarında)
     sinir = sahne_sinirlari(len(veri["bolumler"]), cumleler, toplam_sure)
@@ -1057,9 +1128,13 @@ def uret(args):
     hayvan = hayvan_adi(veri)
     print(f"Görseller: yalnızca etiketinde '{hayvan.split()[-1] if hayvan else '-'}' geçenler "
           f"(hayvan: {hayvan or '-'})")
+    # Geri sayım / karşılaştırma videolarında bölümün kendi hayvanı olabilir ("hayvan" alanı)
+    bolum_hayvani = [" ".join(str(b.get("hayvan") or "").lower().split()) or hayvan
+                     for b in veri["bolumler"]]
     bulunanlar = []
     for i, b in enumerate(veri["bolumler"]):
-        tur, kaynak, kaynak_adi = medya_bul_indir(kaynaklar, b["arama"], calisma, i, kullanilan, hayvan)
+        tur, kaynak, kaynak_adi = medya_bul_indir(kaynaklar, b["arama"], calisma, i, kullanilan,
+                                                  bolum_hayvani[i])
         bulunanlar.append((tur, kaynak, kaynak_adi))
     # Görsel bulunamayan bölüm, bu videonun başka bir bölümünde bulunan görüntünün
     # farklı bir anını kullanır (ilgisiz görüntü ya da düz arka plan yerine).
@@ -1068,7 +1143,8 @@ def uret(args):
     if kaynaklar and not iyi:
         # Hayvanın gerçek görüntüsü KESİNLİKLE yoksa: gerçekçi 3D / yapay zekâ görüntüsü
         uyari(f"'{hayvan}' için gerçek görüntü bulunamadı; gerçekçi 3D/AI görüntü aranıyor")
-        bulunanlar = [medya_bul_indir(kaynaklar, b["arama"], calisma, i, kullanilan, hayvan, yapay=True)
+        bulunanlar = [medya_bul_indir(kaynaklar, b["arama"], calisma, i, kullanilan, bolum_hayvani[i],
+                                      yapay=True)
                       for i, b in enumerate(veri["bolumler"])]
         iyi = [x for x in bulunanlar if x[0] != "arka_plan"]
         yapay_kullanildi = bool(iyi)
@@ -1081,8 +1157,12 @@ def uret(args):
         sure = max(0.5, sinir[i + 1] - sinir[i])
         tur, kaynak, kaynak_adi = bulunanlar[i]
         baslangic = 0.0
-        if tur == "arka_plan" and iyi:
-            tur, kaynak, kaynak_adi = iyi[i % len(iyi)]
+        # Yedek görüntü yalnızca aynı hayvanı gösteren bölümlerden alınır (geri sayımda
+        # başka hayvanın görüntüsü yanlış bilgi olur)
+        ayni = [x for j, x in enumerate(bulunanlar)
+                if x[0] != "arka_plan" and bolum_hayvani[j] == bolum_hayvani[i]]
+        if tur == "arka_plan" and ayni:
+            tur, kaynak, kaynak_adi = ayni[i % len(ayni)]
             baslangic = 2.5 + 3.1 * i
             uyari(f"{i + 1}. bölüm ('{b['arama']}') için ayrı görüntü bulunamadı; "
                   f"aynı hayvanın başka bir görüntüsü kullanılıyor")
@@ -1153,7 +1233,8 @@ def uret(args):
         "test": bool(veri.get("test")), "mood": mood, "altyazi_dili": dil, "ses": args.ses,
         "ses_suresi": round(ses_suresi, 2), "video_suresi": round(sure_olc(video), 2),
         "cumle_sayisi": len(cumleler), "altyazi_sayisi": altyazi_sayisi,
-        "kanca_yazisi": kanca, "goruntu_kaynaklari": kullanilan_kaynaklar,
+        "kanca_yazisi": kanca, "vurgu": vurgu, "ok": ok, "format": veri.get("format"),
+        "goruntu_kaynaklari": kullanilan_kaynaklar,
         "gercek_goruntu": len(iyi), "bolum_sayisi": len(veri["bolumler"]),
         "yapay_goruntu": yapay_kullanildi, "secilen_gorseller": SECILENLER,
         "goruntu_kaynagi_var": bool(kaynaklar),
@@ -1186,7 +1267,7 @@ def main():
                     help="Ahmet (erkek, varsayılan) ya da Emel (kadın)")
     ap.add_argument("--hiz", default=ANLATICI_HIZ, help="edge-tts hızı (varsayılan -3%%)")
     ap.add_argument("--ton", default=ANLATICI_TON, help="edge-tts tonu (varsayılan -6Hz)")
-    ap.add_argument("--altyazi-dili", type=dil_adi, default="en", help="en (varsayılan) ya da tr")
+    ap.add_argument("--altyazi-dili", type=dil_adi, default="tr", help="tr (varsayılan) ya da en")
     ap.add_argument("--muzik-klasoru", default="assets/muzik")
     ap.add_argument("--cikti", default="cikti")
     ap.add_argument("--calisma", default="calisma")

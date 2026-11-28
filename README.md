@@ -9,8 +9,8 @@ Her gün 2 video: deniz ve vahşi doğa hayvanları hakkında az bilinen, şaş�
 09:00  Claude (zamanlanmış görev) konular.txt'den 2 konu alır, senaryoları yazar,
        bilgileri iki kez kontrol eder ve main'e commit eder
   ↓    senaryolar/ klasörüne yeni dosya gelir
-       GitHub Actions videoyu üretir: Türkçe belgesel anlatıcısı sesi (Ahmet), İngilizce altyazı,
-       kanca yazısı, Pixabay görüntüleri, mood'a göre müzik ve efektler, -14 LUFS
+       GitHub Actions videoyu üretir: Türkçe belgesel anlatıcısı sesi (Ahmet), Türkçe altyazı,
+       kanca yazısı, ilk karede dev vurgu kelimesi + sarı ok, Pixabay görüntüleri, mood'a göre müzik ve efektler, -14 LUFS
   ↓    Kalite kontrolü: süre 24-45 sn, ses seviyesi, siyah kare, altyazı
   ↓    Geçerse: Release + kare özeti (kareler.jpg); Claude kareleri gözle kontrol eder,
        uygunsa "Videoyu Onayla" ile Buffer'da sıradaki boş saate konur (Pzt-Per 12:30/21:30, Cuma 17:30/21:30,
@@ -92,6 +92,19 @@ Kurulum adımları PR açıklamasında; kapatmak için aşağıdaki **Acil durdu
 
 Elle çalıştırmada senaryo adı büyük/küçük harften ve `.json` uzantısından etkilenmez
 (`ORNEK`, `ornek.json` da olur). `ornek.json` bir test senaryosudur, hiçbir zaman paylaşılmaz.
+
+### 📊 Haftada 5 dakika: hangi video neden tuttu?
+
+Otomasyon bu iki sayıyı okuyamıyor (YouTube bunları yalnızca kanal sahibine gösteriyor);
+pazar özetine bakarken sen bak ve sonucu Claude'a yaz:
+
+1. **YouTube Studio** uygulaması → **İçerik** → **Shorts** → videoya dokun → **Analiz**.
+2. **"İzlemeyi seçenler" / "Viewed vs swiped away"**: **%70'in altındaysa** ilk kare ya da
+   kanca zayıf (vurgu kelimesini, oku ya da ilk sahneyi değiştir).
+3. **Ortalama izlenme yüzdesi**: oran yüksek ama izlenme **%60'ın altındaysa** videonun
+   ortası sıkıcı (daha kısa cümle, daha erken şok bilgi).
+4. En iyi 3 videonun **formatını** (`karsilasma`, `olcek`, `geri_sayim`...) Claude'a söyle;
+   o hafta o formata ağırlık verilir. Hiç tutmayan formatı 2 hafta dinlendir.
 
 ---
 

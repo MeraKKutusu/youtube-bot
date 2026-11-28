@@ -13,6 +13,10 @@ import unicodedata
 from pathlib import Path
 
 MOODLAR = ("tense", "mysterious", "fun", "epic")
+# Video formatları (CLAUDE.md → "Formatlar"). Art arda aynı format kullanılmaz.
+FORMATLAR = ("karsilasma", "olcek", "geri_sayim", "tuhaf_yasam", "tek_bilgi")
+OK_YONLERI = ("sol-ust", "sag-ust", "sol-alt", "sag-alt")
+VURGU_EN_FAZLA = 12            # vurgu kelimesi en fazla bu kadar harf
 DILLER = ("en", "tr")
 KAPANISLAR_TR = (
     "Takip et, yarın daha şaşırtıcısı var.",
@@ -155,13 +159,41 @@ def kontrol(veri, dosya_adi=""):
                     if not re.fullmatch(r"#[^\s#]+", str(h)):
                         hatalar.append(f"geçersiz hashtag: {h!r}")
 
+    # İlk kare durdurucu: tek kelimelik vurgu + isteğe bağlı sarı ok
+    vurgu = veri.get("vurgu")
+    if vurgu is None:
+        uyarilar.append("'vurgu' yok: ilk karede tek kelimelik dev yazı (ör. \"DEV!\") kaydırmayı azaltır")
+    elif not isinstance(vurgu, dict):
+        hatalar.append("'vurgu' en ve tr içeren bir nesne olmalı")
+    else:
+        for dil in DILLER:
+            yazi = str(vurgu.get(dil, "")).strip()
+            harf = re.sub(r"[^\w]", "", yazi)
+            if not yazi:
+                hatalar.append(f"'vurgu.{dil}' boş")
+            elif len(yazi.split()) != 1 or not 2 <= len(harf) <= VURGU_EN_FAZLA:
+                hatalar.append(f"'vurgu.{dil}' tek kelime ve en fazla {VURGU_EN_FAZLA} harf olmalı: {yazi!r}")
+    ok = veri.get("ok")
+    if ok is not None and str(ok).lower() not in OK_YONLERI:
+        hatalar.append(f"'ok' şunlardan biri olmalı: {', '.join(OK_YONLERI)}")
+    fmt = veri.get("format")
+    if fmt is None:
+        uyarilar.append(f"'format' yok ({', '.join(FORMATLAR)})")
+    elif fmt not in FORMATLAR:
+        hatalar.append(f"'format' şunlardan biri olmalı: {', '.join(FORMATLAR)}")
+    elif fmt == "geri_sayim":
+        kendi = [b for b in bolumler if str(b.get("hayvan", "")).strip()]
+        if len(kendi) < 3:
+            hatalar.append("geri_sayim formatında en az 3 bölümün kendi 'hayvan' alanı olmalı")
+
     hayvan = " ".join(str(veri.get("hayvan", "")).lower().split())
     if not hayvan:
         uyarilar.append("'hayvan' alanı yok (ör. \"greenland shark\"); görseller aramalardan tahmin edilir")
     else:
-        bas = hayvan.split()[-1]
-        kok = bas[:-1] if bas.endswith("s") and not bas.endswith(("ss", "us")) else bas
         for i, b in enumerate(bolumler, 1):
+            # Bölümün kendi hayvanı varsa (geri sayım, karşılaştırma) arama onu içermeli
+            bas = (" ".join(str(b.get("hayvan") or "").lower().split()) or hayvan).split()[-1]
+            kok = bas[:-1] if bas.endswith("s") and not bas.endswith(("ss", "us")) else bas
             if kok not in str(b.get("arama", "")).lower():
                 hatalar.append(f"{i}. bölümün 'arama'sında hayvanın adı ('{bas}') yok: {b.get('arama')!r}")
 

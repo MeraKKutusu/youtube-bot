@@ -3,7 +3,13 @@
   "test": true,
   "konu": "Octopus has three hearts and blue blood",
   "hayvan": "octopus",
+  "format": "tuhaf_yasam",
   "mood": "mysterious",
+  "vurgu": {
+    "en": "ALIEN!",
+    "tr": "UZAYLI!"
+  },
+  "ok": "sag-ust",
   "kanca_yazisi": {
     "en": "3 hearts, blue blood",
     "tr": "3 kalp, mavi kan"
@@ -14,25 +20,23 @@
   },
   "yayin": {
     "en": {
-      "baslik": "This Animal Has 3 Hearts and Blue Blood 🐙",
+      "baslik": "Octopus: 3 Hearts and Blue Blood 🐙",
       "aciklama": "Octopuses have three hearts, copper-based blue blood and arms that can taste what they touch.",
       "hashtagler": [
         "#shorts",
         "#octopus",
         "#animalfacts",
-        "#ocean",
-        "#didyouknow"
+        "#ocean"
       ]
     },
     "tr": {
-      "baslik": "Bu Hayvanın 3 Kalbi ve Mavi Kanı Var 🐙",
+      "baslik": "Ahtapotun 3 kalbi ve mavi kanı var 🐙",
       "aciklama": "Ahtapotların üç kalbi, bakır taşıyan mavi kanı ve dokunduğunu tadabilen kolları var.",
       "hashtagler": [
         "#shorts",
         "#ahtapot",
         "#hayvanlar",
-        "#okyanus",
-        "#bunlarıbiliyormuydun"
+        "#deniz"
       ]
     }
   },
@@ -45,8 +49,8 @@
       "arama": "octopus underwater",
       "cumleler": [
         {
-          "tr": "Bu hayvanın üç kalbi var.",
-          "en": "This animal has three hearts."
+          "tr": "Bu ahtapotun üç kalbi var.",
+          "en": "This octopus has three hearts."
         },
         {
           "tr": "Ve kanı mavi.",
@@ -62,7 +66,7 @@
           "en": "Two hearts pump blood to the gills."
         },
         {
-          "tr": "Üçüncüsü ise tüm vücuda.",
+          "tr": "Üçüncüsü tüm vücuda.",
           "en": "The third, to the whole body."
         },
         {
@@ -70,7 +74,7 @@
           "en": "But there's a catch."
         },
         {
-          "tr": "Ahtapot yüzerken bu kalp durur.",
+          "tr": "Yüzerken bu kalp durur.",
           "en": "When it swims, that heart stops."
         }
       ]
@@ -80,11 +84,7 @@
       "cumleler": [
         {
           "tr": "Kanı mavidir, çünkü demir yerine bakır taşır.",
-          "en": "Its blood is blue because it carries copper, not iron."
-        },
-        {
-          "tr": "Soğuk sularda bu bir avantaj.",
-          "en": "In cold water, that's an advantage."
+          "en": "Its blood carries copper, not iron."
         }
       ]
     },
@@ -93,33 +93,16 @@
       "gerilim": true,
       "cumleler": [
         {
-          "tr": "Asıl şaşırtıcı olan ise kolları.",
-          "en": "But the real shock is its arms."
+          "tr": "Sinir hücrelerinin yaklaşık üçte ikisi kollarında.",
+          "en": "About two thirds of its neurons are in its arms."
         },
         {
-          "tr": "Sinir hücrelerinin yaklaşık üçte ikisi orada.",
-          "en": "About two thirds of its neurons are there."
+          "tr": "Dokunduğu şeyin tadını alır.",
+          "en": "It tastes what it touches."
         },
         {
-          "tr": "Dokundukları şeyin tadını bile alırlar.",
-          "en": "They can even taste what they touch."
-        }
-      ]
-    },
-    {
-      "arama": "octopus coral reef",
-      "cumleler": [
-        {
-          "tr": "Sence hangisi daha tuhaf?",
-          "en": "Which is weirder?"
-        },
-        {
-          "tr": "Üç kalp mi, mavi kan mı?",
-          "en": "Three hearts, or blue blood?"
-        },
-        {
-          "tr": "Takip et, yarın daha şaşırtıcısı var.",
-          "en": "Follow, tomorrow's is even crazier."
+          "tr": "Ve bütün bunları üç kalp…",
+          "en": "And all of it runs on three hearts…"
         }
       ]
     }

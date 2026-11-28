@@ -1,5 +1,5 @@
 # Merak Kutusu: Vahşi Gerçekler — konu listesi
-# Biçim: - [ ] (deniz|kara) Konu
+# Biçim: - [ ] (deniz|kara) Konu  — isteğe bağlı (format: olcek|geri_sayim|...) ipucu
 # Kullanılan konu [x] ile işaretlenir ve sonuna senaryo dosyası yazılır:
 #   - [x] (deniz) Konu -> senaryolar/001-konu.json
 # Günlük görev yukarıdan aşağı sıradaki 2 işaretsiz konuyu alır.
@@ -11,6 +11,11 @@
 - [ ] (deniz) Giant Pacific octopus: world's largest octopus, mother starves guarding eggs (arama ifadesi: "dünyanın en büyük ahtapotu")
 - [ ] (kara) Shoebill: older chick kills its sibling (çatışma; arama ifadesi: "pabuç gagalı leylek")
 - [ ] (kara) Toxoplasma makes rats lose their fear of cats (parazit; hayvan: rat)
+- [ ] (deniz) Giant squid eye is as big as a dinner plate (format: olcek; arama ifadesi: "dev kalamar")
+- [ ] (deniz) Top 3 deadliest venomous sea creatures: stonefish, cone snail, box jellyfish (format: geri_sayim; çatışma)
+- [ ] (kara) Saltwater crocodile: strongest bite ever measured (format: olcek; çatışma; arama ifadesi: "tuzlu su timsahı")
+- [ ] (deniz) Top 3 largest ocean predators: great white shark, orca, sperm whale (format: geri_sayim; çatışma)
+- [ ] (deniz) Blue whale tongue weighs as much as an elephant (format: olcek; arama ifadesi: "mavi balina")
 - [x] (kara) Rhino (trend 2026-11-23; özgün bir şaşırtıcı bilgi seç) -> senaryolar/011-rhino-oxpecker-guard.json
 - [x] (deniz) Male seahorse pregnancy -> senaryolar/012-seahorse-male-pregnancy.json
 - [x] (deniz) Sperm whales sleep vertically -> senaryolar/001-sperm-whale-vertical-sleep.json

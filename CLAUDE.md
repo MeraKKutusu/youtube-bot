@@ -51,6 +51,10 @@ adlı çiçekli ağaç videoya girebiliyor. Bu yüzden hiçbir video gözle bak�
    insan, manzara/çiçek, oyuncak/çizgi film, renkli boş arka plan, alakasız akvaryum.
    Yakın akraba tür kabul edilebilir (tabanca karidesi yerine başka resif karidesi) ama
    konunun hayvanı en az birkaç karede görünmeli.
+   **İlk kare ayrıca:** ilk karede hayvan net görünmeli (en çarpıcı görüntü ilk bölümde).
+   Senaryoda `ok` varsa okun ucu hayvana yakın olmalı; boşluğu (su, gökyüzü) gösteriyorsa
+   `ok`u başka köşeye al ya da sil ve videoyu yeniden üret. Geri sayımda her bölümde o
+   bölümün kendi hayvanı görünmeli.
 3. **Uygunsa:** `Videoyu Onayla` workflow'unu (`onayla.yml`) `etiketler` girdisiyle çalıştır
    (iki video virgülle). Bu, Buffer'da sıradaki boş saate koyar.
 4. **Uygun değilse:** Release'teki `meta.json` → `secilen_gorseller` listesinden kötü
@@ -164,6 +168,55 @@ aramada konuşmayı (transkript), ekrandaki yazıyı ve açıklamayı okur. Bu y
 - AI etiketi açık kalır (`AI_ETIKETI=true`); YouTube açıklamasına göre etiket tek başına
   erişimi düşürmez.
 
+## İlk kare ve formatlar (araştırma, 28 Kasım 2026)
+
+Benzer büyük kanallar az videoyla büyüdü: **@eunoversal** 25 videoda 101 B abone (en iyi
+videolar 694 B, 135 B, 85 B), **@primevalatlas** 26 videoda 41 B abone (izlenmeler 3 B ile
+397 B arasında dalgalı). Ortak nokta konu değil, **ilk saniye**: eunoversal'ın her videosunun
+ilk karesi aynı formülde → devasa/ürkütücü hayvan + boyut karşılaştırması (gemi, insan,
+kule) + sarı ok + tek kelimelik dev sıfat ("TERRIFYING!", "GIGANTIC!", "CREEPIEST!").
+Primeval Atlas yalnızca sinematik görüntüye güveniyor; tutarlı değil. Shorts ve TikTok
+ilk 2 saniyede kaydırılan videonun dağıtımını kesiyor. Bu yüzden:
+
+- **`vurgu` (zorunlu):** ilk cümle boyunca ekranın ortasında dev, beyaz, tek kelime.
+  Ünlemli, duygusal bir sıfat: `DEV!`, `ÖLÜMCÜL!`, `ÜRKÜTÜCÜ!`, `KABUS!`, `KADİM!`,
+  `ÖLÜMSÜZ!`, `ZOMBİ!`, `CANAVAR!`, `İMKANSIZ!`, `TUHAF!`. En fazla 12 harf. Kanca yazısındaki
+  kelimeyi tekrar etme. Son 5 videoda kullanılan kelimeyi kullanma. Doğru olmalı: küçük
+  bir hayvana `DEV!` deme.
+- **`ok` (isteğe bağlı):** `sol-ust` | `sag-ust` | `sol-alt` | `sag-alt`. Seçilen köşeden
+  ekranın ortasına bakan sarı ok. Hayvan genelde ortada olduğu için çoğu videoda `sag-ust`
+  yeterli; görsel kontrolde okun hayvanı gösterdiğini doğrula. Her videoda değil, yaklaşık
+  yarısında kullan (her videoda aynı ok = şablon görüntüsü).
+- **İlk bölümün `arama`sı** en çarpıcı anı istesin: `open mouth`, `teeth`, `closeup`,
+  `attack`, `huge`, `eye` gibi kelimeler hayvan adıyla birlikte (`crocodile open mouth`).
+  Uzak plan, sakin yüzme, manzara ilk sahne olmaz.
+- **Sahte yok:** eunoversal'daki gibi yapay zekâyla üretilmiş "gemiyi yutan köpekbalığı"
+  türü görüntüler kullanılmaz. Ölçek, gerçek ölçümle **sözlü** verilir; görüntü gerçektir.
+
+### Formatlar (`format` alanı, zorunlu)
+
+Aynı format art arda iki videoda kullanılmaz; haftada her formattan en az bir video olsun.
+
+| `format` | Ne | Kanca örneği |
+|---|---|---|
+| `karsilasma` | Av-avcı, savunma, zehir (bkz. Kanal yönü) | "Bir yılan, yanlış kuşu seçti." |
+| `olcek` | Boyut/güç/hız, tanıdık bir şeyle karşılaştırma | "Bu dev kalamarın gözü bir tabak kadar." |
+| `geri_sayim` | 3 hayvan, 3'ten 1'e; en şaşırtıcısı 1 numara | "Okyanusun en ölümcül 3 canlısı." |
+| `tuhaf_yasam` | Parazit, zombileştiren canlı, tuhaf vücut | "Bu parazit balığın dili oluyor." |
+| `tek_bilgi` | Tek soru, tek cevap (Zack D. Films kalıbı) | "Köpekbalıkları neden hiç durmaz?" |
+
+- **`olcek`:** karşılaştırma nesnesi herkesin bildiği bir şey olsun: insan boyu, otobüs,
+  futbol sahası, buzdolabı, ev kedisi, 10 katlı bina. Rakam kaynakta geçmeli; ortalama
+  değeri kullan, en büyük kayıt değilse "en büyükleri" de. Uydurma oran yok.
+- **`geri_sayim`:** 3 bölüm (ya da 3 ana bölüm + kısa giriş), her bölümde **kendi `hayvan`
+  alanı** ve o hayvanın adını içeren `arama`. Üst düzey `hayvan` 1 numaranın hayvanıdır.
+  Her madde 1-2 cümle; "Üç." / "İki." / "Ve bir numara…" geçişleri. 1 numarayı sona sakla,
+  döngü cümlesi 3 numaraya bağlansın. Sayılar ekranda kanca yazısıyla da verilebilir.
+  Görüntüsü bulunamayan hayvanı listeye koyma.
+- Video sayısı **günde 2** kalır, artırma. YouTube'un "özgün olmayan içerik" kuralı
+  (Temmuz 2026) şablonla seri üretilmiş görünen kanalların tamamının gelirini kesebiliyor;
+  format, vurgu kelimesi, ok ve kanca biçimi bu yüzden sürekli değişir.
+
 ## Senaryo kuralları (25-30 sn)
 
 - Seslendirme Türkçe (edge-tts, Ahmet), **belgesel anlatıcısı** tonunda: hafif yavaş (-3%),
@@ -211,7 +264,10 @@ aramada konuşmayı (transkript), ekrandaki yazıyı ve açıklamayı okur. Bu y
   "seri_no": 12,
   "konu": "Mantis shrimp punch",
   "hayvan": "mantis shrimp",
+  "format": "olcek",
   "mood": "epic",
+  "vurgu": { "en": "DEADLY!", "tr": "ÖLÜMCÜL!" },
+  "ok": "sag-ust",
   "kanca_yazisi": { "en": "Fastest punch on Earth", "tr": "Dünyanın en hızlı yumruğu" },
   "sabit_yorum": { "en": "Would you keep one in an aquarium? 👇", "tr": "Akvaryumda besler miydin? 👇" },
   "yayin": {
@@ -225,6 +281,9 @@ aramada konuşmayı (transkript), ekrandaki yazıyı ve açıklamayı okur. Bu y
   ]
 }
 ```
+
+`geri_sayim` formatında her bölüme kendi hayvanı yazılır:
+`{ "hayvan": "box jellyfish", "arama": "box jellyfish ocean", "cumleler": [...] }`.
 
 `"test": true` olan senaryolar (ör. `ornek.json`) üretilir ama Buffer'a gönderilmez.
 
