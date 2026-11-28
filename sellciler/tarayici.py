@@ -267,12 +267,15 @@ def main():
                         + f"\nstop olursa kayıp ≈ kasanın %{p['kayip']:.1f}")
         if p.get("acil") and p.get("acil_t") == son_mum:
             msgs.append("⚠️ İŞLEM KAPAT " + p["coin"] + "USDT.P (" + ("LONG" if p["d"] == 1 else "SHORT") + ")\nacil: " + p["acil"] + "\nHEMEN KAPAT")
-    if msgs:
-        telegram("\n\n".join(msgs) + "\n\n(aynı anda en fazla 2 işlem | SL ve TP emirlerini hemen koy)")
     lb = btcb[-1]; bm = btc[lb["t"]]
     btc_line = f'BTC {fmt(bm["c"])} · EMA200 {"üstü → long açılabilir" if bm["c"] > bm["e200"] else "altı → short açılabilir"} · son mum %{bm["chg"]:+.1f}'
     durum = f"{ok}/{len(coins)} coin tarandı" + (f" · veri yok: {', '.join(yok)}" if yok else "")
     now = dt.datetime.now(TR).strftime("%d.%m.%Y %H:%M")
+    if os.environ.get("TG_TEST") == "true":
+        ozet = "\n".join(("LONG " if p["d"] == 1 else "SHORT ") + p["coin"] + f" | SL {fmt(p['sl'])} | TP {fmt(p['tp'])}" for p in acik) or "açık işlem yok"
+        telegram(f"✅ Sellciler Tarayıcı bağlandı ({now})\n{durum}\n{btc_line}\n\nAÇIK İŞLEMLER:\n{ozet}")
+    if msgs:
+        telegram("\n\n".join(msgs) + "\n\n(aynı anda en fazla 2 işlem | SL ve TP emirlerini hemen koy)")
     os.makedirs("docs", exist_ok=True)
     open("docs/index.html", "w", encoding="utf-8").write(page(acik, son, btc_line, durum, now))
     json.dump(dict(guncelleme=now, acik=acik, son=son), open("docs/data.json", "w"), default=str, ensure_ascii=False)

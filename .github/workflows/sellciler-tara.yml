@@ -3,7 +3,12 @@ name: Sellciler Tarayici
 on:
   schedule:
     - cron: "7 0,4,8,12,16,20 * * *"   # her 4H mum kapanisindan ~7 dk sonra (TR 03,07,11,15,19,23)
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      telegram_test:
+        description: "Telegram'a deneme mesaji gonder"
+        type: boolean
+        default: true
 
 permissions:
   contents: write   # sadece sellciler-sayfa dalina sonuc sayfasini yazar
@@ -26,6 +31,7 @@ jobs:
           KASA: "250"
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
           TG_CHAT: ${{ secrets.TG_CHAT }}
+          TG_TEST: ${{ github.event_name == 'workflow_dispatch' && inputs.telegram_test }}
         run: python tarayici.py
       - name: Sayfayi sellciler-sayfa dalina yaz
         run: |
