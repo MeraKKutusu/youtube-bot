@@ -16,7 +16,12 @@ MOODLAR = ("tense", "mysterious", "fun", "epic")
 # Video formatları (CLAUDE.md → "Formatlar"). Art arda aynı format kullanılmaz.
 FORMATLAR = ("karsilasma", "olcek", "geri_sayim", "tuhaf_yasam", "tek_bilgi")
 OK_YONLERI = ("sol-ust", "sag-ust", "sol-alt", "sag-alt")
-VURGU_EN_FAZLA = 12            # vurgu kelimesi en fazla bu kadar harf
+VURGU_EN_FAZLA = 12
+# Dağıtım sağlamayan genel etiketler (uret.py ile aynı liste)
+YASAK_HASHTAGLER = {"#fyp", "#foryou", "#foryoupage", "#viral", "#keşfet", "#kesfet",
+                    "#keşfetteyiz", "#kesfetteyiz", "#keşfetbeniöneçıkar", "#tiktok",
+                    "#trend", "#trending", "#keşfetedüş", "#youtube", "#shortsvideo",
+                    "#shortsfeed", "#ytshorts", "#subscribe", "#abone", "#aboneol"}            # vurgu kelimesi en fazla bu kadar harf
 DILLER = ("en", "tr")
 KAPANISLAR_TR = (
     "Takip et, yarın daha şaşırtıcısı var.",
@@ -158,6 +163,19 @@ def kontrol(veri, dosya_adi=""):
                 for h in etiketler:
                     if not re.fullmatch(r"#[^\s#]+", str(h)):
                         hatalar.append(f"geçersiz hashtag: {h!r}")
+                    elif str(h).lower() in YASAK_HASHTAGLER:
+                        hatalar.append(f"'{h}' dağıtım sağlamayan genel etiket; konuya özel etiket yaz")
+                konu = [h for h in etiketler if str(h).lower() != "#shorts"]
+                if len(konu) < 3:
+                    hatalar.append(f"'yayin.{dil}.hashtagler' #shorts dışında en az 3 konu etiketi olmalı "
+                                   "(hayvan, konu, kategori)")
+    # Türkçe yayında İngilizce etiket: yabancı izleyici getirir, izlenme oranını düşürür
+    if isinstance(yayin, dict):
+        tr = [str(h) for h in (yayin.get("tr") or {}).get("hashtagler") or []]
+        en = {str(h).lower() for h in (yayin.get("en") or {}).get("hashtagler") or []}
+        for h in tr:
+            if h.lower() in en and h.lower() != "#shorts" and not re.search(r"[çğıöşüÇĞİÖŞÜ]", h):
+                hatalar.append(f"Türkçe hashtag listesinde İngilizce etiket var: {h} (Türkçe yaz ya da çıkar)")
 
     # İlk kare durdurucu: tek kelimelik vurgu + isteğe bağlı sarı ok
     vurgu = veri.get("vurgu")

@@ -35,7 +35,7 @@ import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from senaryo_kontrol import kontrol as senaryo_denetle  # noqa: E402
+from senaryo_kontrol import kontrol as senaryo_denetle, YASAK_HASHTAGLER  # noqa: E402
 from ses import ses_tasarimi, SesHatasi  # noqa: E402
 
 GENISLIK, YUKSEKLIK, FPS = 1080, 1920, 30
@@ -1010,6 +1010,53 @@ def _hashtag_satiri(hashtagler):
     return " ".join(hashtagler)
 
 
+# Hashtag düzeni (araştırma, 28 Kasım 2026):
+# - YouTube açıklamadaki İLK 3 hashtag'i başlığın üstünde tıklanabilir gösterir; o 3 yer
+#   en değerli alan. Eskiden ilki hep #shorts'tu (bilgi taşımayan bir yer). Artık önce
+#   hayvan + konu + geniş kategori, #shorts en sonda. 15'ten fazla hashtag'de YouTube hepsini
+#   yok sayıyor; biz en fazla 5 kullanırız.
+# - TikTok'ta 3-5 hashtag: bir geniş kategori + 2-3 niş/özel. #fyp, #viral gibi etiketler
+#   dağıtım sağlamıyor. Marka etiketi (#merakkutusu) arama getirmediği için yerini geniş bir
+#   Türkçe keşif etiketine bıraktı; kanal adı zaten açıklama satırında yazılı.
+# - Seslendirme Türkçe olduğu için İngilizce hashtag yabancı izleyici getirir, o izleyici
+#   anlamadan kaydırır ve videonun izlenme oranını düşürür. Türkçe yayında İngilizce etiket yok.
+GENIS_ETIKET = {"tr": "#ilginçbilgiler", "en": "#animalfacts"}
+YOUTUBE_EN_FAZLA_HASHTAG = 5
+
+
+def hashtagleri_duzenle(hashtagler, dil, ingilizceler=()):
+    """Senaryonun hashtag'lerini temizler: yasak/genel etiketleri, tekrarları ve (Türkçe
+    yayında) İngilizce sürümde de geçen etiketleri çıkarır. #shorts'u ayırır.
+    (konu_etiketleri, shorts_var) döndürür."""
+    ing = {h.lower() for h in ingilizceler} if dil == "tr" else set()
+    temiz, gorulen = [], set()
+    for h in hashtagler:
+        h = "#" + str(h).strip().lstrip("#").replace(" ", "")
+        k = h.lower()
+        if len(h) < 3 or k in gorulen or k in YASAK_HASHTAGLER or k == "#shorts":
+            gorulen.add(k)
+            continue
+        if k in ing and not re.search(r"[çğıöşüÇĞİÖŞÜ]", h):
+            continue   # İngilizce etiket (ör. #woodfrog) Türkçe yayına girmez
+        gorulen.add(k)
+        temiz.append(h)
+    return temiz
+
+
+def youtube_hashtagleri(konu_etiketleri):
+    """İlk 3 = başlığın üstünde görünenler: hayvan, konu, kategori. #shorts en sonda."""
+    return konu_etiketleri[:YOUTUBE_EN_FAZLA_HASHTAG - 1] + ["#shorts"]
+
+
+def tiktok_hashtagleri(konu_etiketleri, dil):
+    """3-5 etiket: senaryonun konu etiketleri + (yoksa) geniş keşif etiketi."""
+    liste = list(konu_etiketleri)
+    genis = GENIS_ETIKET.get(dil)
+    if genis and genis.lower() not in {h.lower() for h in liste}:
+        liste = liste[:TIKTOK_EN_FAZLA_HASHTAG - 1] + [genis]
+    return liste[:TIKTOK_EN_FAZLA_HASHTAG]
+
+
 def yayin_dosyalari_yaz(veri, dil, kaynak_adlari, cikti):
     """youtube.txt, tiktok.txt yazar; meta için yayın bilgilerini döndürür."""
     y = yayin_bilgisi(veri, dil)
@@ -1023,18 +1070,18 @@ def yayin_dosyalari_yaz(veri, dil, kaynak_adlari, cikti):
             baslik = ekli
     baslik = baslik[:100]
 
-    yt_hashtag = list(y["hashtagler"])
-    if "#shorts" not in [h.lower() for h in yt_hashtag]:
-        yt_hashtag.insert(0, "#shorts")
-    aciklama = f"{seri}\n\n{y['aciklama']}\n\n{_hashtag_satiri(yt_hashtag[:5])}"
+    diger = "en" if dil == "tr" else "tr"
+    konu_etiketleri = hashtagleri_duzenle(y["hashtagler"], dil,
+                                          yayin_bilgisi(veri, diger)["hashtagler"])
+    yt_hashtag = youtube_hashtagleri(konu_etiketleri)
+    aciklama = f"{seri}\n\n{y['aciklama']}\n\n{_hashtag_satiri(yt_hashtag)}"
     if veri.get("_yapay"):
         aciklama += "\n\n" + {"tr": "Bu hayvanın gerçek görüntüsü bulunmadığından görüntüler temsilîdir (3D / yapay zekâ).",
                                "en": "No real footage of this animal was available; visuals are illustrative (3D / AI)."}[dil]
     if kaynak_adlari:
         aciklama += f"\n\n{GORUNTU_SATIRI[dil]}: {', '.join(kaynak_adlari)}"
 
-    tt_hashtag = [h for h in y["hashtagler"] if h.lower() != "#shorts"]
-    tt_hashtag = list(dict.fromkeys(tt_hashtag + ["#merakkutusu"]))[:TIKTOK_EN_FAZLA_HASHTAG]
+    tt_hashtag = tiktok_hashtagleri(konu_etiketleri, dil)
     # TikTok'ta "#16" gibi sayı da hashtag sayılır ve videoyu anlamsız bir etikete bağlar;
     # seri numarası hashtag'siz yazılır.
     tt_seri = (f"{SERI_ADI} · {'Bölüm' if dil == 'tr' else 'Part'} {no}"
@@ -1053,6 +1100,7 @@ def yayin_dosyalari_yaz(veri, dil, kaynak_adlari, cikti):
         f"{tiktok}\n\n{etiket_basligi[3]}\n{y['sabit_yorum']}\n", encoding="utf-8")
     return {"youtube_baslik": baslik, "youtube_aciklama": aciklama, "tiktok_metin": tiktok,
             "sabit_yorum": y["sabit_yorum"], "hashtagler": y["hashtagler"],
+            "youtube_hashtagler": yt_hashtag, "tiktok_hashtagler": tt_hashtag,
             "etiketler": y["etiketler"]}
 
 

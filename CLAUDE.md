@@ -151,9 +151,22 @@ aramada konuşmayı (transkript), ekrandaki yazıyı ve açıklamayı okur. Bu y
   ilk cümlede. `kanca_yazisi.tr` da merak uyandırsın ama boş vaat olmasın.
 - **`yayin.tr.baslik`:** insanların arayacağı ifadeyle başla, hayvanın adı ilk 3 kelimede
   olsun ("Aksolotl kalbini nasıl yeniden yapar?"). En fazla 60 karakter, 0-1 emoji.
-- **`yayin.tr.hashtagler`:** `#shorts` + hayvanın Türkçe adı (`#aksolotl`) + konu
-  (`#hayvanlar`, `#doğa`, `#deniz`, `#belgesel`) + en fazla bir İngilizce tür etiketi.
-  `#fyp`, `#keşfet` gibi genel etiket yok.
+- **`yayin.tr.hashtagler` (4-5 adet, sıra önemli):** YouTube açıklamadaki ilk 3 hashtag'i
+  başlığın üstünde tıklanabilir gösterir; TikTok'ta en iyi sonuç 1 geniş + 2-3 niş etiket.
+  Hashtag dağıtım yapmaz, videoyu doğru kitleye **sınıflandırır**; bu yüzden alakalı ve
+  az sayıda. Sıra:
+  1. **Hayvanın Türkçe adı**, insanların aradığı haliyle, Türkçe karakterle:
+     `#köpekbalığı`, `#ahtapot`, `#aksolotl`; aranan ifade varsa o (`#kanfışkırtankertenkele`).
+  2. **Konuya özel niş:** `#parazit`, `#zehirlihayvanlar`, `#derindeniz`, `#yırtıcıhayvanlar`,
+     `#tuhafhayvanlar`, `#denizcanlıları` (boşluk yok, tek kelime).
+  3. **Geniş kategori:** `#hayvanlar` (kara) ya da `#deniz` / `#okyanus` (deniz).
+  4. *(isteğe bağlı)* `#belgesel`, `#doğa`, `#vahşidoğa`, `#bilgi`; videolar arasında değiştir.
+  - `#shorts` yazılabilir; sistem onu YouTube'da **sona** alır (ilk 3'ü işgal etmesin),
+    TikTok'tan çıkarır. TikTok'a eksikse `#ilginçbilgiler` (geniş Türkçe keşif etiketi) eklenir.
+  - **Yasak (kontrol hata verir):** İngilizce etiket (Türkçe sesli videoya yabancı izleyici
+    getirir, anlamadan kaydırır, izlenme oranı düşer), `#fyp`, `#keşfet`, `#viral`,
+    `#abone` gibi genel etiketler, videoda olmayan konunun etiketi (YouTube'un yanıltıcı
+    meta veri kuralı).
 - **Kalıp tekrarı yok:** YouTube aynı şablonla seri üretilmiş görünen videoların gelirini
   kısıtlıyor. Son 3 senaryoyu oku; aynı geçiş cümlesini ("Asıl şaşırtıcı olan şu.",
   "Ama iş burada bitmiyor.") ve aynı kapanışı art arda kullanma. Kanca biçimini
@@ -242,8 +255,8 @@ Aynı format art arda iki videoda kullanılmaz; haftada her formattan en az bir 
   ekleyebilirsin (alçak uğultu çalar).
 - `sabit_yorum`: izleyiciye soru (en ve tr). Kullanıcı bunu videonun altına sabitler.
 - `yayin.en` ve `yayin.tr`: `baslik` (en fazla 70 karakter, seri numarasını yazma; sistem
-  ekler), `aciklama` (1-2 cümle), `hashtagler` (3-5 adet, ilki `#shorts`).
-  TikTok'a en fazla 5 hashtag gider; sistem sona `#merakkutusu` ekler.
+  ekler), `aciklama` (1-2 cümle), `hashtagler` (3-5 adet; `tr` için yukarıdaki sıra, `en` İngilizce).
+  Sistem YouTube'a en fazla 4 konu etiketi + `#shorts`, TikTok'a en fazla 5 etiket gönderir.
   **Yayın dili Türkçe** (`ALTYAZI_DILI` varsayılanı `tr`): seslendirme Türkçe olduğu için
   izleyicinin gördüğü başlık, açıklama, altyazı ve sabit yorum `tr` alanlarından gelir;
   `tr` alanlarını asıl metin gibi özenle yaz. `en` alanları yedek olarak yine doldurulur.
@@ -272,7 +285,7 @@ Aynı format art arda iki videoda kullanılmaz; haftada her formattan en az bir 
   "sabit_yorum": { "en": "Would you keep one in an aquarium? 👇", "tr": "Akvaryumda besler miydin? 👇" },
   "yayin": {
     "en": { "baslik": "...", "aciklama": "...", "hashtagler": ["#shorts", "#mantisshrimp", "#animalfacts"] },
-    "tr": { "baslik": "...", "aciklama": "...", "hashtagler": ["#shorts", "#mantiskarides", "#hayvanlar", "#deniz"] }
+    "tr": { "baslik": "...", "aciklama": "...", "hashtagler": ["#mantiskarides", "#yırtıcıhayvanlar", "#deniz", "#belgesel"] }
   },
   "kaynaklar": ["https://..."],
   "bolumler": [
