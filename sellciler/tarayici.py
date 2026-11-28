@@ -224,15 +224,24 @@ h1{font-size:18px;margin:4px 0 2px;color:#facc15}.k{color:#94a3b8;font-size:13px
 <div class="x">Fiyatlar Binance spot 4H verisinden; vadeli (.P) fiyat çok yakındır, işleme girmeden TradingView'da kontrol et. Yatırım tavsiyesi değildir.</div>
 </body></html>"""
 
+TG_DURUM = []
+
 def telegram(text):
     tok, chat = os.environ.get("TG_TOKEN", "").strip(), os.environ.get("TG_CHAT", "").strip()
-    if not tok or not chat or not text: return
+    if not tok or not chat:
+        TG_DURUM.append("eksik: " + ("TG_TOKEN " if not tok else "") + ("TG_CHAT" if not chat else ""))
+        return
+    if not text: return
     data = json.dumps(dict(chat_id=chat, text=text[:4000], disable_web_page_preview=True)).encode()
     req = urllib.request.Request(f"https://api.telegram.org/bot{tok}/sendMessage", data=data, headers={"Content-Type": "application/json"})
     try:
         urllib.request.urlopen(req, timeout=20).read()
+        TG_DURUM.append("gonderildi")
+    except urllib.error.HTTPError as e:
+        TG_DURUM.append(f"hata {e.code}: " + e.read().decode(errors="ignore")[:200])
     except Exception as e:
-        print("telegram gonderilemedi:", e, file=sys.stderr)
+        TG_DURUM.append("hata: " + type(e).__name__)
+    print("telegram:", TG_DURUM[-1], file=sys.stderr)
 
 def main():
     coins = open(os.path.join(os.path.dirname(__file__), "coins.txt")).read().split()
@@ -278,7 +287,7 @@ def main():
         telegram("\n\n".join(msgs) + "\n\n(aynı anda en fazla 2 işlem | SL ve TP emirlerini hemen koy)")
     os.makedirs("docs", exist_ok=True)
     open("docs/index.html", "w", encoding="utf-8").write(page(acik, son, btc_line, durum, now))
-    json.dump(dict(guncelleme=now, acik=acik, son=son), open("docs/data.json", "w"), default=str, ensure_ascii=False)
+    json.dump(dict(guncelleme=now, telegram=TG_DURUM, tg_test=os.environ.get("TG_TEST", ""), acik=acik, son=son), open("docs/data.json", "w"), default=str, ensure_ascii=False)
     print(durum, "| acik", len(acik), "| son sinyal", len(son))
 
 if __name__ == "__main__":
