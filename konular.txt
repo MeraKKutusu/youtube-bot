@@ -7,8 +7,8 @@
 
 - [x] (kara) Horned lizard squirts blood from its eyes at coyotes (çatışma; arama ifadesi: "kan fışkırtan kertenkele") -> senaryolar/019-horned-lizard-blood-squirt.json
 - [x] (deniz) Sacculina barnacle turns crabs into zombie caretakers (parazit; hayvan: crab) -> senaryolar/020-sacculina-zombie-crab.json
-- [ ] (kara) Emerald jewel wasp turns a cockroach into a zombie (çatışma; arama ifadesi: "zümrüt yaban arısı")
-- [ ] (deniz) Giant Pacific octopus: world's largest octopus, mother starves guarding eggs (arama ifadesi: "dünyanın en büyük ahtapotu")
+- [x] (kara) Emerald jewel wasp turns a cockroach into a zombie (çatışma; arama ifadesi: "zümrüt yaban arısı") -> senaryolar/021-jewel-wasp-zombie-cockroach.json
+- [x] (deniz) Giant Pacific octopus: world's largest octopus, mother starves guarding eggs (arama ifadesi: "dünyanın en büyük ahtapotu") -> senaryolar/022-giant-pacific-octopus-mother.json
 - [ ] (kara) Shoebill: older chick kills its sibling (çatışma; arama ifadesi: "pabuç gagalı leylek")
 - [ ] (kara) Toxoplasma makes rats lose their fear of cats (parazit; hayvan: rat)
 - [ ] (deniz) Giant squid eye is as big as a dinner plate (format: olcek; arama ifadesi: "dev kalamar")

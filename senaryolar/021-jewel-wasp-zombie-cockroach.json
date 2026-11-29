@@ -1,0 +1,63 @@
+{
+  "seri_no": 21,
+  "konu": "Emerald jewel wasp turns a cockroach into a zombie",
+  "hayvan": "jewel wasp",
+  "format": "karsilasma",
+  "mood": "tense",
+  "vurgu": { "en": "ZOMBIE!", "tr": "ZOMBİ!" },
+  "kanca_yazisi": { "en": "A sting into the brain", "tr": "Beynine iğne batırdı" },
+  "sabit_yorum": { "en": "Would you have bet on the roach? 👇", "tr": "Sence hamamböceği kaçabilir miydi? 👇" },
+  "yayin": {
+    "en": {
+      "baslik": "How the jewel wasp turns a cockroach into a zombie",
+      "aciklama": "The emerald jewel wasp stings a cockroach twice, the second time into its brain, then walks it home by the antenna. A 2018 Vanderbilt study found adult roaches that kicked back escaped 63% of the time.",
+      "hashtagler": ["#jewelwasp", "#parasite", "#animalfacts", "#shorts"]
+    },
+    "tr": {
+      "baslik": "Zümrüt yaban arısı hamamböceğini nasıl zombi yapar?",
+      "aciklama": "Zümrüt yaban arısı hamamböceğini iki kez sokar; ikincisi doğrudan beynine. Sonra onu anteninden çekip yuvasına götürür. Vanderbilt Üniversitesi'nin 2018 çalışmasında tekmeyle karşılık veren yetişkin hamamböceklerinin yüzde 63'ü kurtuldu.",
+      "hashtagler": ["#zümrütyabanarısı", "#parazit", "#hayvanlar", "#belgesel"]
+    }
+  },
+  "kaynaklar": [
+    "https://www.sciencedaily.com/releases/2018/10/181031080610.htm",
+    "https://www.sciencenews.org/article/how-roaches-fight-wasps-turn-their-victims-zombies",
+    "https://www.nationalgeographic.com/science/article/the-wasp-that-walks-cockroaches"
+  ],
+  "bolumler": [
+    {
+      "arama": "emerald cockroach wasp",
+      "gerilim": true,
+      "cumleler": [
+        { "tr": "Bir zümrüt yaban arısı, hamamböceğini seçti.", "en": "An emerald jewel wasp picked a cockroach." },
+        { "tr": "Silahı, bir iğne.", "en": "Its weapon: a stinger." }
+      ]
+    },
+    {
+      "arama": "jewel wasp closeup",
+      "gerilim": true,
+      "cumleler": [
+        { "tr": "Önce göğsüne batırır.", "en": "First, into its chest." },
+        { "tr": "Ön bacakları felç olur.", "en": "The front legs go limp." },
+        { "tr": "Sonra doğrudan beynine.", "en": "Then straight into the brain." }
+      ]
+    },
+    {
+      "hayvan": "cockroach",
+      "arama": "cockroach closeup",
+      "cumleler": [
+        { "tr": "Hamamböceği artık kaçmak istemez.", "en": "Now the roach won't even try to flee." },
+        { "tr": "Arı onu anteninden tasma gibi çekip yuvasına götürür.", "en": "The wasp leads it home by the antenna, like a leash." },
+        { "tr": "Yavrusu onu canlı canlı yer.", "en": "Its larva eats the roach alive." }
+      ]
+    },
+    {
+      "hayvan": "cockroach",
+      "arama": "cockroach",
+      "cumleler": [
+        { "tr": "Ama 2018'de Vanderbilt Üniversitesi şunu gördü.", "en": "But in 2018, Vanderbilt University saw this." },
+        { "tr": "Tekme atan yetişkin hamamböceklerinin yüzde altmış üçü kurtuldu.", "en": "Adult roaches that kicked back escaped 63% of the time." }
+      ]
+    }
+  ]
+}
