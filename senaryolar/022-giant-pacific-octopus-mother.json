@@ -4,20 +4,39 @@
   "hayvan": "giant pacific octopus",
   "format": "olcek",
   "mood": "epic",
-  "vurgu": { "en": "GIANT!", "tr": "DEV!" },
+  "vurgu": {
+    "en": "GIANT!",
+    "tr": "DEV!"
+  },
   "ok": "sag-ust",
-  "kanca_yazisi": { "en": "The world's largest octopus", "tr": "Dünyanın en büyük ahtapotu" },
-  "sabit_yorum": { "en": "Would you swim next to one? 👇", "tr": "Onun yanında yüzmeye cesaret eder miydin? 👇" },
+  "kanca_yazisi": {
+    "en": "The world's largest octopus",
+    "tr": "Dünyanın en büyük ahtapotu"
+  },
+  "sabit_yorum": {
+    "en": "Would you swim next to one? 👇",
+    "tr": "Onun yanında yüzmeye cesaret eder miydin? 👇"
+  },
   "yayin": {
     "en": {
       "baslik": "Giant Pacific octopus: the world's largest octopus",
       "aciklama": "The giant Pacific octopus can span about 4 meters arm tip to arm tip. A mother guards tens of thousands of eggs for months without eating, then dies soon after they hatch.",
-      "hashtagler": ["#octopus", "#giantpacificoctopus", "#oceanlife", "#shorts"]
+      "hashtagler": [
+        "#octopus",
+        "#giantpacificoctopus",
+        "#oceanlife",
+        "#shorts"
+      ]
     },
     "tr": {
       "baslik": "Dev Pasifik ahtapotu: dünyanın en büyük ahtapotu",
       "aciklama": "Dev Pasifik ahtapotunun kolları uçtan uca yaklaşık 4 metreyi bulabilir. Dişi on binlerce yumurtasını aylarca hiç yemek yemeden korur ve yavrular çıktıktan kısa süre sonra ölür.",
-      "hashtagler": ["#ahtapot", "#denizcanlıları", "#okyanus", "#belgesel"]
+      "hashtagler": [
+        "#ahtapot",
+        "#denizcanlıları",
+        "#okyanus",
+        "#belgesel"
+      ]
     }
   },
   "kaynaklar": [
@@ -27,34 +46,69 @@
   ],
   "bolumler": [
     {
-      "arama": "giant pacific octopus closeup",
+      "arama": "giant pacific octopus eye",
       "cumleler": [
-        { "tr": "Dünyanın en büyük ahtapotu ne kadar büyür?", "en": "How big does the world's largest octopus get?" },
-        { "tr": "Bu, dev Pasifik ahtapotu.", "en": "This is the giant Pacific octopus." }
+        {
+          "tr": "Dünyanın en büyük ahtapotu ne kadar büyür?",
+          "en": "How big does the world's largest octopus get?"
+        },
+        {
+          "tr": "Bu, dev Pasifik ahtapotu.",
+          "en": "This is the giant Pacific octopus."
+        }
       ]
     },
     {
-      "arama": "octopus arms tentacles",
+      "arama": "red octopus tentacles",
       "cumleler": [
-        { "tr": "Kolları açıldığında yaklaşık dört metre.", "en": "Arms spread, about four meters across." },
-        { "tr": "İki yetişkin insan boyundan uzun.", "en": "Taller than two grown adults." }
+        {
+          "tr": "Kolları açıldığında yaklaşık dört metre.",
+          "en": "Arms spread, about four meters across."
+        },
+        {
+          "tr": "İki yetişkin insan boyundan uzun.",
+          "en": "Taller than two grown adults."
+        }
       ]
     },
     {
       "arama": "giant pacific octopus den",
       "cumleler": [
-        { "tr": "Ama asıl hikâye annesinde.", "en": "But the real story is the mother." },
-        { "tr": "Dişi on binlerce yumurta bırakır.", "en": "She lays tens of thousands of eggs." },
-        { "tr": "Aylarca başından ayrılmaz.", "en": "For months, she never leaves them." },
-        { "tr": "Tek lokma yemez.", "en": "She doesn't eat a single bite." }
+        {
+          "tr": "Ama asıl hikâye annesinde.",
+          "en": "But the real story is the mother."
+        },
+        {
+          "tr": "Dişi on binlerce yumurta bırakır.",
+          "en": "She lays tens of thousands of eggs."
+        },
+        {
+          "tr": "Aylarca başından ayrılmaz.",
+          "en": "For months, she never leaves them."
+        },
+        {
+          "tr": "Tek lokma yemez.",
+          "en": "She doesn't eat a single bite."
+        }
       ]
     },
     {
-      "arama": "octopus underwater",
+      "arama": "giant pacific octopus aquarium",
       "cumleler": [
-        { "tr": "Yavrular çıkınca, anne kısa süre sonra ölür.", "en": "Soon after they hatch, the mother dies." },
-        { "tr": "Ve o yavrulardan bazıları, bir gün yine dev olacak.", "en": "And some of those tiny hatchlings will one day be giants too." }
+        {
+          "tr": "Yavrular çıkınca, anne kısa süre sonra ölür.",
+          "en": "Soon after they hatch, the mother dies."
+        },
+        {
+          "tr": "Ve o yavrulardan bazıları, bir gün yine dev olacak.",
+          "en": "And some of those tiny hatchlings will one day be giants too."
+        }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-152482",
+    "pixabay-f-7822038",
+    "pixabay-f-3232758"
   ]
 }
