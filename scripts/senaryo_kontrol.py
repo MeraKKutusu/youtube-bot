@@ -87,6 +87,19 @@ def kopya_kontrol(veri, basliklar):
     return hatalar
 
 
+MERAK_KELIMELERI = ("gizli", "sır", "neden", "nasıl", "kim", "ne ", "hangi", "asıl", "sürpriz",
+                    "sonra", "gerçekten", "kimse", "bilmiyor", "bunu", "bu ", "ama")
+
+
+def acik_dongu_mu(yazi):
+    """Kanca yazısı merak bırakıyor mu? (29 Kasım 2026 kanal verisi: soru/yarım bilgi
+    kancaları 350-2.717, cevabı veren düz cümleler 90-120 TikTok izlenmesi aldı.)"""
+    y = yazi.strip().lower()
+    if y.endswith(("?", "!", "…", "...", ":")):
+        return True
+    return any(k in y + " " for k in MERAK_KELIMELERI)
+
+
 def kelime_sayisi(veri):
     return sum(len(str(c.get("tr", "")).split())
                for b in veri.get("bolumler", []) for c in b.get("cumleler", []))
@@ -140,6 +153,10 @@ def kontrol(veri, dosya_adi=""):
                 hatalar.append(f"'{alan}.{dil}' boş")
             elif alan == "kanca_yazisi" and not 3 <= len(yazi.split()) <= 5:
                 hatalar.append(f"'kanca_yazisi.{dil}' 3-5 kelime olmalı: {yazi!r}")
+            elif alan == "kanca_yazisi" and dil == "tr" and not acik_dongu_mu(yazi):
+                uyarilar.append(f"'kanca_yazisi.tr' cevabı veren düz bir cümle gibi: {yazi!r}. "
+                                "Soru, ünlem ya da yarım bilgi kullanın (\"Gerçekten var mı?\", "
+                                "\"Ama asıl sürpriz: gözleri\"); düz cümleler TikTok'ta 90-120 izlenmede kaldı")
             elif alan == "sabit_yorum" and "?" not in yazi:
                 hatalar.append(f"'sabit_yorum.{dil}' izleyiciye bir soru olmalı")
 

@@ -141,6 +141,23 @@ milyonlarca Y saldı" hikâyeleri ise çoğunlukla tutmamış (1-20 B izlenme). 
 - Paylaşım saatlerini (`scripts/buffer.py` → `GUN_SLOTLARI`) 2-3 haftalık veri birikmeden
   değiştirme; ilk veri gece 00-01 aktifliği gösteriyor ama örnek çok küçük.
 
+### Kanal verisi (29 Kasım 2026, iki platform)
+
+- **YouTube Shorts tutarlı:** Türkçe videolar 1-1,4 B (en iyisi aksolotl 1,4 B). İlk İngilizce
+  altyazılı videolar 704-960'ta kaldı; Türkçe altyazıya geçiş doğruydu, geri dönme.
+- **TikTok zayıf ve kancaya çok duyarlı:** aynı aksolotl videosu YouTube'da 1,4 B, TikTok'ta 90.
+  En iyisi ahtapot (2.717) kapağında soru vardı ("Gerçekten var mı?"). Merak bırakan kancalar
+  350-527 aldı ("Gergedanın gizli bekçisi", "Ama asıl sürpriz: gözleri", "…dilini yiyor!").
+  **Cevabı veren düz cümleler 90-120'de kaldı:** "Hamile kalan babalar" (98), "Kalbini bile
+  yeniden yapar" (90), "Orka, köpekbalığını avladı" (118), "El ele uyuyan hayvanlar" (113).
+- Bu yüzden `kanca_yazisi.tr` **soru, ünlem ya da yarım bilgi** olsun; bilgiyi vermesin, sordursun
+  ("Bu baba ne taşıyor?", "Kalbi durunca ne oluyor?", "Bunu kimse bilmiyor"). `senaryo_kontrol.py`
+  düz cümleye uyarı verir.
+- **Kalıcı başlık:** YouTube kapak karesini videonun ortasından seçiyor ve kapaklarda yarım altyazı
+  görünüyordu. Kanca yazısı artık söndükten sonra küçük olarak sonuna kadar üstte kalır
+  (`KALICI_BASLIK`, varsayılan açık). Bu yüzden kanca yazısı tek başına kapak başlığı gibi
+  okunmalı.
+
 ## Erişim kuralları (izlenme için)
 
 YouTube Shorts ve TikTok yeni videoyu önce küçük bir izleyici grubuna gösterir; ilk

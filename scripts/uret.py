@@ -50,6 +50,12 @@ GORUNTU_SATIRI = {"en": "Footage", "tr": "Görüntüler"}
 KANCA_FONT_BOYUTU = 104
 KANCA_UST_BOSLUK = 300
 KANCA_EN_AZ, KANCA_EN_COK = 2.5, 5.5   # ekranda kalma süresi (sn): ilk 2 cümle boyunca
+# Kalıcı başlık (29 Kasım 2026): YouTube Shorts kapak karesini videonun ortasından seçiyor;
+# kanalda kapaklarda yarım altyazı cümlesi görünüyordu ("2023'te bir araştırmacı").
+# Büyük kanca söndükten sonra aynı yazı küçük olarak sonuna kadar üstte kalır; böylece
+# hangi kare kapak olursa olsun merak uyandıran başlık görünür. KALICI_BASLIK=0 kapatır.
+KALICI_BASLIK = os.environ.get("KALICI_BASLIK", "1").strip().lower() not in ("0", "false", "hayir", "hayır")
+BASLIK_FONT_BOYUTU = 70
 # İlk kare "durdurucu" (rakip analizi, 28 Kasım 2026): en çok izlenen hayvan Shorts'larının
 # (ör. @eunoversal, 25 videoda 101 B abone) ilk karesinde tek kelimelik dev bir sıfat
 # ("DEV!", "ÜRKÜTÜCÜ!") ve hayvanı gösteren sarı bir ok var. Shorts/TikTok ilk 2 saniyede
@@ -413,6 +419,7 @@ Style: Ana,{FONT_ADI},{FONT_BOYUTU},&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,
 Style: Vurgu,{FONT_ADI},{VURGU_FONT_BOYUTU},&H00FFFFFF,&H00FFFFFF,&H00000000,&H99000000,-1,0,0,0,100,100,0,0,1,{KENARLIK + 6},5,2,40,40,{YUKSEKLIK - VURGU_ALT_KENAR},1
 Style: Ok,{FONT_ADI},20,&H0000E5FF,&H0000E5FF,&H00000000,&H99000000,0,0,0,0,100,100,0,0,1,9,4,7,0,0,0,1
 Style: Kanca,{FONT_ADI},{KANCA_FONT_BOYUTU},&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,{KENARLIK + 2},3,8,{YAN_BOSLUK - 40},{YAN_BOSLUK - 40},{KANCA_UST_BOSLUK},1
+Style: Baslik,{FONT_ADI},{BASLIK_FONT_BOYUTU},&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,{KENARLIK},2,8,{YAN_BOSLUK - 40},{YAN_BOSLUK - 40},{KANCA_UST_BOSLUK},1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -432,6 +439,11 @@ def kanca_satiri(yazi, bit):
     """Ekranın üstündeki kanca yazısı: küçükten büyüyerek gelir, sonunda söner."""
     efekt = r"{\fscx70\fscy70\t(0,180,\fscx108\fscy108)\t(180,300,\fscx100\fscy100)\fad(0,250)}"
     return _dialog(0.0, bit, yazi, "Kanca", efekt)
+
+
+def baslik_satiri(yazi, bas, bit):
+    """Kanca söndükten sonra üstte kalan küçük başlık (YouTube kapak karesi için)."""
+    return _dialog(bas, bit, yazi, "Baslik", r"{\fad(200,0)}")
 
 
 def vurgu_satiri(yazi, bit):
@@ -615,7 +627,10 @@ def ceviri_altyazi_yaz(kelimeler, cumleler, ses_suresi, ass_yolu, kanca="", vurg
     if kanca:
         # Kanca yazısı ilk iki cümle (kanca + cevap) boyunca ekranda kalır
         ilk_bit = gecerli[min(1, len(gecerli) - 1)]["kelimeler"][-1][1] + 0.3
-        satirlar.insert(0, kanca_satiri(kanca, min(KANCA_EN_COK, max(KANCA_EN_AZ, ilk_bit))))
+        kanca_bit = min(KANCA_EN_COK, max(KANCA_EN_AZ, ilk_bit))
+        satirlar.insert(0, kanca_satiri(kanca, kanca_bit))
+        if KALICI_BASLIK and ses_suresi + 0.8 > kanca_bit + 0.5:
+            satirlar.insert(1, baslik_satiri(kanca, kanca_bit - 0.05, ses_suresi + 0.8))
     if vurgu or ok:
         # Vurgu ve ok yalnızca ilk cümle boyunca: kanca anı. Altyazı o sırada da görünür;
         # vurgu altyazı alanının üstünde, ok ise yanlarda durur.
