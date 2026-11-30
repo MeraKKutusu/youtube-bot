@@ -1,0 +1,78 @@
+{
+  "_aciklama": "Arka plan müziği kataloğu. scripts/muzik_indir.py her mood için listedeki parçaları sırayla dener, en fazla 'mood_basina' kadarını assets/muzik/<mood>/ altına indirir. Tüm parçalar Kevin MacLeod (incompetech.com), CC BY 4.0: atıf zorunlu, sistem açıklamaya otomatik ekler. Yeni parça eklerken yalnızca açık lisanslı ve Content ID'ye kayıtlı olmayan müzik koy.",
+  "sanatci": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "lisans": "CC BY 4.0",
+  "lisans_url": "https://creativecommons.org/licenses/by/4.0/",
+  "mood_basina": 2,
+  "parcalar": {
+    "tense": [
+      {
+        "ad": "Volatile Reaction",
+        "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Volatile%20Reaction.mp3"
+      },
+      {
+        "ad": "Darkest Child",
+        "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Darkest%20Child.mp3"
+      },
+      {
+        "ad": "Hitman",
+        "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hitman.mp3"
+      },
+      {
+        "ad": "Lightless Dawn",
+        "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lightless%20Dawn.mp3"
+      }
+    ],
+    "mysterious": [
+      {
+        "ad": "Investigations",
+        "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Investigations.mp3"
+      },
+      {
+        "ad": "Ghost Story",
+        "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ghost%20Story.mp3"
+      },
+      {
+        "ad": "Echoes of Time v2",
+        "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Echoes%20of%20Time%20v2.mp3"
+      },
+      {
+        "ad": "Lightless Dawn",
+        "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lightless%20Dawn.mp3"
+      }
+    ],
+    "epic": [
+      {
+        "ad": "Five Armies",
+        "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Five%20Armies.mp3"
+      },
+      {
+        "ad": "Heroic Age",
+        "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heroic%20Age.mp3"
+      },
+      {
+        "ad": "Crusade",
+        "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Crusade.mp3"
+      },
+      {
+        "ad": "Prelude and Action",
+        "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Prelude%20and%20Action.mp3"
+      }
+    ],
+    "fun": [
+      {
+        "ad": "Sneaky Snitch",
+        "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sneaky%20Snitch.mp3"
+      },
+      {
+        "ad": "Fluffing a Duck",
+        "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Fluffing%20a%20Duck.mp3"
+      },
+      {
+        "ad": "Monkeys Spinning Monkeys",
+        "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Monkeys%20Spinning%20Monkeys.mp3"
+      }
+    ]
+  }
+}

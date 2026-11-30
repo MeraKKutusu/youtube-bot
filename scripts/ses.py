@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Ses tasarımı: mood'a göre arka plan müziği, efektler, ducking ve -14 LUFS.
 
-Her şey ffmpeg ile sentezlenir; telifli ses kullanılmaz. `assets/muzik/<mood>.mp3`
-(ya da .wav/.m4a/.ogg) dosyası varsa sentez yerine o döngüyle çalınır.
+Efektler ffmpeg ile sentezlenir; telifli ses kullanılmaz. Müzik: `assets/muzik/<mood>.mp3`
+varsa o, yoksa `assets/muzik/<mood>/` altındaki lisanslı parçalar (CC BY 4.0, atıf
+`lisans.json`'dan açıklamaya eklenir), o da yoksa sentez.
 
   Müzik     : mood'a göre (tense / mysterious / fun / epic), konuşma sırasında
               sidechain kompresörle otomatik kısılır
@@ -159,14 +160,51 @@ def muzik_dosyasi_bul(mood, klasor="assets/muzik"):
     return None
 
 
-def muzik_uret(mood, sure, hedef, klasor="assets/muzik"):
-    """sure saniyelik, -20 LUFS civarına getirilmiş arka plan müziği üretir."""
+def muzik_sec(mood, klasor="assets/muzik", tohum=0):
+    """Mood'a uygun müziği seçer: (yol, atıf, başlangıç sn) ya da (None, None, 0).
+
+    Öncelik: assets/muzik/<mood>.mp3 (elle konan tek dosya) > assets/muzik/<mood>/ altındaki
+    lisanslı parçalar (scripts/muzik_indir.py). Birden çok parça varsa tohum (seri no) ile
+    sırayla döner; başlangıç noktası da her videoda değişir (şablon görüntüsü olmasın).
+    """
+    if mood not in MOODLAR:
+        mood = "mysterious"
+    tek = muzik_dosyasi_bul(mood, klasor)
+    if tek:
+        return tek, None, 0.0
+    lisans_yolu = Path(klasor) / "lisans.json"
+    try:
+        lisans = json.loads(lisans_yolu.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        lisans = {}
+    adaylar = sorted(p for p in (Path(klasor) / mood).glob("*")
+                     if p.suffix.lower() in MUZIK_UZANTILARI and p.is_file())
+    if not adaylar:
+        return None, None, 0.0
+    tohum = int(tohum or 0)
+    yol = adaylar[tohum % len(adaylar)]
+    bilgi = next((v for k, v in lisans.items() if Path(k).name == yol.name), {})
+    atif = bilgi.get("atif")
+    sure = float(bilgi.get("sure") or 0)
+    # Girişteki sessiz/ince kısmı atla; her videoda farklı bir noktadan başla
+    baslangic = 0.0
+    if sure > 60:
+        baslangic = min(sure * 0.12 + (tohum // max(1, len(adaylar))) % 4 * 10, sure - 45)
+    return yol, atif, max(0.0, baslangic)
+
+
+def muzik_uret(mood, sure, hedef, klasor="assets/muzik", secim=None):
+    """sure saniyelik, -20 LUFS civarına getirilmiş arka plan müziği üretir.
+
+    secim: muzik_sec() sonucu (yol, atıf, başlangıç); verilmezse klasörden ilk uygun dosya.
+    """
     sure_ek = sure + 1.0
-    hazir = muzik_dosyasi_bul(mood, klasor)
+    hazir, _, baslangic = secim if secim else muzik_sec(mood, klasor)
     ara = Path(hedef).with_suffix(".ham.wav")
     if hazir:
-        print(f"Müzik: {hazir} (döngü)")
-        _calistir(["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", str(hazir),
+        print(f"Müzik: {hazir} ({baslangic:.0f}. sn'den, döngü)")
+        _calistir(["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", "-1",
+                   "-ss", f"{baslangic:.2f}", "-i", str(hazir),
                    "-t", f"{sure_ek:.3f}", "-ac", "1", "-ar", str(ORNEKLEME), str(ara)])
     else:
         print(f"Müzik: '{mood}' mood'u için sentez")
@@ -240,7 +278,7 @@ def normalize_et(giris, hedef):
 
 
 def ses_tasarimi(konusma, sure, mood, gecisler, kapanis, gerilimler, hedef, calisma,
-                 muzik_klasoru="assets/muzik"):
+                 muzik_klasoru="assets/muzik", muzik_secimi=None):
     """Konuşmayı müzik ve efektlerle karıştırıp -14 LUFS'a getirilmiş wav yazar.
 
     gecisler  : sahne geçiş zamanları (sn); şimdilik efekt çalmaz (whoosh kaldırıldı)
@@ -280,7 +318,7 @@ def ses_tasarimi(konusma, sure, mood, gecisler, kapanis, gerilimler, hedef, cali
                          f"apad=whole_dur={sure:.3f},volume={seviye}[e{i}]")
         return f"[e{i}]"
 
-    muzik = muzik_uret(mood, sure, calisma / "muzik.wav", muzik_klasoru)
+    muzik = muzik_uret(mood, sure, calisma / "muzik.wav", muzik_klasoru, muzik_secimi)
     alt_yatak.append(ekle(muzik, SEVIYE["muzik"]))
     if mood in ("tense", "mysterious"):
         gerilimler = list(gerilimler) + [(0.0, sure)]

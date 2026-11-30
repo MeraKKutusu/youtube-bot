@@ -270,6 +270,8 @@ Aynı format art arda iki videoda kullanılmaz; haftada her formattan en az bir 
   doğal olsun, Türkçe cümleden çok uzun olmasın.
 - `mood`: `tense` | `mysterious` | `fun` | `epic`. Gerilimli bölümlere `"gerilim": true`
   ekleyebilirsin (alçak uğultu çalar).
+  Arka plan müziği mood'a göre lisanslı kütüphaneden gelir (`assets/muzik/`, Kevin MacLeod,
+  CC BY 4.0); atıf açıklamaya otomatik eklenir, silme. Telifli/trend ses ekleme.
 - `sabit_yorum`: izleyiciye soru (en ve tr). Kullanıcı bunu videonun altına sabitler.
 - `yayin.en` ve `yayin.tr`: `baslik` (en fazla 70 karakter, seri numarasını yazma; sistem
   ekler), `aciklama` (1-2 cümle), `hashtagler` (3-5 adet; `tr` için yukarıdaki sıra, `en` İngilizce).

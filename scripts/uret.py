@@ -36,7 +36,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from senaryo_kontrol import kontrol as senaryo_denetle, YASAK_HASHTAGLER  # noqa: E402
-from ses import ses_tasarimi, SesHatasi  # noqa: E402
+from ses import ses_tasarimi, muzik_sec, SesHatasi  # noqa: E402
 
 GENISLIK, YUKSEKLIK, FPS = 1080, 1920, 30
 SERI_ADI = "Merak Kutusu: Vahşi Gerçekler"
@@ -45,6 +45,7 @@ ALTYAZI_DILLERI = ("en", "tr")
 SURE_HEDEF = (24.0, 34.0)   # seslendirme hedefi (kalite kontrolü 24-45 sn video ister)
 TIKTOK_EN_FAZLA_HASHTAG = 5
 GORUNTU_SATIRI = {"en": "Footage", "tr": "Görüntüler"}
+MUZIK_SATIRI = {"en": "Music", "tr": "Müzik"}
 
 # Kanca yazısı (ekranın üstü): Shorts/TikTok'un üstteki arama/kamera ikonlarının altında
 KANCA_FONT_BOYUTU = 104
@@ -1113,6 +1114,10 @@ def yayin_dosyalari_yaz(veri, dil, kaynak_adlari, cikti):
                                "en": "No real footage of this animal was available; visuals are illustrative (3D / AI)."}[dil]
     if kaynak_adlari:
         aciklama += f"\n\n{GORUNTU_SATIRI[dil]}: {', '.join(kaynak_adlari)}"
+    # CC BY müzik: atıf zorunlu (YouTube açıklaması tam, TikTok metni kısa)
+    muzik_atif = veri.get("_muzik_atif")
+    if muzik_atif:
+        aciklama += f"\n{MUZIK_SATIRI[dil]}: {muzik_atif}"
 
     tt_hashtag = tiktok_hashtagleri(konu_etiketleri, dil)
     # TikTok'ta "#16" gibi sayı da hashtag sayılır ve videoyu anlamsız bir etikete bağlar;
@@ -1120,6 +1125,8 @@ def yayin_dosyalari_yaz(veri, dil, kaynak_adlari, cikti):
     tt_seri = (f"{SERI_ADI} · {'Bölüm' if dil == 'tr' else 'Part'} {no}"
                if isinstance(no, int) and no > 0 else SERI_ADI)
     tiktok = f"{y['baslik']}\n{tt_seri}\n\n{_hashtag_satiri(tt_hashtag)}"
+    if muzik_atif:
+        tiktok += f"\n\n{MUZIK_SATIRI[dil]}: {muzik_atif}"
 
     etiket_basligi = {"en": ("TITLE", "DESCRIPTION", "TAGS", "PINNED COMMENT"),
                       "tr": ("BAŞLIK", "AÇIKLAMA", "ETİKETLER", "SABİT YORUM")}[dil]
@@ -1267,9 +1274,12 @@ def uret(args):
     kapanis = sinir[-2] if len(veri["bolumler"]) > 1 else max(0.0, toplam_sure - 3.5)
     karisim = calisma / "karisim.wav"
     print(f"Ses tasarımı ({mood})...")
+    no_tohum = veri.get("seri_no") if isinstance(veri.get("seri_no"), int) else 0
+    muzik_secimi = muzik_sec(mood, args.muzik_klasoru, no_tohum)
+    veri["_muzik_atif"] = muzik_secimi[1]
     try:
         ses_tasarimi(mp3, toplam_sure, mood, sinir[1:-1], kapanis, gerilimler,
-                     karisim, calisma / "ses", args.muzik_klasoru)
+                     karisim, calisma / "ses", args.muzik_klasoru, muzik_secimi)
     except SesHatasi as e:
         raise KomutHatasi(str(e))
 
@@ -1316,6 +1326,8 @@ def uret(args):
         "cumle_sayisi": len(cumleler), "altyazi_sayisi": altyazi_sayisi,
         "kanca_yazisi": kanca, "vurgu": vurgu, "ok": ok, "format": veri.get("format"),
         "goruntu_kaynaklari": kullanilan_kaynaklar,
+        "muzik": (muzik_secimi[0].as_posix() if muzik_secimi[0] else "sentez"),
+        "muzik_atif": muzik_secimi[1],
         "gercek_goruntu": len(iyi), "bolum_sayisi": len(veri["bolumler"]),
         "yapay_goruntu": yapay_kullanildi, "secilen_gorseller": SECILENLER,
         "goruntu_kaynagi_var": bool(kaynaklar),
