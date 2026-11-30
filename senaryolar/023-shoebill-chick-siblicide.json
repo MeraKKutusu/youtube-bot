@@ -9,8 +9,8 @@
     "tr": "ACIMASIZ!"
   },
   "kanca_yazisi": {
-    "en": "What did it do?",
-    "tr": "Kardeşine ne yaptı?"
+    "en": "What did this chick do?",
+    "tr": "Bu yavru kardeşine ne yaptı?"
   },
   "sabit_yorum": {
     "en": "Should the parents step in? 👇",
@@ -19,7 +19,7 @@
   "yayin": {
     "en": {
       "baslik": "Why a shoebill chick attacks its own sibling",
-      "aciklama": "Shoebills lay one to three eggs, yet usually only one chick survives. The older chick attacks its weaker sibling, and the second egg is thought to be a back-up.",
+      "aciklama": "Why does a shoebill nest with two chicks usually raise only one? The answer is the older sibling.",
       "hashtagler": [
         "#shoebill",
         "#birds",
@@ -29,7 +29,7 @@
     },
     "tr": {
       "baslik": "Pabuç gagalı leylek yavrusu kardeşine neden saldırır?",
-      "aciklama": "Pabuç gagalı leylek bir ile üç yumurta bırakır ama genellikle yalnızca bir yavru hayatta kalır. Büyük yavru zayıf kardeşine saldırır; ikinci yumurtanın bir yedek olduğu düşünülüyor.",
+      "aciklama": "Pabuç gagalı leylek yuvasında iki yavru varsa neden çoğu zaman yalnızca biri hayatta kalır? Cevap büyük kardeşte.",
       "hashtagler": [
         "#pabuçgagalıleylek",
         "#kuşlar",
@@ -55,19 +55,6 @@
       ]
     },
     {
-      "arama": "shoebill beak",
-      "cumleler": [
-        {
-          "tr": "Anne bir ile üç yumurta bırakır.",
-          "en": "The mother lays one to three eggs."
-        },
-        {
-          "tr": "Ama çoğu zaman yalnızca bir yavru hayatta kalır.",
-          "en": "But usually only one chick survives."
-        }
-      ]
-    },
-    {
       "arama": "shoebill swamp",
       "gerilim": true,
       "cumleler": [
@@ -78,6 +65,19 @@
         {
           "tr": "Zayıf düşen yavru, yuvada terk edilir.",
           "en": "The weakened chick is left behind in the nest."
+        }
+      ]
+    },
+    {
+      "arama": "shoebill beak",
+      "cumleler": [
+        {
+          "tr": "Anne bir ile üç yumurta bırakır.",
+          "en": "The mother lays one to three eggs."
+        },
+        {
+          "tr": "Ama genellikle yalnızca biri hayatta kalır.",
+          "en": "But usually only one survives."
         }
       ]
     },

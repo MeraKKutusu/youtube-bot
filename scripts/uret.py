@@ -1108,7 +1108,9 @@ def yayin_dosyalari_yaz(veri, dil, kaynak_adlari, cikti):
     konu_etiketleri = hashtagleri_duzenle(y["hashtagler"], dil,
                                           yayin_bilgisi(veri, diger)["hashtagler"])
     yt_hashtag = youtube_hashtagleri(konu_etiketleri)
-    aciklama = f"{seri}\n\n{y['aciklama']}\n\n{_hashtag_satiri(yt_hashtag)}"
+    # İlk satır arama sonuçlarında ve "daha fazla" kısmından önce görünür: aranan ifadeli
+    # açıklama önce, seri adı sonra.
+    aciklama = f"{y['aciklama']}\n\n{seri}\n\n{_hashtag_satiri(yt_hashtag)}"
     if veri.get("_yapay"):
         aciklama += "\n\n" + {"tr": "Bu hayvanın gerçek görüntüsü bulunmadığından görüntüler temsilîdir (3D / yapay zekâ).",
                                "en": "No real footage of this animal was available; visuals are illustrative (3D / AI)."}[dil]
@@ -1124,9 +1126,12 @@ def yayin_dosyalari_yaz(veri, dil, kaynak_adlari, cikti):
     # seri numarası hashtag'siz yazılır.
     tt_seri = (f"{SERI_ADI} · {'Bölüm' if dil == 'tr' else 'Part'} {no}"
                if isinstance(no, int) and no > 0 else SERI_ADI)
-    tiktok = f"{y['baslik']}\n{tt_seri}\n\n{_hashtag_satiri(tt_hashtag)}"
+    # TikTok arama altyazıyı da okur: başlık + aranan ifadeli kısa açıklama
+    tiktok = f"{y['baslik']}\n{y['aciklama']}\n\n{tt_seri}\n\n{_hashtag_satiri(tt_hashtag)}"
     if muzik_atif:
-        tiktok += f"\n\n{MUZIK_SATIRI[dil]}: {muzik_atif}"
+        # TikTok'ta link tıklanmaz; başlık, sanatçı, kaynak ve lisans adı yeterli atıf
+        kisa = re.sub(r"\s+https?://\S+$", "", muzik_atif)
+        tiktok += f"\n\n{MUZIK_SATIRI[dil]}: {kisa}"
 
     etiket_basligi = {"en": ("TITLE", "DESCRIPTION", "TAGS", "PINNED COMMENT"),
                       "tr": ("BAŞLIK", "AÇIKLAMA", "ETİKETLER", "SABİT YORUM")}[dil]

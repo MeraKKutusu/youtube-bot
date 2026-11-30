@@ -10,8 +10,8 @@
   },
   "ok": "sol-ust",
   "kanca_yazisi": {
-    "en": "Who hijacked its brain?",
-    "tr": "Beynini ne ele geçirdi?"
+    "en": "What took over its brain?",
+    "tr": "Sıçanın beynini ne ele geçirdi?"
   },
   "sabit_yorum": {
     "en": "Did you know this parasite can infect humans too? 👇",
@@ -19,8 +19,8 @@
   },
   "yayin": {
     "en": {
-      "baslik": "Why this rat isn't afraid of cats: a brain parasite",
-      "aciklama": "Rats infected with Toxoplasma lose their fear of cat odour, while other fears stay intact. The parasite can only reproduce sexually inside cats.",
+      "baslik": "The rat that isn't afraid of cats: what is the brain parasite doing?",
+      "aciklama": "When the Toxoplasma parasite settles in a rat's brain, its fear of cats fades. Stanford researchers found its other fears stayed intact.",
       "hashtagler": [
         "#rat",
         "#parasite",
@@ -29,8 +29,8 @@
       ]
     },
     "tr": {
-      "baslik": "Sıçan kediden neden korkmuyor? Suçlu bir parazit",
-      "aciklama": "Toksoplazma bulaşan sıçanlar kedi kokusundan korkmaz, hatta ona yönelebilir; Oxford (2000) ve Stanford (2007) çalışmalarında diğer korkuları ise yerinde kaldı. Parazit yaşam döngüsünü yalnızca kedilerde tamamlar.",
+      "baslik": "Kediden korkmayan sıçan: beynindeki parazit ne yapıyor?",
+      "aciklama": "Toksoplazma paraziti sıçanın beynine yerleşince kedi korkusu kayboluyor. Stanford araştırmacıları diğer korkularının ise yerinde kaldığını gördü.",
       "hashtagler": [
         "#sıçan",
         "#parazit",

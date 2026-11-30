@@ -184,6 +184,13 @@ aramada konuşmayı (transkript), ekrandaki yazıyı ve açıklamayı okur. Bu y
     getirir, anlamadan kaydırır, izlenme oranı düşer), `#fyp`, `#keşfet`, `#viral`,
     `#abone` gibi genel etiketler, videoda olmayan konunun etiketi (YouTube'un yanıltıcı
     meta veri kuralı).
+- **`yayin.tr.aciklama` (arama için):** YouTube'da açıklamanın ilk satırı arama sonucunda,
+  TikTok'ta altyazıda (başlığın hemen altında) görünür; ikisi de aramada okunur. 1. cümle
+  hayvanın Türkçe adı + aranan ifade + merak (soru ya da yarım bilgi), 2. cümle kaynaktaki somut
+  ayrıntı (yer, araştırmacı, ölçüm). Videonun son sürprizini açıklamada verme. Seri adı ve
+  müzik atfını sistem ekler.
+- **Aksiyon önce:** kancadan hemen sonra en gerilimli sahne gelsin (saldırı, dönüşüm); arka plan
+  bilgisi (yumurta sayısı, yaşam alanı) ortaya. İlk 3 saniyede tempo düşerse izleyici kaydırır.
 - **Kalıp tekrarı yok:** YouTube aynı şablonla seri üretilmiş görünen videoların gelirini
   kısıtlıyor. Son 3 senaryoyu oku; aynı geçiş cümlesini ("Asıl şaşırtıcı olan şu.",
   "Ama iş burada bitmiyor.") ve aynı kapanışı art arda kullanma. Kanca biçimini
@@ -274,7 +281,7 @@ Aynı format art arda iki videoda kullanılmaz; haftada her formattan en az bir 
   CC BY 4.0); atıf açıklamaya otomatik eklenir, silme. Telifli/trend ses ekleme.
 - `sabit_yorum`: izleyiciye soru (en ve tr). Kullanıcı bunu videonun altına sabitler.
 - `yayin.en` ve `yayin.tr`: `baslik` (en fazla 70 karakter, seri numarasını yazma; sistem
-  ekler), `aciklama` (1-2 cümle), `hashtagler` (3-5 adet; `tr` için yukarıdaki sıra, `en` İngilizce).
+  ekler), `aciklama` (1-2 cümle; aşağıya bak), `hashtagler` (3-5 adet; `tr` için yukarıdaki sıra, `en` İngilizce).
   Sistem YouTube'a en fazla 4 konu etiketi + `#shorts`, TikTok'a en fazla 5 etiket gönderir.
   **Yayın dili Türkçe** (`ALTYAZI_DILI` varsayılanı `tr`): seslendirme Türkçe olduğu için
   izleyicinin gördüğü başlık, açıklama, altyazı ve sabit yorum `tr` alanlarından gelir;
