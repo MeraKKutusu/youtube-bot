@@ -61,7 +61,7 @@
       ]
     },
     {
-      "arama": "brown rat",
+      "arama": "brown rat street",
       "cumleler": [
         {
           "tr": "Beyninde bir parazit var: Toksoplazma.",
@@ -74,7 +74,7 @@
       ]
     },
     {
-      "arama": "rat night",
+      "arama": "rat sewer",
       "cumleler": [
         {
           "tr": "Stanford'da bunu test ettiler.",
@@ -91,7 +91,7 @@
       ]
     },
     {
-      "arama": "rat closeup",
+      "arama": "wild brown rat",
       "gerilim": true,
       "cumleler": [
         {
@@ -108,5 +108,10 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-32597",
+    "pixabay-v-117573",
+    "pixabay-v-180657"
   ]
 }
