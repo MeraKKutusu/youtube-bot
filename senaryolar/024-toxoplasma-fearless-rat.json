@@ -1,0 +1,112 @@
+{
+  "seri_no": 24,
+  "konu": "Toxoplasma makes rats lose their fear of cats",
+  "hayvan": "rat",
+  "format": "tuhaf_yasam",
+  "mood": "mysterious",
+  "vurgu": {
+    "en": "FEARLESS!",
+    "tr": "KORKUSUZ!"
+  },
+  "ok": "sol-ust",
+  "kanca_yazisi": {
+    "en": "Who hijacked its brain?",
+    "tr": "Beynini ne ele geçirdi?"
+  },
+  "sabit_yorum": {
+    "en": "Did you know this parasite can infect humans too? 👇",
+    "tr": "Bu parazitin insanlara da bulaşabildiğini biliyor muydun? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Why this rat isn't afraid of cats: a brain parasite",
+      "aciklama": "Rats infected with Toxoplasma lose their fear of cat odour, while other fears stay intact. The parasite can only reproduce sexually inside cats.",
+      "hashtagler": [
+        "#rat",
+        "#parasite",
+        "#toxoplasma",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Sıçan kediden neden korkmuyor? Suçlu bir parazit",
+      "aciklama": "Toksoplazma bulaşan sıçanlar kedi kokusundan korkmaz, hatta ona yönelebilir; Oxford (2000) ve Stanford (2007) çalışmalarında diğer korkuları ise yerinde kaldı. Parazit yaşam döngüsünü yalnızca kedilerde tamamlar.",
+      "hashtagler": [
+        "#sıçan",
+        "#parazit",
+        "#hayvanlar",
+        "#tuhafhayvanlar",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.sciencenews.org/article/parasite-deludes-rats-liking-cats",
+    "https://www.livescience.com/7253-bizarre-human-brain-parasite-precisely-alters-fear.html",
+    "https://www.nationalgeographic.com/science/article/fatal-attraction-sex-death-parasites-and-cats",
+    "https://www.cdc.gov/dpdx/toxoplasmosis/index.html"
+  ],
+  "bolumler": [
+    {
+      "arama": "rat closeup eye",
+      "cumleler": [
+        {
+          "tr": "Bu sıçan kedi kokusundan korkmuyor.",
+          "en": "This rat isn't afraid of cat scent."
+        },
+        {
+          "tr": "Hatta ona yaklaşabiliyor.",
+          "en": "It may even move toward it."
+        }
+      ]
+    },
+    {
+      "arama": "brown rat",
+      "cumleler": [
+        {
+          "tr": "Beyninde bir parazit var: Toksoplazma.",
+          "en": "There's a parasite in its brain: Toxoplasma."
+        },
+        {
+          "tr": "Korku merkezine yakın yerleşir.",
+          "en": "It settles near the fear center."
+        }
+      ]
+    },
+    {
+      "arama": "rat night",
+      "cumleler": [
+        {
+          "tr": "Stanford'da bunu test ettiler.",
+          "en": "Researchers at Stanford tested this."
+        },
+        {
+          "tr": "Sıçanlar açık alandan hâlâ korkuyordu.",
+          "en": "The rats still feared open spaces."
+        },
+        {
+          "tr": "Yalnızca kedi korkusu silinmişti.",
+          "en": "Only their fear of cats was gone."
+        }
+      ]
+    },
+    {
+      "arama": "rat closeup",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Peki parazit bunu neden yapıyor?",
+          "en": "So why does the parasite do this?"
+        },
+        {
+          "tr": "Çünkü yaşam döngüsünü ancak bir kedinin içinde tamamlar.",
+          "en": "It can only complete its life cycle inside a cat."
+        },
+        {
+          "tr": "Bunun için önce sıçanın kediye yem olması gerek.",
+          "en": "First, the rat has to become a cat's meal."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "seri_no": 23,
+  "konu": "Shoebill: older chick kills its sibling",
+  "hayvan": "shoebill",
+  "format": "karsilasma",
+  "mood": "tense",
+  "vurgu": {
+    "en": "RUTHLESS!",
+    "tr": "ACIMASIZ!"
+  },
+  "kanca_yazisi": {
+    "en": "What did it do?",
+    "tr": "Kardeşine ne yaptı?"
+  },
+  "sabit_yorum": {
+    "en": "Should the parents step in? 👇",
+    "tr": "Sence anne baba araya girmeli mi? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Why a shoebill chick attacks its own sibling",
+      "aciklama": "Shoebills lay one to three eggs, yet usually only one chick survives. The older chick attacks its weaker sibling, and the second egg is thought to be a back-up.",
+      "hashtagler": [
+        "#shoebill",
+        "#birds",
+        "#wildlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Pabuç gagalı leylek yavrusu kardeşine neden saldırır?",
+      "aciklama": "Pabuç gagalı leylek bir ile üç yumurta bırakır ama genellikle yalnızca bir yavru hayatta kalır. Büyük yavru zayıf kardeşine saldırır; ikinci yumurtanın bir yedek olduğu düşünülüyor.",
+      "hashtagler": [
+        "#pabuçgagalıleylek",
+        "#kuşlar",
+        "#hayvanlar",
+        "#vahşidoğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://animals.sandiegozoo.org/animals/shoebill",
+    "https://www.discoverwildlife.com/animal-facts/birds/shoebill-facts"
+  ],
+  "bolumler": [
+    {
+      "arama": "shoebill closeup",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Bir pabuç gagalı leylek yavrusu, kardeşine saldırdı.",
+          "en": "A shoebill chick turned on its sibling."
+        }
+      ]
+    },
+    {
+      "arama": "shoebill beak",
+      "cumleler": [
+        {
+          "tr": "Anne bir ile üç yumurta bırakır.",
+          "en": "The mother lays one to three eggs."
+        },
+        {
+          "tr": "Ama çoğu zaman yalnızca bir yavru hayatta kalır.",
+          "en": "But usually only one chick survives."
+        }
+      ]
+    },
+    {
+      "arama": "shoebill swamp",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Büyük olan, küçüğü acımadan gagalar.",
+          "en": "The bigger one pecks the smaller without mercy."
+        },
+        {
+          "tr": "Zayıf düşen yavru, yuvada terk edilir.",
+          "en": "The weakened chick is left behind in the nest."
+        }
+      ]
+    },
+    {
+      "arama": "shoebill bird",
+      "cumleler": [
+        {
+          "tr": "Peki ikinci yumurta neden var?",
+          "en": "So why lay a second egg?"
+        },
+        {
+          "tr": "Bilim insanlarına göre o bir yedek.",
+          "en": "Scientists think it's a back-up."
+        },
+        {
+          "tr": "İlk yavru ölürse diye.",
+          "en": "In case the first chick dies."
+        },
+        {
+          "tr": "Gerek kalmazsa, kardeşi işini bitirir.",
+          "en": "If it isn't needed, its sibling finishes the job."
+        }
+      ]
+    }
+  ]
+}
