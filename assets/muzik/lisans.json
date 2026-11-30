@@ -1,0 +1,82 @@
+{
+  "assets/muzik/tense/volatile-reaction.mp3": {
+    "mood": "tense",
+    "ad": "Volatile Reaction",
+    "sanatci": "Kevin MacLeod",
+    "kaynak": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Volatile%20Reaction.mp3",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sure": 165.4,
+    "atif": "\"Volatile Reaction\" Kevin MacLeod (incompetech.com), CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+  },
+  "assets/muzik/tense/darkest-child.mp3": {
+    "mood": "tense",
+    "ad": "Darkest Child",
+    "sanatci": "Kevin MacLeod",
+    "kaynak": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Darkest%20Child.mp3",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sure": 238.7,
+    "atif": "\"Darkest Child\" Kevin MacLeod (incompetech.com), CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+  },
+  "assets/muzik/mysterious/investigations.mp3": {
+    "mood": "mysterious",
+    "ad": "Investigations",
+    "sanatci": "Kevin MacLeod",
+    "kaynak": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Investigations.mp3",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sure": 93.5,
+    "atif": "\"Investigations\" Kevin MacLeod (incompetech.com), CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+  },
+  "assets/muzik/mysterious/ghost-story.mp3": {
+    "mood": "mysterious",
+    "ad": "Ghost Story",
+    "sanatci": "Kevin MacLeod",
+    "kaynak": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ghost%20Story.mp3",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sure": 319.6,
+    "atif": "\"Ghost Story\" Kevin MacLeod (incompetech.com), CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+  },
+  "assets/muzik/epic/five-armies.mp3": {
+    "mood": "epic",
+    "ad": "Five Armies",
+    "sanatci": "Kevin MacLeod",
+    "kaynak": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Five%20Armies.mp3",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sure": 155.8,
+    "atif": "\"Five Armies\" Kevin MacLeod (incompetech.com), CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+  },
+  "assets/muzik/epic/heroic-age.mp3": {
+    "mood": "epic",
+    "ad": "Heroic Age",
+    "sanatci": "Kevin MacLeod",
+    "kaynak": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heroic%20Age.mp3",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sure": 97.5,
+    "atif": "\"Heroic Age\" Kevin MacLeod (incompetech.com), CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+  },
+  "assets/muzik/fun/sneaky-snitch.mp3": {
+    "mood": "fun",
+    "ad": "Sneaky Snitch",
+    "sanatci": "Kevin MacLeod",
+    "kaynak": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sneaky%20Snitch.mp3",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sure": 136.6,
+    "atif": "\"Sneaky Snitch\" Kevin MacLeod (incompetech.com), CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+  },
+  "assets/muzik/fun/fluffing-a-duck.mp3": {
+    "mood": "fun",
+    "ad": "Fluffing a Duck",
+    "sanatci": "Kevin MacLeod",
+    "kaynak": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Fluffing%20a%20Duck.mp3",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sure": 67.4,
+    "atif": "\"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+  }
+}
