@@ -1,0 +1,309 @@
+{
+  "tarih": "2026-11-30",
+  "kota": 808,
+  "toplanan": 370,
+  "incelenen": 102,
+  "hayvanli": 29,
+  "konular": [
+    {
+      "hayvan": "Elephant",
+      "tur": "kara",
+      "izlenme": 30641001,
+      "video": 2,
+      "kanal": 2,
+      "durum": "kullanildi"
+    },
+    {
+      "hayvan": "Shark",
+      "tur": "deniz",
+      "izlenme": 531668,
+      "video": 5,
+      "kanal": 4,
+      "durum": "kullanildi"
+    },
+    {
+      "hayvan": "Whale",
+      "tur": "deniz",
+      "izlenme": 168517,
+      "video": 5,
+      "kanal": 5,
+      "durum": "kullanildi"
+    },
+    {
+      "hayvan": "Octopus",
+      "tur": "deniz",
+      "izlenme": 77966,
+      "video": 2,
+      "kanal": 2,
+      "durum": "kullanildi"
+    },
+    {
+      "hayvan": "Wolf",
+      "tur": "kara",
+      "izlenme": 13923400,
+      "video": 1,
+      "kanal": 1,
+      "durum": "eklendi"
+    }
+  ],
+  "kaliplar": [
+    {
+      "kalip": "soru",
+      "ad": "Soruyla açılış",
+      "sablon": "Bu hayvan neden ...? / Sence ... ne yapar?",
+      "oran": 0.45,
+      "kat": 1.37,
+      "video": 13
+    },
+    {
+      "kalip": "unlem",
+      "ad": "Ünlem / büyük harf vurgusu",
+      "sablon": "Kısa ve tek kelimelik vurgu",
+      "oran": 0.48,
+      "kat": 0.26,
+      "video": 14
+    },
+    {
+      "kalip": "tehlike",
+      "ad": "Tehlike / korku",
+      "sablon": "Bu canlı tek dokunuşla ...",
+      "oran": 0.1,
+      "kat": 0.04,
+      "video": 3
+    }
+  ],
+  "en_cok": [
+    {
+      "baslik": "What It Is Finding In This Elephant's Eyes??? #wildlife",
+      "kanal": "Info Nest",
+      "izlenme": 29695566,
+      "tarih": "2026-11-13",
+      "hayvan": "Elephant",
+      "dil": "en"
+    },
+    {
+      "baslik": "Reality Of The Viral Wolf Story",
+      "kanal": "Facts' Mine",
+      "izlenme": 13923400,
+      "tarih": "2026-11-14",
+      "hayvan": "Wolf",
+      "dil": "en"
+    },
+    {
+      "baslik": "Saved a Jellyfish... She Returned with a Deep Sea Treasure!#usa #shorts",
+      "kanal": "Wonder Wild",
+      "izlenme": 2014774,
+      "tarih": "2026-11-20",
+      "hayvan": "Jellyfish",
+      "dil": "en"
+    },
+    {
+      "baslik": "This Frog Raises Its Babies Inside Its Throat! 😱🐸 | Darwin’s Frog #Shorts#wildlife #nature",
+      "kanal": "Arjun UK",
+      "izlenme": 1267561,
+      "tarih": "2026-11-09",
+      "hayvan": "Frog",
+      "dil": "en"
+    },
+    {
+      "baslik": "A Baby Bat Is Born Upside Down! 😱 The Mother’s Amazing Parenting | #Shorts#wildlife #nature",
+      "kanal": "Arjun UK",
+      "izlenme": 1193859,
+      "tarih": "2026-11-12",
+      "hayvan": "Bat",
+      "dil": "en"
+    },
+    {
+      "baslik": "Why Elephant Foot Care Is So Important! 🐘😔 #elephant #shorts",
+      "kanal": "Danger Bytes",
+      "izlenme": 945435,
+      "tarih": "2026-11-26",
+      "hayvan": "Elephant",
+      "dil": "en"
+    },
+    {
+      "baslik": "The Owl’s Secret Nest Guard: A Live Snake!",
+      "kanal": "Zhan Clips",
+      "izlenme": 543032,
+      "tarih": "2026-11-20",
+      "hayvan": "Snake",
+      "dil": "en"
+    },
+    {
+      "baslik": "Shark apna bachha kaise paida karti hai? 🦈🤯 #shorts  #facts  #ocean",
+      "kanal": "crazyunifacts ",
+      "izlenme": 206783,
+      "tarih": "2026-11-20",
+      "hayvan": "Shark",
+      "dil": "en"
+    },
+    {
+      "baslik": "Never put your finger in sea turtle mouth || #ocean #facts #shorts",
+      "kanal": "Fact and Tech",
+      "izlenme": 205640,
+      "tarih": "2026-11-29",
+      "hayvan": "Sea turtle",
+      "dil": "en"
+    },
+    {
+      "baslik": "The Shark That Didn't Attack Anyone",
+      "kanal": "Beastiq",
+      "izlenme": 152863,
+      "tarih": "2026-11-29",
+      "hayvan": "Shark",
+      "dil": "en"
+    },
+    {
+      "baslik": "A Humpback Whale Saved a Seal From Orcas… Scientists Can't Explain Why 🐋 #shorts",
+      "kanal": "Right Tube",
+      "izlenme": 96568,
+      "tarih": "2026-11-26",
+      "hayvan": "Humpback whale",
+      "dil": "en"
+    },
+    {
+      "baslik": "Why Sharks Fear Dolphins: Smartest Ocean Defense! #Shorts #Shark #Dolphin",
+      "kanal": "Ajoob Facts 2.0\n",
+      "izlenme": 95789,
+      "tarih": "2026-11-24",
+      "hayvan": "Dolphin",
+      "dil": "en"
+    },
+    {
+      "baslik": "The Blind Fish That Chokes Sharks With Instant Slime 🦈🫧 #shorts",
+      "kanal": "EasterEggEarth",
+      "izlenme": 95609,
+      "tarih": "2026-11-22",
+      "hayvan": "Shark",
+      "dil": "en"
+    },
+    {
+      "baslik": "Mavi Balinalar Bebekken Bile O Kadar Büyük Ki!  #ilginçbilgiler #bilim #doğa",
+      "kanal": "CybermonkBelgesel",
+      "izlenme": 50753,
+      "tarih": "2026-11-04",
+      "hayvan": "Whale",
+      "dil": "tr"
+    },
+    {
+      "baslik": "The SECOND-LARGEST Shark on Earth Is TERRIFYING! 😨💀 #facts #marinemystery #sharkworld #ocean",
+      "kanal": "Abyssora",
+      "izlenme": 49535,
+      "tarih": "2026-11-15",
+      "hayvan": "Shark",
+      "dil": "en"
+    },
+    {
+      "baslik": "Why Humpback Whales Are the Ocean's Bodyguards 🐋 #whale #ocean",
+      "kanal": "Wild Pause",
+      "izlenme": 48983,
+      "tarih": "2026-11-30",
+      "hayvan": "Humpback whale",
+      "dil": "en"
+    },
+    {
+      "baslik": "Octopus vs Red Handfish — The Walking Fish 🐙 #Shorts",
+      "kanal": "PrimalX",
+      "izlenme": 48022,
+      "tarih": "2026-11-26",
+      "hayvan": "Octopus",
+      "dil": "en"
+    },
+    {
+      "baslik": "Bilim İnsanları Neden Okyanusa Timsah Attı? 🧪 #ilginç #bilim #shorts",
+      "kanal": "VAY CANINA!",
+      "izlenme": 44715,
+      "tarih": "2026-11-25",
+      "hayvan": "Crocodile",
+      "dil": "tr"
+    },
+    {
+      "baslik": "How Do Sea Lions Walk on Land? | Meet the Animals | Little Fox | #shorts",
+      "kanal": "Little Fox - Kids Stories and Songs",
+      "izlenme": 37978,
+      "tarih": "2026-11-06",
+      "hayvan": "Lion",
+      "dil": "en"
+    },
+    {
+      "baslik": "How Does This Baby Seal Find Mom? 😱🦭 #shortvideo",
+      "kanal": "FactSpira",
+      "izlenme": 35477,
+      "tarih": "2026-11-25",
+      "hayvan": "Seal",
+      "dil": "en"
+    },
+    {
+      "baslik": "Pearlfish and Sea Cucumber: The Weirdest Ocean Relationship 🐟",
+      "kanal": "Born Hunted",
+      "izlenme": 31546,
+      "tarih": "2026-11-23",
+      "hayvan": "Sea cucumber",
+      "dil": "en"
+    },
+    {
+      "baslik": "Why Do Barnacles Stick SO TIGHTLY to Whales and Ships? #whale",
+      "kanal": "Fact Varse",
+      "izlenme": 31473,
+      "tarih": "2026-11-23",
+      "hayvan": "Whale",
+      "dil": "en"
+    },
+    {
+      "baslik": "The Smart Beluga Whale! #shorts",
+      "kanal": "Nature lens Beauty",
+      "izlenme": 31440,
+      "tarih": "2026-11-24",
+      "hayvan": "Whale",
+      "dil": "en"
+    },
+    {
+      "baslik": "Can an Octopus Survive After Losing Its Arms? #shorts #shortvideo #shortsfeed #facts",
+      "kanal": "Ravi Shankar Unfold",
+      "izlenme": 29944,
+      "tarih": "2026-11-24",
+      "hayvan": "Octopus",
+      "dil": "en"
+    },
+    {
+      "baslik": "Why Do Divers Smash Every Sea Urchin Shell Underwater? 🐙 #facts #shorts",
+      "kanal": "KYNIC",
+      "izlenme": 28213,
+      "tarih": "2026-11-24",
+      "hayvan": "Sea urchin",
+      "dil": "en"
+    },
+    {
+      "baslik": "😱 Strange Creatures on Whale's Body! 🐋 #shorts #WhaleFacts #AnimalFacts #shortsfeed",
+      "kanal": "Gyan Spark X",
+      "izlenme": 27726,
+      "tarih": "2026-11-23",
+      "hayvan": "Whale",
+      "dil": "en"
+    },
+    {
+      "baslik": "Why Are Whales Covered in These Strange Creatures?! 😱🐋 #shorts #trending #facts",
+      "kanal": "USAFyra Facts",
+      "izlenme": 27125,
+      "tarih": "2026-11-24",
+      "hayvan": "Whale",
+      "dil": "en"
+    },
+    {
+      "baslik": "This GHOST SHARK Is Straight Out of a Nightmare!😨💀 #marinemystery #seamonster #ghostshark #ocean",
+      "kanal": "Abyssora",
+      "izlenme": 26878,
+      "tarih": "2026-11-26",
+      "hayvan": "Shark",
+      "dil": "en"
+    },
+    {
+      "baslik": "Scientists Finally Captured the Giant Squid on Camera!  #shorts",
+      "kanal": "jaru",
+      "izlenme": 25714,
+      "tarih": "2026-11-28",
+      "hayvan": "Giant squid",
+      "dil": "en"
+    }
+  ]
+}
