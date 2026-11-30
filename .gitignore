@@ -15,6 +15,7 @@ cikti/
 calisma/
 *.mp4
 *.mp3
+!assets/muzik/**/*.mp3
 *.ass
 
 # Python
