@@ -156,8 +156,8 @@ def run(coin, b, btc, L=12, R=4):
         bullRev = c[i] > o[i] and c[i] > c[i-1] and (c[i] - l[i]) / cr >= 0.5
         bearRev = c[i] < o[i] and c[i] < c[i-1] and (h[i] - c[i]) / cr >= 0.5
         mn3 = min(rs[i], rs[i-1], rs[i-2]); mx3 = max(rs[i], rs[i-1], rs[i-2])
-        rawL = c[i] > e200[i] and e50[i] >= e200[i] * 0.99 and aS is not None and bullRev and bL and rs[i] > rs[i-1] and (mn3 < 44 or mn3 > aSR + 2) and c[i] >= aS - 0.25 * at[i]
-        rawS = c[i] < e200[i] and e50[i] <= e200[i] * 1.01 and aR is not None and bearRev and bS and rs[i] < rs[i-1] and (mx3 > 56 or mx3 < aRR - 2) and c[i] <= aR + 0.25 * at[i]
+        rawL = c[i] > e200[i] and e50[i] >= e200[i] * 0.99 and aS is not None and bullRev and bL and rs[i] > rs[i-1] and (mn3 < 44 or (aSR is not None and mn3 > aSR + 2)) and c[i] >= aS - 0.25 * at[i]
+        rawS = c[i] < e200[i] and e50[i] <= e200[i] * 1.01 and aR is not None and bearRev and bS and rs[i] < rs[i-1] and (mx3 > 56 or (aRR is not None and mx3 < aRR - 2)) and c[i] <= aR + 0.25 * at[i]
         ap = at[i] / c[i] * 100
         safe = body50[i] >= 0.42 and 0.8 <= ap <= 5.5
         volOk = MIN_HACIM_M <= 0 or qv[i] >= MIN_HACIM_M
