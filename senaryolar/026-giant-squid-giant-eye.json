@@ -1,0 +1,58 @@
+{
+  "seri_no": 26,
+  "konu": "Giant squid eye is as big as a dinner plate",
+  "hayvan": "giant squid",
+  "format": "olcek",
+  "mood": "mysterious",
+  "vurgu": { "en": "EERIE!", "tr": "ÜRKÜTÜCÜ!" },
+  "kanca_yazisi": { "en": "Who has the biggest eye?", "tr": "Dünyanın en büyük gözü kimde?" },
+  "sabit_yorum": { "en": "Which deep-sea creature should we cover next? 👇", "tr": "Sıradaki derin deniz canlısı hangisi olsun? 👇" },
+  "yayin": {
+    "en": {
+      "baslik": "Why is the giant squid's eye as big as a basketball?",
+      "aciklama": "Why does the giant squid have such a huge eye? A Lund University-led study in Current Biology (2012) measured eyes about 27 cm across.",
+      "hashtagler": ["#giantsquid", "#deepsea", "#ocean", "#shorts"]
+    },
+    "tr": {
+      "baslik": "Dev kalamarın gözü neden basketbol topu kadar?",
+      "aciklama": "Dev kalamarın gözü neden bu kadar büyük? Lund Üniversitesi öncülüğündeki 2012 tarihli Current Biology çalışması yaklaşık 27 santimetrelik gözleri inceledi.",
+      "hashtagler": ["#devkalamar", "#derindeniz", "#okyanus", "#bilgi", "#shorts"]
+    }
+  },
+  "kaynaklar": [
+    "https://ui.adsabs.harvard.edu/abs/2012CBio...22..683N",
+    "https://www.nationalgeographic.com/animals/article/120315-giant-squid-eyes-basketball-whales-nilsson-science",
+    "https://www.discovermagazine.com/giant-squid-what-big-eyes-you-have-all-the-better-to-spot-sperm-whales-with-my-dear-8303"
+  ],
+  "bolumler": [
+    {
+      "arama": "squid eye closeup",
+      "cumleler": [
+        { "tr": "Bu bir dev kalamar.", "en": "This is a giant squid." },
+        { "tr": "Gözü basketbol topu kadar.", "en": "Its eye is the size of a basketball." }
+      ]
+    },
+    {
+      "arama": "squid deep sea",
+      "cumleler": [
+        { "tr": "Yaklaşık yirmi yedi santimetre.", "en": "About 27 centimeters across." },
+        { "tr": "Başka hayvanların gözlerinden en az iki kat büyük.", "en": "At least twice any other animal's eye." }
+      ]
+    },
+    {
+      "arama": "squid swimming dark",
+      "cumleler": [
+        { "tr": "Peki neden bu kadar büyük?", "en": "So why so big?" },
+        { "tr": "İsveçli bilim insanlarına göre cevap, kaşalot.", "en": "Swedish scientists say: the sperm whale." }
+      ]
+    },
+    {
+      "arama": "squid ocean night",
+      "gerilim": true,
+      "cumleler": [
+        { "tr": "Kaşalot dalınca etraftaki minik canlılar ışık saçar.", "en": "A diving sperm whale makes tiny creatures glow." },
+        { "tr": "Dev göz bu ışığı yüz yirmi metreden fark eder.", "en": "The giant eye spots it from 120 meters away." }
+      ]
+    }
+  ]
+}

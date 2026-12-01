@@ -1,0 +1,62 @@
+{
+  "seri_no": 25,
+  "konu": "Wolf (trend 2026-11-30): wolves on an Alaskan island switched to hunting sea otters",
+  "hayvan": "wolf",
+  "format": "karsilasma",
+  "mood": "tense",
+  "vurgu": { "en": "SAVAGE!", "tr": "VAHŞİ!" },
+  "ok": "sag-ust",
+  "kanca_yazisi": { "en": "Their new prey shocked scientists!", "tr": "Kurtların yeni avı şaşırttı!" },
+  "sabit_yorum": { "en": "Would you have guessed wolves could hunt in the sea? 👇", "tr": "Kurtların denizden av yakaladığını tahmin eder miydin? 👇" },
+  "yayin": {
+    "en": {
+      "baslik": "Wolves hunting sea otters: what happened on this Alaskan island?",
+      "aciklama": "Why are wolves on an Alaskan island hunting in the sea? Wolves settled on Pleasant Island near Glacier Bay in 2013, and researchers from Alaska Fish and Game and Oregon State tracked their diet through 689 scat samples.",
+      "hashtagler": ["#wolf", "#wildlife", "#seaotter", "#shorts"]
+    },
+    "tr": {
+      "baslik": "Kurtlar deniz samuru avlıyor: Alaska adasında ne oldu?",
+      "aciklama": "Kurtlar Alaska'daki bir adada neden denizden av yakalıyor? Kurtlar 2013'te Glacier Bay yakınındaki Pleasant Adası'na yerleşti; Alaska Balıkçılık ve Av Dairesi ile Oregon State araştırmacıları beslenmelerini 689 dışkı örneğiyle izledi.",
+      "hashtagler": ["#kurt", "#yırtıcıhayvanlar", "#hayvanlar", "#vahşidoğa", "#shorts"]
+    }
+  },
+  "kaynaklar": [
+    "https://www.eurekalert.org/news-releases/977066",
+    "https://www.smithsonianmag.com/smart-news/in-alaska-hungry-wolves-have-started-eating-sea-otters-180981509/",
+    "https://www.livescience.com/wolves-hunting-sea-otters-in-alaska"
+  ],
+  "bolumler": [
+    {
+      "arama": "wolf open mouth teeth",
+      "gerilim": true,
+      "cumleler": [
+        { "tr": "Bir kurt sürüsü, avını denizden çıkardı.", "en": "A wolf pack pulled its prey from the sea." },
+        { "tr": "Av, bir deniz samuru.", "en": "The prey: a sea otter." }
+      ]
+    },
+    {
+      "arama": "wolf hunting stalking",
+      "gerilim": true,
+      "cumleler": [
+        { "tr": "Kurtlar samuru sinsice izliyor.", "en": "The wolves stalk the otter." },
+        { "tr": "Öldürüp kıyıdan yukarı sürüklüyor.", "en": "They kill it and drag it up the shore." }
+      ]
+    },
+    {
+      "arama": "gray wolf forest",
+      "cumleler": [
+        { "tr": "Kurtlar 2013'te Alaska'da bir adaya yerleşti.", "en": "Wolves settled on an Alaskan island in 2013." },
+        { "tr": "Birkaç yılda adadaki geyikleri neredeyse bitirdiler.", "en": "Within a few years, they ate most of its deer." }
+      ]
+    },
+    {
+      "arama": "wolf eyes closeup",
+      "cumleler": [
+        { "tr": "Ama aç kalmadılar.", "en": "But they didn't go hungry." },
+        { "tr": "Bilim insanları dışkılarını inceledi.", "en": "Scientists studied their scat." },
+        { "tr": "Menünün yarıdan fazlası deniz samuruydu.", "en": "Over half the menu was sea otter." },
+        { "tr": "Geyik ise yalnızca yüzde yedi.", "en": "Deer? Just seven percent." }
+      ]
+    }
+  ]
+}

@@ -5,14 +5,14 @@
 # Günlük görev yukarıdan aşağı sıradaki 2 işaretsiz konuyu alır.
 # İşaretsiz konu 5'in altına inince 10 yeni konu eklenir (~6 deniz, ~4 kara).
 
-- [ ] (kara) Wolf (trend 2026-11-30; özgün bir şaşırtıcı bilgi seç)
+- [x] (kara) Wolf (trend 2026-11-30; özgün bir şaşırtıcı bilgi seç) -> senaryolar/025-wolves-hunt-sea-otters.json
 - [x] (kara) Horned lizard squirts blood from its eyes at coyotes (çatışma; arama ifadesi: "kan fışkırtan kertenkele") -> senaryolar/019-horned-lizard-blood-squirt.json
 - [x] (deniz) Sacculina barnacle turns crabs into zombie caretakers (parazit; hayvan: crab) -> senaryolar/020-sacculina-zombie-crab.json
 - [x] (kara) Emerald jewel wasp turns a cockroach into a zombie (çatışma; arama ifadesi: "zümrüt yaban arısı") -> senaryolar/021-jewel-wasp-zombie-cockroach.json
 - [x] (deniz) Giant Pacific octopus: world's largest octopus, mother starves guarding eggs (arama ifadesi: "dünyanın en büyük ahtapotu") -> senaryolar/022-giant-pacific-octopus-mother.json
 - [x] (kara) Shoebill: older chick kills its sibling (çatışma; arama ifadesi: "pabuç gagalı leylek") -> senaryolar/023-shoebill-chick-siblicide.json
 - [x] (kara) Toxoplasma makes rats lose their fear of cats (parazit; hayvan: rat) -> senaryolar/024-toxoplasma-fearless-rat.json
-- [ ] (deniz) Giant squid eye is as big as a dinner plate (format: olcek; arama ifadesi: "dev kalamar")
+- [x] (deniz) Giant squid eye is as big as a dinner plate (format: olcek; arama ifadesi: "dev kalamar") -> senaryolar/026-giant-squid-giant-eye.json
 - [ ] (deniz) Top 3 deadliest venomous sea creatures: stonefish, cone snail, box jellyfish (format: geri_sayim; çatışma)
 - [ ] (kara) Saltwater crocodile: strongest bite ever measured (format: olcek; çatışma; arama ifadesi: "tuzlu su timsahı")
 - [ ] (deniz) Top 3 largest ocean predators: great white shark, orca, sperm whale (format: geri_sayim; çatışma)
