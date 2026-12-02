@@ -1,0 +1,64 @@
+{
+  "seri_no": 27,
+  "konu": "Top 3 deadliest venomous sea creatures: stonefish, cone snail, box jellyfish",
+  "hayvan": "box jellyfish",
+  "format": "geri_sayim",
+  "mood": "tense",
+  "vurgu": { "en": "DEADLY!", "tr": "ÖLÜMCÜL!" },
+  "kanca_yazisi": { "en": "Never touch these!", "tr": "Bunlara sakın dokunma!" },
+  "sabit_yorum": {
+    "en": "Which one would scare you most while swimming? 👇",
+    "tr": "Yüzerken hangisiyle karşılaşmak seni en çok korkuturdu? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Stonefish, cone snail, box jellyfish: which is deadliest?",
+      "aciklama": "Stonefish, cone snail or box jellyfish: which sea creature is the deadliest? NOAA calls the Australian box jellyfish the most venomous marine animal.",
+      "hashtagler": ["#boxjellyfish", "#venomousanimals", "#ocean", "#shorts"]
+    },
+    "tr": {
+      "baslik": "Taş balığı, koni salyangozu, kutu denizanası: en ölümcülü?",
+      "aciklama": "Taş balığı, koni salyangozu ve kutu denizanası: denizin en zehirli canlılarından hangisi bir numara? Avustralya Müzesi'ne göre taş balığının sırtında 13 zehirli diken var.",
+      "hashtagler": ["#kutudenizanası", "#zehirlihayvanlar", "#deniz", "#belgesel", "#shorts"]
+    }
+  },
+  "kaynaklar": [
+    "https://oceanservice.noaa.gov/facts/box-jellyfish.html",
+    "https://animaldiversity.org/accounts/Chironex_fleckeri",
+    "https://australian.museum/learn/animals/fishes/reef-stonefish-synanceia-verrucosa-bloch-schneider-1801/",
+    "https://www.nationalgeographic.com/animals/invertebrates/facts/geography-cone",
+    "https://pubmed.ncbi.nlm.nih.gov/27285461/"
+  ],
+  "bolumler": [
+    {
+      "hayvan": "stonefish",
+      "arama": "stonefish reef",
+      "cumleler": [
+        { "tr": "Bunlara denizde sakın dokunma.", "en": "Never touch these in the sea." },
+        { "tr": "Üç. Taş balığı.", "en": "Three. The stonefish." },
+        { "tr": "Kaya gibi görünür, on üç zehirli dikeni var.", "en": "It looks like a rock, with 13 venomous spines." },
+        { "tr": "Dünyanın en zehirli balığı.", "en": "The world's most venomous fish." }
+      ]
+    },
+    {
+      "hayvan": "cone snail",
+      "arama": "cone snail",
+      "cumleler": [
+        { "tr": "İki. Koni salyangozu.", "en": "Two. The cone snail." },
+        { "tr": "Avına zıpkın gibi bir diş fırlatır.", "en": "It fires a harpoon-like tooth at prey." },
+        { "tr": "Panzehiri yok.", "en": "There is no antivenom." }
+      ]
+    },
+    {
+      "hayvan": "box jellyfish",
+      "arama": "box jellyfish",
+      "gerilim": true,
+      "cumleler": [
+        { "tr": "Ve bir numara, kutu denizanası.", "en": "And number one: the box jellyfish." },
+        { "tr": "Okyanusun en zehirli hayvanı sayılır.", "en": "Considered the most venomous marine animal." },
+        { "tr": "Sokması birkaç dakikada öldürebilir.", "en": "Its sting can kill within minutes." },
+        { "tr": "Üstelik gövdesi şeffaftır.", "en": "And its body is transparent." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "seri_no": 28,
+  "konu": "Saltwater crocodile: strongest bite ever measured",
+  "hayvan": "saltwater crocodile",
+  "format": "olcek",
+  "mood": "epic",
+  "vurgu": { "en": "MONSTER!", "tr": "CANAVAR!" },
+  "ok": "sag-ust",
+  "kanca_yazisi": { "en": "This bite holds the record", "tr": "Bu ısırık kaç kilo?" },
+  "sabit_yorum": {
+    "en": "Which animal should we compare next? 👇",
+    "tr": "Sırada hangi hayvanın gücünü ölçelim? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Saltwater crocodile: the strongest bite ever measured",
+      "aciklama": "How strong is a saltwater crocodile's bite? Gregory Erickson's Florida State University team measured all 23 living crocodilian species (PLoS ONE, 2012).",
+      "hashtagler": ["#saltwatercrocodile", "#crocodile", "#animals", "#shorts"]
+    },
+    "tr": {
+      "baslik": "Tuzlu su timsahı ne kadar güçlü ısırır?",
+      "aciklama": "Tuzlu su timsahı ne kadar güçlü ısırır? Florida State Üniversitesi'nden Gregory Erickson'ın ekibi yaşayan 23 timsah türünün ısırığını ölçtü (PLoS ONE, 2012).",
+      "hashtagler": ["#tuzlusutimsahı", "#yırtıcıhayvanlar", "#hayvanlar", "#vahşidoğa", "#shorts"]
+    }
+  },
+  "kaynaklar": [
+    "https://www.sciencedaily.com/releases/2012/03/120316093427.htm",
+    "https://www.eurekalert.org/news-releases/611994",
+    "https://www.nationalgeographic.com/animals/article/120315-crocodiles-bite-force-erickson-science-plos-one-strongest",
+    "https://www.livescience.com/animals/alligators-crocodiles/if-you-can-bench-press-a-car-you-are-good-to-go-inside-the-incredible-bite-force-of-crocodiles"
+  ],
+  "bolumler": [
+    {
+      "arama": "crocodile open mouth",
+      "cumleler": [
+        { "tr": "Bu bir tuzlu su timsahı.", "en": "This is a saltwater crocodile." },
+        { "tr": "Dünyanın en güçlü ısırığı onda.", "en": "It has the strongest bite on Earth." }
+      ]
+    },
+    {
+      "arama": "crocodile teeth closeup",
+      "gerilim": true,
+      "cumleler": [
+        { "tr": "Bilim insanları beş metrelik bir timsahı ölçtü.", "en": "Scientists measured a five-meter croc." },
+        { "tr": "Çenesi yaklaşık bin yedi yüz kiloyla kapandı.", "en": "Its jaws closed with about 1,700 kg of force." }
+      ]
+    },
+    {
+      "arama": "crocodile river",
+      "cumleler": [
+        { "tr": "Bir otomobilin ağırlığı kadar.", "en": "That's the weight of a car." },
+        { "tr": "Bir aslan bunun yaklaşık dörtte biriyle ısırır.", "en": "A lion bites with about a quarter of that." }
+      ]
+    },
+    {
+      "arama": "crocodile swimming",
+      "cumleler": [
+        { "tr": "Soyu tükenmiş dev akrabaları ise tahminen on tondan güçlü ısırıyordu.", "en": "Extinct giant relatives likely bit with over ten tons." },
+        { "tr": "Bugün o tahtın varisi ise...", "en": "Today, the heir to that throne..." }
+      ]
+    }
+  ]
+}
