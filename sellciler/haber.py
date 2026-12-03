@@ -36,10 +36,32 @@ KELIMELER = [
     (r"\b(crash\w*|plung\w*|plummet\w*|tumbl\w*|nosedive\w*|soar\w*|surg\w*|skyrocket\w*|rall(y|ies) to record)\b", 1, "sert fiyat hareketi"),
     (r"\b(strategy|microstrategy|saylor|blackrock|tether|binance|coinbase|trump|white house|treasury)\b", 1, "büyük aktör"),
     (r"\b(tariff\w*|war|sanction\w*|default)\b", 1, "makro / jeopolitik"),
+    (r"\b(strategy|microstrategy|saylor|government|mt\.? ?gox|tesla|whale\w*)\b.*\b(sell\w*|sold|dump\w*|transfer\w*|mov\w*)\b.*\b(bitcoin|btc)\b", 2, "büyük satış"),
+    (r"\b(drops?|dismiss\w*|ends?|wins?)\b.*\b(lawsuit|case|charges)\b", 2, "dava sonucu"),
 ]
-KRIPTO = re.compile(r"\b(bitcoin|btc|crypto\w*|ether\w*|eth|stablecoin\w*|binance|coinbase|tether|usdt|usdc|etf|blockchain|defi|altcoin\w*|solana|xrp)\b", re.I)
+KRIPTO = re.compile(r"\b(bitcoin|btc|crypto\w*|ether\w*|eth|stablecoin\w*|binance|coinbase|tether|usdt|usdc|etf|blockchain|defi|altcoin\w*|solana|xrp|ripple|saylor|strategy)\b", re.I)
 ESIK = int(os.environ.get("HABER_ESIK", "3"))
 EN_FAZLA = 5   # bir calismada en fazla bu kadar haber mesaji
+
+# Basligin tonuna gore olasi yon (tahmin degil, haberin tipik etkisi)
+OLUMLU = [r"\b(lift\w*|end\w*|scrap\w*|drop\w*) (the |its )?(ban|lawsuit|case|charges)\b", r"\brate cuts?\b|\bcuts? (interest )?rates?\b",
+          r"\bapprov\w*\b", r"\binflows?\b", r"\b(surg\w*|soar\w*|skyrocket\w*|jump\w*|rall(y|ies|ied)|record high|all-time high|ath)\b",
+          r"\b(reserve|buy\w*|purchas\w*|accumulat\w*|adopt\w*|legal tender)\b", r"\b(dismiss\w*|win\w*|settle\w*|eas\w*)\b",
+          r"\b(stimulus|qe|liquidity injection)\b", r"\b(safe|secure|clarif\w*|debunk\w*|false alarm)\b"]
+OLUMSUZ = [r"\b(hack\w*|exploit\w*|drain\w*|stolen|breach\w*)\b", r"\b(ban|bans|banned|outlaw\w*|crackdown)\b",
+           r"\b(sue[sd]?|lawsuit|charges?|indict\w*|arrest\w*|investigat\w*)\b", r"\b(insolven\w*|bankrupt\w*|collaps\w*|halts?|suspend\w*|freez\w*)\b",
+           r"\b(depeg\w*|de-peg\w*|loses? (its )?peg)\b", r"\brate hikes?\b|\b(raises?|hikes?) (interest )?rates?\b|\bhawkish\b",
+           r"\boutflows?\b", r"\b(crash\w*|plung\w*|plummet\w*|tumbl\w*|slid\w*|slump\w*|sell-?off|dump\w*|liquidat\w*)\b",
+           r"\b(reject\w*|delay\w*|den(y|ies|ied))\b", r"\b(tariff\w*|war|sanction\w*|default\w*)\b", r"\b(quantum|vulnerab\w*|flaw)\b",
+           r"\b(sell\w*|dump\w*|unload\w*)\b.*\b(bitcoin|btc|holdings?)\b"]
+
+def yon(baslik):
+    b = re.sub(r"\b(lift\w*|end\w*|scrap\w*|drop\w*) (the |its )?(ban|lawsuit|case|charges)\b", " olumlu ", baslik, flags=re.I)
+    art = sum(1 for d in OLUMLU if re.search(d, baslik, re.I))
+    eks = sum(1 for d in OLUMSUZ if re.search(d, b, re.I))
+    if eks > art: return "🔻 OLASI DÜŞÜŞ"
+    if art > eks: return "🔺 OLASI YÜKSELİŞ"
+    return "↕️ YÖN BELİRSİZ"
 
 def getir(url):
     req = urllib.request.Request(url, headers=UA)
@@ -83,7 +105,7 @@ def haberler(gorulen, ilk):
             if ilk: continue          # ilk calismada eski haberleri gonderme
             p, etiket = puanla(baslik)
             if p >= ESIK:
-                mesaj.append((p, f"📰 ÖNEMLİ HABER ({ad}) · etki puanı {p}\n{baslik}\nkonu: {', '.join(etiket)}\n{link}"))
+                mesaj.append((p, f"⚠️ DİKKAT HABER VAR · {yon(baslik)}\n{baslik} ({ad})\n{link}"))
         durum.append(f"{ad}: {n} yeni")
     mesaj.sort(key=lambda x: -x[0])
     return [m for _, m in mesaj[:EN_FAZLA]], durum
@@ -109,7 +131,7 @@ def takvim(gorulen):
             gorulen[kimlik] = int(time.time())
             tr_saat = utc.astimezone(TR).strftime("%H:%M")
             tah, onc = ev.findtext("forecast") or "-", ev.findtext("previous") or "-"
-            mesaj.append(f"🗓 ABD VERİSİ {tr_saat}'te (TR) · yüksek etki\n{ad}\nbeklenti {tah} | önceki {onc}\nVeri anında BTC sert oynayabilir; açık işlemin stopunu kontrol et, veriden hemen önce yeni işleme girme.")
+            mesaj.append(f"⚠️ DİKKAT ABD VERİSİ {tr_saat}'te · ↕️ YÖN VERİYE BAĞLI\n{ad} (beklenti {tah}, önceki {onc})\nVeriden önce yeni işleme girme.")
     return mesaj, "takvim: tamam"
 
 def main():
