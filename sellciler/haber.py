@@ -6,7 +6,7 @@ Her 15 dakikada bir calisir:
 Daha once gonderilenler `gorulen.json` dosyasinda tutulur (is akisi bunu ayri bir dalda saklar).
 Haberin YONU (dusus mu yukselis mi) tahmin edilmez; bu bir risk uyarisidir. Yatirim tavsiyesi degildir.
 """
-import json, os, re, sys, time, datetime as dt, urllib.request, html
+import json, os, re, sys, time, datetime as dt, urllib.request, urllib.parse, html
 import xml.etree.ElementTree as ET
 from zoneinfo import ZoneInfo
 
@@ -68,6 +68,18 @@ def getir(url):
     with urllib.request.urlopen(req, timeout=25) as r:
         return r.read()
 
+def cevir(metin):
+    """Basligi Turkceye cevirir; olmazsa Ingilizce birakir."""
+    try:
+        q = urllib.parse.quote(metin)
+        url = f"https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=tr&dt=t&q={q}"
+        veri = json.loads(getir(url))
+        tr = "".join(parca[0] for parca in veri[0] if parca and parca[0]).strip()
+        return tr or metin
+    except Exception as e:
+        print("ceviri hata:", e, file=sys.stderr)
+        return metin
+
 def telegram(text):
     tok, chat = os.environ.get("TG_TOKEN", "").strip(), os.environ.get("TG_CHAT", "").strip()
     if not tok or not chat:
@@ -105,7 +117,7 @@ def haberler(gorulen, ilk):
             if ilk: continue          # ilk calismada eski haberleri gonderme
             p, etiket = puanla(baslik)
             if p >= ESIK:
-                mesaj.append((p, f"⚠️ DİKKAT HABER VAR · {yon(baslik)}\n{baslik} ({ad})\n{link}"))
+                mesaj.append((p, f"⚠️ DİKKAT HABER VAR · {yon(baslik)}\n{cevir(baslik)} ({ad})\n{link}"))
         durum.append(f"{ad}: {n} yeni")
     mesaj.sort(key=lambda x: -x[0])
     return [m for _, m in mesaj[:EN_FAZLA]], durum
@@ -144,6 +156,8 @@ def main():
     m2, d2 = takvim(gorulen)
     tum = m2 + m1
     if os.environ.get("TG_TEST") == "true":
+        ornek = "SEC approves spot Solana ETF"
+        tum.insert(0, f"⚠️ DİKKAT HABER VAR · {yon(ornek)}\n{cevir(ornek)} (örnek mesaj)")
         tum.insert(0, "✅ Sellciler Haber Uyarısı bağlandı\n" + " | ".join(d1 + [d2]) + f"\neşik puanı {ESIK} · ilk çalışma: {ilk}")
     for m in tum:
         telegram(m); time.sleep(1)
