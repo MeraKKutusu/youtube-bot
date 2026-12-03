@@ -92,6 +92,11 @@ def btc_map(b):
     return m
 
 # ---------------------------------------------------------------- strateji (v4.4, "TP1'de tamamini kapat")
+TANI = {}
+HACIM = []
+def tani(k):
+    TANI[k] = TANI.get(k, 0) + 1
+
 def run(coin, b, btc, L=12, R=4):
     n = len(b)
     if n < 260: return None, []
@@ -156,6 +161,19 @@ def run(coin, b, btc, L=12, R=4):
         bullRev = c[i] > o[i] and c[i] > c[i-1] and (c[i] - l[i]) / cr >= 0.5
         bearRev = c[i] < o[i] and c[i] < c[i-1] and (h[i] - c[i]) / cr >= 0.5
         mn3 = min(rs[i], rs[i-1], rs[i-2]); mx3 = max(rs[i], rs[i-1], rs[i-2])
+        son30 = b[i]["t"] >= (time.time() - 30 * 86400) * 1000
+        if son30:
+            yapiL = c[i] > e200[i] and e50[i] >= e200[i] * 0.99 and aS is not None and bullRev and rs[i] > rs[i-1] and (mn3 < 44 or mn3 > aSR + 2) and c[i] >= aS - 0.25 * at[i]
+            yapiS = c[i] < e200[i] and e50[i] <= e200[i] * 1.01 and aR is not None and bearRev and rs[i] < rs[i-1] and (mx3 > 56 or mx3 < aRR - 2) and c[i] <= aR + 0.25 * at[i]
+            if yapiL or yapiS:
+                tani("1_ham_sinyal")
+                if (yapiL and not bL) or (yapiS and not bS): tani("2_btc_yonu_eledi")
+                else:
+                    ap_ = at[i] / c[i] * 100
+                    if not (body50[i] >= 0.42 and 0.8 <= ap_ <= 5.5): tani("3_mum_volatilite_eledi")
+                    elif big: tani("4_buyuk_coin_eledi")
+                    elif not (MIN_HACIM_M <= 0 or qv[i] >= MIN_HACIM_M): tani("5_hacim_eledi")
+                    else: tani("6_gecti")
         rawL = c[i] > e200[i] and e50[i] >= e200[i] * 0.99 and aS is not None and bullRev and bL and rs[i] > rs[i-1] and (mn3 < 44 or (aSR is not None and mn3 > aSR + 2)) and c[i] >= aS - 0.25 * at[i]
         rawS = c[i] < e200[i] and e50[i] <= e200[i] * 1.01 and aR is not None and bearRev and bS and rs[i] < rs[i-1] and (mx3 > 56 or (aRR is not None and mx3 < aRR - 2)) and c[i] <= aR + 0.25 * at[i]
         ap = at[i] / c[i] * 100
@@ -258,6 +276,7 @@ def main():
         r = run(coin, b, btc)
         if r[0] is None and len(r) == 2: continue
         pos, sigs, trades, info = r
+        HACIM.append(info['qv'])
         if pos is not None: acik.append(pos)
         sonuc = {x["t"]: (x["why"], x["R"]) for x in trades}
         kapanan += [x for x in trades if x["cikis_t"] == btcb[-1]["t"]]
@@ -265,6 +284,7 @@ def main():
             if s["t"] >= cut and s["acildi"]:
                 s["sonuc"] = sonuc.get(s["t"]); son.append(s)   # sadece stratejinin gercekten acacagi sinyaller
         time.sleep(0.05)
+    hv = sorted(x for x in HACIM if x is not None); HACIM[:] = [round(hv[len(hv)//4],2), round(hv[len(hv)//2],2), round(hv[3*len(hv)//4],2)] if hv else []
     acik.sort(key=lambda s: -s["t"]); son.sort(key=lambda s: -s["t"])
     # ---- Telegram: sadece SON KAPANAN mumda olusan yeni giris ve acil kapat
     son_mum = btcb[-1]["t"]
@@ -291,7 +311,7 @@ def main():
         telegram("\n\n".join(msgs) + "\n\n(aynı anda en fazla 2 işlem | SL ve TP emirlerini hemen koy)")
     os.makedirs("docs", exist_ok=True)
     open("docs/index.html", "w", encoding="utf-8").write(page(acik, son, btc_line, durum, now))
-    json.dump(dict(guncelleme=now, telegram=TG_DURUM, tg_test=os.environ.get("TG_TEST", ""), acik=acik, son=son), open("docs/data.json", "w"), default=str, ensure_ascii=False)
+    json.dump(dict(guncelleme=now, tani=TANI, hacim_medyan=HACIM, telegram=TG_DURUM, tg_test=os.environ.get("TG_TEST", ""), acik=acik, son=son), open("docs/data.json", "w"), default=str, ensure_ascii=False)
     print(durum, "| acik", len(acik), "| son sinyal", len(son))
 
 if __name__ == "__main__":
