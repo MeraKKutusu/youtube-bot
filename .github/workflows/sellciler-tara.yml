@@ -28,7 +28,7 @@ jobs:
       - name: 161 coini tara
         working-directory: sellciler
         env:
-          KASA: "250"
+          KASA: ${{ vars.KASA || '250' }}   # gercek kasan: GitHub > Settings > Secrets and variables > Actions > Variables > KASA
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
           TG_CHAT: ${{ secrets.TG_CHAT }}
           TG_TEST: ${{ github.event_name == 'workflow_dispatch' && inputs.telegram_test }}

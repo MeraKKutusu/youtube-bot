@@ -12,7 +12,12 @@ import urllib.request
 KASA        = float(os.environ.get("KASA", "250"))   # USDT
 TEMINAT_PCT = 25.0      # kasanin %'si
 KALDIRAC    = 3.0
-MAKS_KAYIP  = 5.0       # tek islemde kasanin %'si (0.94 kayma payi ile)
+MAKS_KAYIP  = float(os.environ.get("MAKS_KAYIP_SHORT", "5.0"))  # SHORT: tek islemde kasanin %'si (0.94 kayma payi ile -> ~%4.7)
+MAKS_KAYIP_LONG = float(os.environ.get("MAKS_KAYIP_LONG", "2.0"))  # LONG: ~%1.9 (backtest: long zayif, kucuk riskle dengeleyici)
+MAKS_ACIK   = 2         # ayni anda en fazla acik islem (portfoy)
+DD_KADEME   = [(20.0, 0.25), (10.0, 0.5)]   # sistem kasasi zirveden %20+ dususte risk x0.25, %10+ dususte x0.5
+DINAMIK     = os.environ.get("DINAMIK", "1") == "1"
+DD_PENCERE  = 60        # gun: dusus son 60 gunun zirvesine gore
 MALIYET     = 0.08      # % tek yon
 TP_R        = 1.10
 MIN_HACIM_M = float(os.environ.get("MIN_HACIM_M", "0.3"))  # 4H ort. SPOT hacim x fiyat (milyon USDT); vadeli hacim spotun birkac kati -> TradingView .P grafigindeki 2M filtresine yaklasik denk
@@ -26,6 +31,8 @@ API = ["https://data-api.binance.vision/api/v3/klines", "https://api.binance.com
 TR = dt.timezone(dt.timedelta(hours=3))
 H4 = 4 * 3600 * 1000
 
+CANLI = {}
+
 def klines(sym):
     last = None
     for base in API:
@@ -35,6 +42,8 @@ def klines(sym):
                 with urllib.request.urlopen(url, timeout=20) as r:
                     rows = json.loads(r.read())
                 now = time.time() * 1000
+                if rows and rows[-1][6] >= now:                 # olusan (canli) mum: girisi kontrol icin sakla
+                    x = rows[-1]; CANLI[sym] = dict(t=int(x[0]), o=float(x[1]), h=float(x[2]), l=float(x[3]), c=float(x[4]))
                 rows = [x for x in rows if x[6] < now]          # sadece kapanmis mumlar
                 return [dict(t=int(x[0]), o=float(x[1]), h=float(x[2]), l=float(x[3]), c=float(x[4]), v=float(x[5])) for x in rows]
             except urllib.error.HTTPError as e:
@@ -189,11 +198,12 @@ def run(coin, b, btc, L=12, R=4):
         uR = rd + c[i] * costRt
         qF = KASA * TEMINAT_PCT / 100 * KALDIRAC / c[i]
         qC = KASA * KALDIRAC * 0.95 / c[i]
-        qL = KASA * MAKS_KAYIP * 0.94 / 100 / uR if MAKS_KAYIP > 0 else qF
+        mk = MAKS_KAYIP_LONG if d == 1 else MAKS_KAYIP
+        qL = KASA * mk * 0.94 / 100 / uR if mk > 0 else qF
         q = min(qF, qC, qL)
         sig = dict(coin=coin, d=d, t=b[i]["t"], sig=c[i], sl=c[i] - d * rd, tp=c[i] + d * TP_R * rd, rd=rd,
                    q=q, teminat=q * c[i] / KALDIRAC, kayip=q * uR / KASA * 100, kasa5=qL < min(qF, qC),
-                   uygun=(not big) and volOk, neden=("büyük coin" if big else "hacim düşük" if not volOk else ""))
+                   uygun=(not big) and volOk, qv=qv[i], neden=("büyük coin" if big else "hacim düşük" if not volOk else ""))
         canOpen = pos is None and pend is None and (i - last_exit >= 2) and sig["uygun"]
         sig["acildi"] = canOpen
         signals.append(sig)
@@ -202,6 +212,63 @@ def run(coin, b, btc, L=12, R=4):
     if pend is not None:        # son mumda sinyal: emir bir sonraki acilista dolacak
         pos = dict(pend, E=None, bar=n)
     return pos, signals, trades, dict(qv=qv[-1], son=b[-1]["c"], big=big)
+
+# ---------------------------------------------------------------- portfoy (en fazla 2 islem + dususte risk azaltma)
+def risk_carpan(dd):
+    if not DINAMIK: return 1.0
+    for esik, k in DD_KADEME:
+        if dd >= esik: return k
+    return 1.0
+
+def boyut(d, E, sl, kasa, carpan=1.0):
+    """Gercek giris fiyatina gore miktar. Donus: (miktar, stopta kayip % kasa, %kasa sinirina takildi mi)."""
+    costRt = 2 * MALIYET / 100
+    uR = abs(E - sl) + E * costRt
+    mk = (MAKS_KAYIP_LONG if d == 1 else MAKS_KAYIP) * carpan
+    qF = kasa * TEMINAT_PCT / 100 * KALDIRAC / E
+    qC = kasa * KALDIRAC * 0.95 / E
+    qL = kasa * mk * 0.94 / 100 / uR if mk > 0 else qF
+    q = min(qF, qC, qL)
+    return q, q * uR / kasa * 100, qL < min(qF, qC)
+
+def portfoy(adaylar):
+    """adaylar: dict(coin, d, t, E, sl, cikis_t, cikis, qv). cikis_t None -> hala acik.
+    Kronolojik; ayni anda en fazla MAKS_ACIK. Ayni mumda birden fazla sinyal: once short, sonra hacmi yuksek olan.
+    Bir islem, ondan once acilan islemin cikis mumunda acilamaz (temkinli; cikis mum icinde olabilir).
+    Kasa bilesik (% olarak); her girisin risk carpani o anki dususe gore. Donus: (alinanlar, atlananlar, durum)."""
+    INF = float("inf")
+    sira = sorted(adaylar, key=lambda x: (x["t"], x["d"], -(x.get("qv") or 0)))
+    acik, al, atla = [], [], []
+    for x in sira:
+        g = x["t"] + H4
+        acik = [a for a in acik if (a["cikis_t"] if a["cikis_t"] is not None else INF) >= g]
+        if len(acik) >= MAKS_ACIK:
+            x["atlandi"] = [a["coin"] for a in acik]; atla.append(x); continue
+        acik.append(x); al.append(x)
+    # dusus, son DD_PENCERE gunun zirvesine gore olculur: kasa toparlanmasa da risk zamanla normale doner (ceyrek riskte takili kalmaz)
+    eq = 100.0; gecmis = [(0, 100.0)]; dd_max = 0.0; pk_g = 100.0; costRt = 2 * MALIYET / 100
+    pencere = DD_PENCERE * 86400 * 1000
+    def dd_su(an):
+        pk = max([e for tt, e in gecmis if tt >= an - pencere] + [eq])
+        return (pk - eq) / pk * 100
+    kapanis = sorted((x for x in al if x["cikis_t"] is not None and x.get("E")), key=lambda x: x["cikis_t"])
+    k = 0
+    def uygula(y):
+        nonlocal eq, pk_g, dd_max
+        if "pnl" in y:
+            eq *= 1 + y["pnl"] / 100; gecmis.append((y["cikis_t"], eq)); pk_g = max(pk_g, eq); dd_max = max(dd_max, (pk_g - eq) / pk_g * 100)
+    for x in sorted(al, key=lambda x: x["t"]):
+        g = x["t"] + H4
+        while k < len(kapanis) and kapanis[k]["cikis_t"] < g:
+            uygula(kapanis[k]); k += 1
+        x["dd"] = dd_su(g); x["carpan"] = risk_carpan(x["dd"])
+        if x.get("E") and x["cikis_t"] is not None:
+            q, _, _ = boyut(x["d"], x["E"], x["sl"], 1.0, x["carpan"])
+            x["pnl"] = (x["d"] * (x["cikis"] - x["E"]) - costRt * x["E"]) * q * 100
+    while k < len(kapanis):
+        uygula(kapanis[k]); k += 1
+    dd = dd_su(time.time() * 1000)
+    return al, atla, dict(kasa_pct=eq - 100, dd=dd, dd_max=dd_max, carpan=risk_carpan(dd))
 
 def fmt(x):
     if x is None: return "-"
@@ -232,12 +299,12 @@ h1{font-size:18px;margin:4px 0 2px;color:#facc15}.k{color:#94a3b8;font-size:13px
         return (f'<div class="c {cls}">{head}{acil}<div class="row"><span>{giris}</span><span class="k">{t}</span></div>'
                 f'<div class="row"><span class="r">SL {fmt(s["sl"])}</span><span class="g">TP {fmt(s["tp"])}</span></div>'
                 f'<div class="row"><span>miktar {fmt(s["q"])} | teminat {s["teminat"]:.2f} | {KALDIRAC:g}x</span>'
-                f'<span>{"<span class=o>%5 KASA</span>" if s["kasa5"] else ""}</span></div><div class="k">stop olursa kayıp ≈ kasanın %{s["kayip"]:.1f}{extra}</div></div>')
+                f'<span>{"<span class=o>%KASA SINIRI</span>" if s["kasa5"] else ""}</span></div><div class="k">stop olursa kayıp ≈ kasanın %{s["kayip"]:.1f}{extra}</div></div>')
     acik_html = "".join(card(s) for s in acik) or '<div class="c k">Şu an açık işlem yok.</div>'
     son_html = "".join(card(s, False) for s in son) or f'<div class="c k">Son {SON_SINYAL_GUN} günde sinyal yok.</div>'
     return f"""<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="refresh" content="900"><title>Sellciler Tarayıcı</title><style>{css}</style></head><body>
-<h1>SELLCİLER TARAYICI</h1><div class="k">Güncelleme: {now} (TR) · kasa {KASA:g} USDT · %{TEMINAT_PCT:g} teminat × {KALDIRAC:g}x · maks. kayıp %{MAKS_KAYIP:g}</div>
+<h1>SELLCİLER TARAYICI</h1><div class="k">Güncelleme: {now} (TR) · kasa {KASA:g} USDT · %{TEMINAT_PCT:g} teminat × {KALDIRAC:g}x · maks. kayıp short %{MAKS_KAYIP*0.94:.1f} / long %{MAKS_KAYIP_LONG*0.94:.1f}</div>
 <div class="k">{btc_line}</div><div class="k">{durum}</div>
 <h2>AÇIK İŞLEMLER ({len(acik)})</h2>{acik_html}
 <div class="k">Aynı anda en fazla 2 işlem. Girdiğin işlemde SL ve TP emirlerini Binance'e hemen koy.</div>
@@ -270,36 +337,65 @@ def main():
     if not btcb:
         sys.exit("BTC verisi alinamadi")
     btc = btc_map(btcb)
-    acik, son, kapanan = [], [], []; ok = 0; yok = []
+    adaylar, sinyaller = [], []; ok = 0; yok = []
     cut = (time.time() - SON_SINYAL_GUN * 86400) * 1000
+    son_mum = btcb[-1]["t"]
     for coin in coins:
         b = klines(coin + "USDT")
         if not b: yok.append(coin); continue
+        if b[-1]["t"] != son_mum:                      # veri gecikmis: son kapanan mum yok
+            yok.append(coin + "(eski veri)"); continue
         ok += 1
         r = run(coin, b, btc)
         if r[0] is None and len(r) == 2: continue
         pos, sigs, trades, info = r
         HACIM.append(info['qv'])
-        if pos is not None: acik.append(pos)
+        for x in trades: adaylar.append(dict(x, coin=coin))
+        if pos is not None: adaylar.append(dict(pos, coin=coin, cikis_t=None, cikis=None))
         sonuc = {x["t"]: (x["why"], x["R"]) for x in trades}
-        kapanan += [x for x in trades if x["cikis_t"] == btcb[-1]["t"]]
         for s in sigs:
             if s["t"] >= cut and s["acildi"]:
-                s["sonuc"] = sonuc.get(s["t"]); son.append(s)   # sadece stratejinin gercekten acacagi sinyaller
+                s["sonuc"] = sonuc.get(s["t"]); sinyaller.append(s)
         time.sleep(0.05)
     hv = sorted(x for x in HACIM if x is not None); HACIM[:] = [round(hv[len(hv)//4],2), round(hv[len(hv)//2],2), round(hv[3*len(hv)//4],2)] if hv else []
-    acik.sort(key=lambda s: -s["t"]); son.sort(key=lambda s: -s["t"])
-    # ---- Telegram: sadece SON KAPANAN mumda olusan yeni giris ve acil kapat
-    son_mum = btcb[-1]["t"]
+    al, atla, pf = portfoy(adaylar)
+    alinan = {(x["coin"], x["t"]) for x in al}
+    acik = sorted((x for x in al if x["cikis_t"] is None), key=lambda s: -s["t"])
+    kapanan = [x for x in al if x["cikis_t"] == son_mum]
+    yeni_atla = [x for x in atla if x["t"] == son_mum]
+    for p in acik:                                       # sayfadaki miktar: gercek kasa + o anki risk carpani
+        E = p.get("E") or (CANLI.get(p["coin"] + "USDT") or {}).get("o") or p["sig"]
+        p["q"], p["kayip"], p["kasa5"] = boyut(p["d"], E, p["sl"], KASA, p.get("carpan", 1.0)); p["teminat"] = p["q"] * E / KALDIRAC
+    son = []
+    for s in sinyaller:
+        s["portfoy"] = (s["coin"], s["t"]) in alinan
+        if s["portfoy"]: son.append(s)
+    son.sort(key=lambda s: -s["t"])
+    seviye = {1.0: "normal", 0.5: "YARIM (sistem kasası 60 günlük zirveden %10+ aşağıda)", 0.25: "ÇEYREK (sistem kasası 60 günlük zirveden %20+ aşağıda)"}[pf["carpan"]]
+    pf_line = f"Sistem kasası (son ~5,5 ay, maks. 2 işlem): %{pf['kasa_pct']:+.0f} · son 60 gün zirvesinden düşüş %{pf['dd']:.0f} · risk {seviye}"
+    # ---- Telegram: son kapanan mumda olusan yeni giris (gercek acilis fiyatiyla), acil kapat, kapanan islem
     msgs = []
     for p in acik:
         if p.get("E") is None and p["t"] == son_mum:
+            yon = "LONG" if p["d"] == 1 else "SHORT"
+            cv = CANLI.get(p["coin"] + "USDT")
+            E = cv["o"] if cv else p["sig"]
+            q, kayip, kasa5 = boyut(p["d"], E, p["sl"], KASA, p["carpan"])
+            gecersiz = cv and ((p["d"] == -1 and (cv["h"] >= p["sl"] or cv["l"] <= p["tp"])) or (p["d"] == 1 and (cv["l"] <= p["sl"] or cv["h"] >= p["tp"])))
+            sinir = E + p["d"] * 0.3 * p["rd"]           # TP yonunde 0.3R'den fazla kacmissa girme
+            if gecersiz:
+                msgs.append(f"⛔ {yon} {p['coin']}USDT.P — GİRME\nsinyal geldi ama fiyat bu mumda SL ya da TP'ye zaten değdi (SL {fmt(p['sl'])} | TP {fmt(p['tp'])})")
+                continue
             msgs.append(("🟢 LONG GİRİŞ " if p["d"] == 1 else "🔴 SHORT GİRİŞ ") + p["coin"] + "USDT.P"
-                        + f"\nsinyal {fmt(p['sig'])} (şimdi / mum açılışında gir)\nSL {fmt(p['sl'])} | TP {fmt(p['tp'])}"
-                        + f"\nmiktar {fmt(p['q'])} | teminat {p['teminat']:.2f} USDT | {KALDIRAC:g}x" + (" | %5 KASA" if p["kasa5"] else "")
-                        + f"\nstop olursa kayıp ≈ kasanın %{p['kayip']:.1f}")
+                        + f"\ngiriş ~{fmt(E)} (mum açılışı) | şu an {fmt(cv['c']) if cv else '-'}"
+                        + f"\nSL {fmt(p['sl'])} | TP {fmt(p['tp'])}"
+                        + f"\nmiktar {fmt(q)} | teminat {q * E / KALDIRAC:.2f} USDT | {KALDIRAC:g}x" + (" | %KASA SINIRI" if kasa5 else "")
+                        + f"\nstop olursa kayıp ≈ kasanın %{kayip:.1f}" + (f" (risk {seviye.split(' ')[0].lower()})" if p["carpan"] < 1 else "")
+                        + f"\nfiyat {fmt(sinir)} {'üstündeyse' if p['d'] == 1 else 'altındaysa'} girme (kaçmış)")
         if p.get("acil") and p.get("acil_t") == son_mum:
             msgs.append("⚠️ İŞLEM KAPAT " + p["coin"] + "USDT.P (" + ("LONG" if p["d"] == 1 else "SHORT") + ")\nacil: " + p["acil"] + "\nHEMEN KAPAT")
+    for x in yeni_atla:
+        msgs.append(f"⏸ {('LONG' if x['d'] == 1 else 'SHORT')} {x['coin']}USDT.P atlandı: 2 işlem dolu ({', '.join(x['atlandi'])}).\nBu işlemlerden birinde değilsen tarayıcı sayfasındaki SL/TP ile girebilirsin.")
     for x in kapanan:
         ik = "✅" if x["R"] > 0 else "❌"
         msgs.append(f"{ik} İŞLEM KAPANDI {x['coin']}USDT.P ({'LONG' if x['d'] == 1 else 'SHORT'})\n{x['why']} | çıkış ~{fmt(x['cikis'])} | {x['R']:+.2f}R\n(SL/TP emrin Binance'te çalıştıysa yapacak bir şey yok; çalışmadıysa pozisyonu kapat)")
@@ -309,13 +405,13 @@ def main():
     now = dt.datetime.now(TR).strftime("%d.%m.%Y %H:%M")
     if os.environ.get("TG_TEST") == "true":
         ozet = "\n".join(("LONG " if p["d"] == 1 else "SHORT ") + p["coin"] + f" | SL {fmt(p['sl'])} | TP {fmt(p['tp'])}" for p in acik) or "açık işlem yok"
-        telegram(f"✅ Sellciler Tarayıcı bağlandı ({now})\n{durum}\n{btc_line}\n\nAÇIK İŞLEMLER:\n{ozet}")
+        telegram(f"✅ Sellciler Tarayıcı bağlandı ({now})\n{durum}\n{btc_line}\n{pf_line}\n\nAÇIK İŞLEMLER:\n{ozet}")
     if msgs:
-        telegram("\n\n".join(msgs) + "\n\n(aynı anda en fazla 2 işlem | SL ve TP emirlerini hemen koy)")
+        telegram("\n\n".join(msgs) + f"\n\n{pf_line}\n(aynı anda en fazla 2 işlem | SL ve TP emirlerini hemen koy)")
     os.makedirs("docs", exist_ok=True)
-    open("docs/index.html", "w", encoding="utf-8").write(page(acik, son, btc_line, durum, now))
-    json.dump(dict(guncelleme=now, tani={k: (len(v) if isinstance(v, set) else v) for k, v in TANI.items()}, hacim_medyan=HACIM, telegram=TG_DURUM, tg_test=os.environ.get("TG_TEST", ""), acik=acik, son=son), open("docs/data.json", "w"), default=str, ensure_ascii=False)
-    print(durum, "| acik", len(acik), "| son sinyal", len(son))
+    open("docs/index.html", "w", encoding="utf-8").write(page(acik, son, btc_line, durum + "<br>" + pf_line, now))
+    json.dump(dict(guncelleme=now, portfoy=pf, tani={k: (len(v) if isinstance(v, set) else v) for k, v in TANI.items()}, hacim_medyan=HACIM, telegram=TG_DURUM, tg_test=os.environ.get("TG_TEST", ""), acik=acik, son=son, atlanan=atla[-10:]), open("docs/data.json", "w"), default=str, ensure_ascii=False)
+    print(durum, "|", pf_line, "| acik", len(acik), "| son sinyal", len(son))
 
 if __name__ == "__main__":
     main()
