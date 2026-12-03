@@ -15,7 +15,7 @@ KALDIRAC    = 3.0
 MAKS_KAYIP  = 5.0       # tek islemde kasanin %'si (0.94 kayma payi ile)
 MALIYET     = 0.08      # % tek yon
 TP_R        = 1.10
-MIN_HACIM_M = float(os.environ.get("MIN_HACIM_M", "2.0"))  # 4H ort. hacim x fiyat (milyon USDT)
+MIN_HACIM_M = float(os.environ.get("MIN_HACIM_M", "0.3"))  # 4H ort. SPOT hacim x fiyat (milyon USDT); vadeli hacim spotun birkac kati -> TradingView .P grafigindeki 2M filtresine yaklasik denk
 BUYUK_HARIC = True
 BUYUK = set("BTC ETH BNB SOL XRP DOGE ADA TRX AVAX LINK DOT LTC BCH TON SUI SHIB XLM HBAR NEAR UNI APT ICP ETC POL ATOM FIL ARB OP AAVE PEPE".split())
 BTC_ACIL    = 5.0       # BTC 4H mumu % hareket -> acil kapat
@@ -170,11 +170,11 @@ def run(coin, b, btc, L=12, R=4):
                 if (yapiL and not bL) or (yapiS and not bS): tani("2_btc_yonu_eledi")
                 else:
                     ap_ = at[i] / c[i] * 100
-                    if not (body50[i] >= 0.42 and 0.8 <= ap_ <= 5.5): tani("3_mum_volatilite_eledi")
-                    elif big: tani("4_buyuk_coin_eledi")
                     if not big and body50[i] >= 0.42 and 0.8 <= ap_ <= 5.5:
                         for esik in (0.1, 0.2, 0.3, 0.5, 1.0, 2.0):
                             if qv[i] >= esik: TANI.setdefault("esik_" + str(esik), set()).add((coin, b[i]["t"] // (6 * H4)))
+                    if not (body50[i] >= 0.42 and 0.8 <= ap_ <= 5.5): tani("3_mum_volatilite_eledi")
+                    elif big: tani("4_buyuk_coin_eledi")
                     elif not (MIN_HACIM_M <= 0 or qv[i] >= MIN_HACIM_M): tani("5_hacim_eledi")
                     else: tani("6_gecti")
         rawL = c[i] > e200[i] and e50[i] >= e200[i] * 0.99 and aS is not None and bullRev and bL and rs[i] > rs[i-1] and (mn3 < 44 or (aSR is not None and mn3 > aSR + 2)) and c[i] >= aS - 0.25 * at[i]
