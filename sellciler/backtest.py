@@ -11,12 +11,13 @@ import tarayici as T
 UZUNLUK = int(os.environ.get("UZUNLUK", "3000"))      # 4H mum (~16 ay)
 HACIM_ESIGI = float(os.environ.get("ESIK", "0.3"))
 
-AYARLAR = [  # (ad, short maks kayip %, long maks kayip %, dususte risk azalt, dusus penceresi gun)
-    ("eski (5/5, sabit)", 5.0, 5.0, False, 60),
-    ("yeni (5/2, dususte azalt, 60g)", 5.0, 2.0, True, 60),
-    ("yeni (5/2, dususte azalt, tum zirve)", 5.0, 2.0, True, 100000),
-    ("yeni sabit (5/2)", 5.0, 2.0, False, 60),
-    ("temkinli (2.5/1, sabit)", 2.5, 1.0, False, 60),
+AYARLAR = [  # (ad, short maks kayip %, long maks kayip %, maks acik islem, teminat %, dususte risk azalt)
+    ("eski: 2 islem x %5/%5", 5.0, 5.0, 2, 25.0, False),
+    ("2 islem x %5/%2", 5.0, 2.0, 2, 25.0, False),
+    ("4 islem x %2.5/%1", 2.5, 1.0, 4, 20.0, False),
+    ("YENI: 6 islem x %1.8/%0.75", 1.8, 0.75, 6, 12.0, False),
+    ("6 islem + dususte azalt", 1.8, 0.75, 6, 12.0, True),
+    ("8 islem x %1.3/%0.55", 1.3, 0.55, 8, 10.0, False),
 ]
 
 def klines_long(sym, total=UZUNLUK):
@@ -91,8 +92,8 @@ def main():
                  bitis=tarih(max(b[-1]["t"] for b in data.values())),
                  sinyal=dict(tum=stats(tum), long=stats([x for x in tum if x["d"] == 1]), short=stats([x for x in tum if x["d"] == -1])),
                  ayarlar={})
-    for ad, ms, ml, dyn, pen in AYARLAR:
-        T.MAKS_KAYIP, T.MAKS_KAYIP_LONG, T.DINAMIK, T.DD_PENCERE = ms, ml, dyn, pen
+    for ad, ms, ml, slot, tem, dyn in AYARLAR:
+        T.MAKS_KAYIP, T.MAKS_KAYIP_LONG, T.MAKS_ACIK, T.TEMINAT_PCT, T.DINAMIK = ms, ml, slot, tem, dyn
         sonuc = {}
         for parca, f in (("tum", lambda x: True), ("ilk_yari", lambda x: x["t"] < mid), ("ikinci_yari", lambda x: x["t"] >= mid)):
             al, atla, pf = T.portfoy([dict(x) for x in tum if f(x)])

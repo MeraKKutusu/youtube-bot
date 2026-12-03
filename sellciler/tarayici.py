@@ -10,13 +10,15 @@ import urllib.request
 
 # ---------------------------------------------------------------- AYARLAR (v4.4 varsayilanlari)
 KASA        = float(os.environ.get("KASA", "250"))   # USDT
-TEMINAT_PCT = 25.0      # kasanin %'si
+TEMINAT_PCT = float(os.environ.get("TEMINAT_PCT", "12"))   # islem basi en fazla teminat, kasanin %'si (6 islem x %12 = %72)
 KALDIRAC    = 3.0
-MAKS_KAYIP  = float(os.environ.get("MAKS_KAYIP_SHORT", "5.0"))  # SHORT: tek islemde kasanin %'si (0.94 kayma payi ile -> ~%4.7)
-MAKS_KAYIP_LONG = float(os.environ.get("MAKS_KAYIP_LONG", "2.0"))  # LONG: ~%1.9 (backtest: long zayif, kucuk riskle dengeleyici)
-MAKS_ACIK   = 2         # ayni anda en fazla acik islem (portfoy)
+# Backtest (Ara 2026, 161 coin, 16 ay): ayni toplam riski COK sayida kucuk isleme bolmek, az sayida buyuk islemden
+# hem daha cok kazandirdi hem dususu azaltti (2 islem x %4.7: medyan +44%, dusus %39 | 6 islem x %1.7: +117%, dusus %23).
+MAKS_KAYIP  = float(os.environ.get("MAKS_KAYIP_SHORT", "1.8"))   # SHORT: stopta kasanin ~%1.7'si (0.94 kayma payi ile)
+MAKS_KAYIP_LONG = float(os.environ.get("MAKS_KAYIP_LONG", "0.75"))  # LONG: ~%0.7 (long tarafi zayif; kucuk riskle dengeleyici)
+MAKS_ACIK   = int(os.environ.get("MAKS_ACIK", "6"))      # ayni anda en fazla acik islem (portfoy)
 DD_KADEME   = [(20.0, 0.25), (10.0, 0.5)]   # sistem kasasi zirveden %20+ dususte risk x0.25, %10+ dususte x0.5
-DINAMIK     = os.environ.get("DINAMIK", "1") == "1"
+DINAMIK     = os.environ.get("DINAMIK", "0") == "1"   # backtestte getiriyi dusurdu -> kapali (kod duruyor)
 DD_PENCERE  = 60        # gun: dusus son 60 gunun zirvesine gore
 MALIYET     = 0.08      # % tek yon
 TP_R        = 1.10
@@ -299,7 +301,7 @@ h1{font-size:18px;margin:4px 0 2px;color:#facc15}.k{color:#94a3b8;font-size:13px
         return (f'<div class="c {cls}">{head}{acil}<div class="row"><span>{giris}</span><span class="k">{t}</span></div>'
                 f'<div class="row"><span class="r">SL {fmt(s["sl"])}</span><span class="g">TP {fmt(s["tp"])}</span></div>'
                 f'<div class="row"><span>miktar {fmt(s["q"])} | teminat {s["teminat"]:.2f} | {KALDIRAC:g}x</span>'
-                f'<span>{"<span class=o>%KASA SINIRI</span>" if s["kasa5"] else ""}</span></div><div class="k">stop olursa kayıp ≈ kasanın %{s["kayip"]:.1f}{extra}</div></div>')
+                f'<span></span></div><div class="k">stop olursa kayıp ≈ kasanın %{s["kayip"]:.1f}{extra}</div></div>')
     acik_html = "".join(card(s) for s in acik) or '<div class="c k">Şu an açık işlem yok.</div>'
     son_html = "".join(card(s, False) for s in son) or f'<div class="c k">Son {SON_SINYAL_GUN} günde sinyal yok.</div>'
     return f"""<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -307,7 +309,7 @@ h1{font-size:18px;margin:4px 0 2px;color:#facc15}.k{color:#94a3b8;font-size:13px
 <h1>SELLCİLER TARAYICI</h1><div class="k">Güncelleme: {now} (TR) · kasa {KASA:g} USDT · %{TEMINAT_PCT:g} teminat × {KALDIRAC:g}x · maks. kayıp short %{MAKS_KAYIP*0.94:.1f} / long %{MAKS_KAYIP_LONG*0.94:.1f}</div>
 <div class="k">{btc_line}</div><div class="k">{durum}</div>
 <h2>AÇIK İŞLEMLER ({len(acik)})</h2>{acik_html}
-<div class="k">Aynı anda en fazla 2 işlem. Girdiğin işlemde SL ve TP emirlerini Binance'e hemen koy.</div>
+<div class="k">Aynı anda en fazla {MAKS_ACIK} işlem. Girdiğin işlemde SL ve TP emirlerini Binance'e hemen koy.</div>
 <h2>SON SİNYALLER ({SON_SINYAL_GUN} gün)</h2>{son_html}
 <div class="x">Fiyatlar Binance spot 4H verisinden; vadeli (.P) fiyat çok yakındır, işleme girmeden TradingView'da kontrol et. Yatırım tavsiyesi değildir.</div>
 </body></html>"""
@@ -372,7 +374,7 @@ def main():
         if s["portfoy"]: son.append(s)
     son.sort(key=lambda s: -s["t"])
     seviye = {1.0: "normal", 0.5: "YARIM (sistem kasası 60 günlük zirveden %10+ aşağıda)", 0.25: "ÇEYREK (sistem kasası 60 günlük zirveden %20+ aşağıda)"}[pf["carpan"]]
-    pf_line = f"Sistem kasası (son ~5,5 ay, maks. 2 işlem): %{pf['kasa_pct']:+.0f} · son 60 gün zirvesinden düşüş %{pf['dd']:.0f} · risk {seviye}"
+    pf_line = f"Sistem kasası (son ~5,5 ay, maks. {MAKS_ACIK} işlem): %{pf['kasa_pct']:+.0f} · son 60 gün zirvesinden düşüş %{pf['dd']:.0f} · risk {seviye}"
     # ---- Telegram: son kapanan mumda olusan yeni giris (gercek acilis fiyatiyla), acil kapat, kapanan islem
     msgs = []
     for p in acik:
@@ -389,13 +391,13 @@ def main():
             msgs.append(("🟢 LONG GİRİŞ " if p["d"] == 1 else "🔴 SHORT GİRİŞ ") + p["coin"] + "USDT.P"
                         + f"\ngiriş ~{fmt(E)} (mum açılışı) | şu an {fmt(cv['c']) if cv else '-'}"
                         + f"\nSL {fmt(p['sl'])} | TP {fmt(p['tp'])}"
-                        + f"\nmiktar {fmt(q)} | teminat {q * E / KALDIRAC:.2f} USDT | {KALDIRAC:g}x" + (" | %KASA SINIRI" if kasa5 else "")
+                        + f"\nmiktar {fmt(q)} | teminat {q * E / KALDIRAC:.2f} USDT | {KALDIRAC:g}x"
                         + f"\nstop olursa kayıp ≈ kasanın %{kayip:.1f}" + (f" (risk {seviye.split(' ')[0].lower()})" if p["carpan"] < 1 else "")
                         + f"\nfiyat {fmt(sinir)} {'üstündeyse' if p['d'] == 1 else 'altındaysa'} girme (kaçmış)")
         if p.get("acil") and p.get("acil_t") == son_mum:
             msgs.append("⚠️ İŞLEM KAPAT " + p["coin"] + "USDT.P (" + ("LONG" if p["d"] == 1 else "SHORT") + ")\nacil: " + p["acil"] + "\nHEMEN KAPAT")
     for x in yeni_atla:
-        msgs.append(f"⏸ {('LONG' if x['d'] == 1 else 'SHORT')} {x['coin']}USDT.P atlandı: 2 işlem dolu ({', '.join(x['atlandi'])}).\nBu işlemlerden birinde değilsen tarayıcı sayfasındaki SL/TP ile girebilirsin.")
+        msgs.append(f"⏸ {('LONG' if x['d'] == 1 else 'SHORT')} {x['coin']}USDT.P atlandı: {MAKS_ACIK} işlem dolu ({', '.join(x['atlandi'])}).\nBu işlemlerden birinde değilsen tarayıcı sayfasındaki SL/TP ile girebilirsin.")
     for x in kapanan:
         ik = "✅" if x["R"] > 0 else "❌"
         msgs.append(f"{ik} İŞLEM KAPANDI {x['coin']}USDT.P ({'LONG' if x['d'] == 1 else 'SHORT'})\n{x['why']} | çıkış ~{fmt(x['cikis'])} | {x['R']:+.2f}R\n(SL/TP emrin Binance'te çalıştıysa yapacak bir şey yok; çalışmadıysa pozisyonu kapat)")
@@ -407,7 +409,7 @@ def main():
         ozet = "\n".join(("LONG " if p["d"] == 1 else "SHORT ") + p["coin"] + f" | SL {fmt(p['sl'])} | TP {fmt(p['tp'])}" for p in acik) or "açık işlem yok"
         telegram(f"✅ Sellciler Tarayıcı bağlandı ({now})\n{durum}\n{btc_line}\n{pf_line}\n\nAÇIK İŞLEMLER:\n{ozet}")
     if msgs:
-        telegram("\n\n".join(msgs) + f"\n\n{pf_line}\n(aynı anda en fazla 2 işlem | SL ve TP emirlerini hemen koy)")
+        telegram("\n\n".join(msgs) + f"\n\n{pf_line}\n(aynı anda en fazla {MAKS_ACIK} işlem | SL ve TP emirlerini hemen koy)")
     os.makedirs("docs", exist_ok=True)
     open("docs/index.html", "w", encoding="utf-8").write(page(acik, son, btc_line, durum + "<br>" + pf_line, now))
     json.dump(dict(guncelleme=now, portfoy=pf, tani={k: (len(v) if isinstance(v, set) else v) for k, v in TANI.items()}, hacim_medyan=HACIM, telegram=TG_DURUM, tg_test=os.environ.get("TG_TEST", ""), acik=acik, son=son, atlanan=atla[-10:]), open("docs/data.json", "w"), default=str, ensure_ascii=False)
