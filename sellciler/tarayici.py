@@ -172,6 +172,9 @@ def run(coin, b, btc, L=12, R=4):
                     ap_ = at[i] / c[i] * 100
                     if not (body50[i] >= 0.42 and 0.8 <= ap_ <= 5.5): tani("3_mum_volatilite_eledi")
                     elif big: tani("4_buyuk_coin_eledi")
+                    if not big and body50[i] >= 0.42 and 0.8 <= ap_ <= 5.5:
+                        for esik in (0.1, 0.2, 0.3, 0.5, 1.0, 2.0):
+                            if qv[i] >= esik: TANI.setdefault("esik_" + str(esik), set()).add((coin, b[i]["t"] // (6 * H4)))
                     elif not (MIN_HACIM_M <= 0 or qv[i] >= MIN_HACIM_M): tani("5_hacim_eledi")
                     else: tani("6_gecti")
         rawL = c[i] > e200[i] and e50[i] >= e200[i] * 0.99 and aS is not None and bullRev and bL and rs[i] > rs[i-1] and (mn3 < 44 or (aSR is not None and mn3 > aSR + 2)) and c[i] >= aS - 0.25 * at[i]
@@ -311,7 +314,7 @@ def main():
         telegram("\n\n".join(msgs) + "\n\n(aynı anda en fazla 2 işlem | SL ve TP emirlerini hemen koy)")
     os.makedirs("docs", exist_ok=True)
     open("docs/index.html", "w", encoding="utf-8").write(page(acik, son, btc_line, durum, now))
-    json.dump(dict(guncelleme=now, tani=TANI, hacim_medyan=HACIM, telegram=TG_DURUM, tg_test=os.environ.get("TG_TEST", ""), acik=acik, son=son), open("docs/data.json", "w"), default=str, ensure_ascii=False)
+    json.dump(dict(guncelleme=now, tani={k: (len(v) if isinstance(v, set) else v) for k, v in TANI.items()}, hacim_medyan=HACIM, telegram=TG_DURUM, tg_test=os.environ.get("TG_TEST", ""), acik=acik, son=son), open("docs/data.json", "w"), default=str, ensure_ascii=False)
     print(durum, "| acik", len(acik), "| son sinyal", len(son))
 
 if __name__ == "__main__":
