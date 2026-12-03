@@ -10,6 +10,20 @@ import tarayici as T
 UZUNLUK = int(os.environ.get("UZUNLUK", "3000"))      # 4H mum (~16 ay)
 ESIKLER = [float(x) for x in os.environ.get("ESIKLER", "0.3,2.0,0").split(",")]
 MAKS_ACIK = 2
+RISKLER = [float(x) for x in os.environ.get("RISKLER", "5").split(",")]   # MAKS_KAYIP (kasanin %'si)
+
+def baglam(b, btc, t):
+    """Sinyal mumundaki piyasa durumu (filtre denemeleri icin; strateji kararini degistirmez)."""
+    c = [x["c"] for x in b]; idx = {x["t"]: i for i, x in enumerate(b)}; i = idx.get(t)
+    e50, e200, r = T.ema(c, 50), T.ema(c, 200), T.rsi(c)
+    bt = btc.get(t, {}); bts = sorted(btc); bi = bts.index(t) if t in btc else None
+    def bret(n):
+        if bi is None or bi < n: return None
+        return round((btc[bts[bi]]["c"] / btc[bts[bi - n]]["c"] - 1) * 100, 2)
+    return dict(btc_e50_ust=int(bt.get("c", 0) > (bt.get("e50") or 1e18)), btc_e50_e200=int((bt.get("e50") or 0) > (bt.get("e200") or 1e18)),
+                btc_rsi=round(bt.get("r") or 0, 1), btc_5g=bret(30), btc_30g=bret(180),
+                coin_rsi=round(r[i], 1), coin_e50_egim=round((e50[i] / e50[i - 10] - 1) * 100, 2), coin_e200_uzak=round((c[i] / e200[i] - 1) * 100, 2),
+                coin_30g=round((c[i] / c[i - 180] - 1) * 100, 2) if i >= 180 else None)
 
 def klines_long(sym, total=UZUNLUK):
     out = []; end = None
@@ -80,8 +94,11 @@ def main():
     os.makedirs("backtest", exist_ok=True)
     rapor = dict(olusturma=dt.datetime.now(T.TR).strftime("%d.%m.%Y %H:%M"), mum=UZUNLUK, coin=len(data), veri_yok=yok,
                  baslangic=tarih(min(b[0]["t"] for b in data.values())), bitis=tarih(max(b[-1]["t"] for b in data.values())), esikler={})
-    for esik in ESIKLER:
+    for risk in RISKLER:
+     T.MAKS_KAYIP = risk
+     for esik in ESIKLER:
         T.MIN_HACIM_M = esik
+        ek = "" if risk == 5 else f"_risk{risk}"
         tum = []
         for sira, (c, b) in enumerate(data.items()):
             r = T.run(c, b, btc)
@@ -91,7 +108,7 @@ def main():
                 cost = 2 * T.MALIYET / 100
                 pct = (x["d"] * (x["cikis"] - x["E"]) - cost * x["E"]) * x["q"] / T.KASA * 100
                 tum.append(dict(coin=c, d=x["d"], t=x["t"], cikis_t=x["cikis_t"], E=x["E"], cikis=x["cikis"], why=x["why"],
-                                R=round(x["R"], 3), pct=round(pct, 2), kasa5=x["kasa5"], sira=sira))
+                                R=round(x["R"], 3), pct=round(pct, 2), kasa5=x["kasa5"], sira=sira, **baglam(b, btc, x["t"])))
         tum.sort(key=lambda x: x["cikis_t"])
         p, olay = portfoy(tum)
         yari = sorted(tum, key=lambda x: x["t"]); m = len(yari) // 2
@@ -100,15 +117,16 @@ def main():
         coinR = {}
         for x in tum: coinR.setdefault(x["coin"], []).append(x["R"])
         top = sorted(((c, round(sum(v), 1), len(v)) for c, v in coinR.items()), key=lambda z: -z[1])
-        rapor["esikler"][str(esik)] = dict(
+        rapor["esikler"][str(esik) + ek] = dict(
             tum_sinyaller=stats(tum), long=stats([x for x in tum if x["d"] == 1]), short=stats([x for x in tum if x["d"] == -1]),
             ilk_yari=stats(yari[:m]), ikinci_yari=stats(yari[m:]), portfoy_maks2=p,
             aylik={k: dict(islem=len(v), toplam_R=round(sum(v), 1)) for k, v in sorted(aylik.items())},
             en_iyi_coin=top[:8], en_kotu_coin=top[-8:], coin_sayisi=len(coinR))
-        with open(f"backtest/islemler_{esik}.csv", "w", newline="") as f:
-            w = csv.writer(f); w.writerow(["coin", "yon", "sinyal", "cikis", "giris", "cikis_fiyat", "neden", "R", "kasa_pct"])
-            for x in tum: w.writerow([x["coin"], "L" if x["d"] == 1 else "S", tarih(x["t"]), tarih(x["cikis_t"]), x["E"], x["cikis"], x["why"], x["R"], x["pct"]])
-        print(esik, json.dumps(rapor["esikler"][str(esik)]["tum_sinyaller"]), json.dumps(p), file=sys.stderr)
+        bk = [k for k in tum[0] if k.startswith(("btc_", "coin_"))] if tum else []
+        with open(f"backtest/islemler_{esik}{ek}.csv", "w", newline="") as f:
+            w = csv.writer(f); w.writerow(["coin", "yon", "sinyal", "cikis", "sinyal_ms", "cikis_ms", "giris", "cikis_fiyat", "neden", "R", "kasa_pct"] + bk)
+            for x in tum: w.writerow([x["coin"], "L" if x["d"] == 1 else "S", tarih(x["t"]), tarih(x["cikis_t"]), x["t"], x["cikis_t"], x["E"], x["cikis"], x["why"], x["R"], x["pct"]] + [x[k] for k in bk])
+        print(esik, ek, json.dumps(rapor["esikler"][str(esik) + ek]["tum_sinyaller"]), json.dumps(p), file=sys.stderr)
     json.dump(rapor, open("backtest/rapor.json", "w"), ensure_ascii=False, indent=1)
 
 if __name__ == "__main__":

@@ -22,6 +22,8 @@ jobs:
         working-directory: sellciler
         env:
           KASA: "250"
+          ESIKLER: "0.3"
+          RISKLER: "5,2.5"
         run: python backtest.py
       - name: Raporu sellciler-backtest-sonuc dalina yaz
         run: |
