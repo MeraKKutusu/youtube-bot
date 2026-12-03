@@ -12,7 +12,7 @@ permissions:
 jobs:
   backtest:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -22,8 +22,7 @@ jobs:
         working-directory: sellciler
         env:
           KASA: "250"
-          ESIKLER: "0.3"
-          RISKLER: "5,2.5"
+          MC_TEKRAR: "200"
         run: python backtest.py
       - name: Raporu sellciler-backtest-sonuc dalina yaz
         run: |

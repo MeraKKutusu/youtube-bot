@@ -15,20 +15,32 @@ permissions:
 
 concurrency:
   group: sellciler-tara
-  cancel-in-progress: true
+  cancel-in-progress: false   # durum dosyasi yarida kalmasin
 
 jobs:
   tara:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Onceki durumu al (acik islemler, risk durumu, gonderilen mesajlar)
+        run: |
+          # dal varsa durumu MUTLAKA oku; okunamazsa dur (durumu kaybedip sifirdan baslamasin)
+          if git ls-remote --exit-code --heads origin sellciler-sayfa > /dev/null; then
+            git fetch -q --depth 1 origin sellciler-sayfa && git show FETCH_HEAD:data.json > sellciler/onceki.json
+          else
+            echo "onceki durum yok (ilk calisma)"
+          fi
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: 161 coini tara
         working-directory: sellciler
         env:
-          KASA: "250"
+          KASA: "250"            # gercek Binance vadeli bakiyen (USDT); degisince guncelle
+          RISK_SHORT: "5"        # short: tek islemde en fazla kayip %5 (x0.94 -> ~%4.7)
+          RISK_LONG: "2"         # long: %2 (~%1.9); 0 yazarsan long kapanir
+          DD_KADEME: "20:0.25,10:0.5"   # zirveden %20 dususte risk x0.25, %10 dususte x0.5
+          ONCEKI: onceki.json
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
           TG_CHAT: ${{ secrets.TG_CHAT }}
           TG_TEST: ${{ github.event_name == 'workflow_dispatch' && inputs.telegram_test }}
