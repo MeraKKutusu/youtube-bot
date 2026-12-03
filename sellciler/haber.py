@@ -59,8 +59,8 @@ def yon(baslik):
     b = re.sub(r"\b(lift\w*|end\w*|scrap\w*|drop\w*) (the |its )?(ban|lawsuit|case|charges)\b", " olumlu ", baslik, flags=re.I)
     art = sum(1 for d in OLUMLU if re.search(d, baslik, re.I))
     eks = sum(1 for d in OLUMSUZ if re.search(d, b, re.I))
-    if eks > art: return "🔻 OLASI DÜŞÜŞ"
-    if art > eks: return "🔺 OLASI YÜKSELİŞ"
+    if eks > art: return "🔴⬇️ OLASI DÜŞÜŞ"
+    if art > eks: return "🟢⬆️ OLASI YÜKSELİŞ"
     return "↕️ YÖN BELİRSİZ"
 
 def getir(url):
