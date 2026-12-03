@@ -1,0 +1,49 @@
+name: Sellciler Haber
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # her 15 dakikada bir
+  workflow_dispatch:
+    inputs:
+      telegram_test:
+        description: "Telegram'a deneme mesaji gonder"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write   # sadece sellciler-haber dalina gorulen haber listesini yazar
+
+concurrency:
+  group: sellciler-haber
+  cancel-in-progress: false
+
+jobs:
+  haber:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Gorulen haber listesini al
+        run: |
+          mkdir -p durum
+          git fetch -q --depth 1 origin sellciler-haber && git show FETCH_HEAD:gorulen.json > durum/gorulen.json || echo "ilk calisma"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Haberleri ve takvimi kontrol et
+        working-directory: durum
+        env:
+          GORULEN: gorulen.json
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_CHAT: ${{ secrets.TG_CHAT }}
+          TG_TEST: ${{ github.event_name == 'workflow_dispatch' && inputs.telegram_test }}
+        run: python ../sellciler/haber.py
+      - name: Listeyi sellciler-haber dalina yaz
+        run: |
+          cd durum
+          git init -q -b sellciler-haber
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "haber $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" sellciler-haber

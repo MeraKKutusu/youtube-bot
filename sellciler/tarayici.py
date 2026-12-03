@@ -249,7 +249,7 @@ def main():
     if not btcb:
         sys.exit("BTC verisi alinamadi")
     btc = btc_map(btcb)
-    acik, son = [], []; ok = 0; yok = []
+    acik, son, kapanan = [], [], []; ok = 0; yok = []
     cut = (time.time() - SON_SINYAL_GUN * 86400) * 1000
     for coin in coins:
         b = klines(coin + "USDT")
@@ -260,6 +260,7 @@ def main():
         pos, sigs, trades, info = r
         if pos is not None: acik.append(pos)
         sonuc = {x["t"]: (x["why"], x["R"]) for x in trades}
+        kapanan += [x for x in trades if x["cikis_t"] == btcb[-1]["t"]]
         for s in sigs:
             if s["t"] >= cut and s["acildi"]:
                 s["sonuc"] = sonuc.get(s["t"]); son.append(s)   # sadece stratejinin gercekten acacagi sinyaller
@@ -276,6 +277,9 @@ def main():
                         + f"\nstop olursa kayıp ≈ kasanın %{p['kayip']:.1f}")
         if p.get("acil") and p.get("acil_t") == son_mum:
             msgs.append("⚠️ İŞLEM KAPAT " + p["coin"] + "USDT.P (" + ("LONG" if p["d"] == 1 else "SHORT") + ")\nacil: " + p["acil"] + "\nHEMEN KAPAT")
+    for x in kapanan:
+        ik = "✅" if x["R"] > 0 else "❌"
+        msgs.append(f"{ik} İŞLEM KAPANDI {x['coin']}USDT.P ({'LONG' if x['d'] == 1 else 'SHORT'})\n{x['why']} | çıkış ~{fmt(x['cikis'])} | {x['R']:+.2f}R\n(SL/TP emrin Binance'te çalıştıysa yapacak bir şey yok; çalışmadıysa pozisyonu kapat)")
     lb = btcb[-1]; bm = btc[lb["t"]]
     btc_line = f'BTC {fmt(bm["c"])} · EMA200 {"üstü → long açılabilir" if bm["c"] > bm["e200"] else "altı → short açılabilir"} · son mum %{bm["chg"]:+.1f}'
     durum = f"{ok}/{len(coins)} coin tarandı" + (f" · veri yok: {', '.join(yok)}" if yok else "")
