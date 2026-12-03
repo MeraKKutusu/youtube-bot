@@ -6,6 +6,10 @@ on:
     paths: ["sellciler/backtest.py", "sellciler/tarayici.py", ".github/workflows/sellciler-backtest.yml"]
   workflow_dispatch:
 
+concurrency:
+  group: sellciler-backtest
+  cancel-in-progress: true
+
 permissions:
   contents: write   # sadece sellciler-backtest-sonuc dalina rapor yazar
 
@@ -24,6 +28,16 @@ jobs:
           KASA: "250"
           MC_TEKRAR: "200"
         run: python backtest.py
+      - name: Tarayici kuru calisma (Telegram'siz, gercek veriyle ilk calisma denemesi)
+        working-directory: sellciler
+        env:
+          KASA: "250"
+          ONCEKI: onceki.json
+        run: |
+          git fetch -q --depth 1 origin sellciler-sayfa && git show FETCH_HEAD:data.json > onceki.json || true
+          python tarayici.py
+          cp docs/data.json backtest/kuru_data.json && cp docs/index.html backtest/kuru_index.html
+          cp docs/data.json onceki.json && python tarayici.py && cp docs/data.json backtest/kuru_data2.json
       - name: Raporu sellciler-backtest-sonuc dalina yaz
         run: |
           cd sellciler/backtest
