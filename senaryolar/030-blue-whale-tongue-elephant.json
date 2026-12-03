@@ -1,0 +1,59 @@
+{
+  "seri_no": 30,
+  "konu": "Blue whale tongue weighs as much as an elephant",
+  "hayvan": "blue whale",
+  "format": "olcek",
+  "mood": "epic",
+  "vurgu": { "en": "GIANT!", "tr": "DEV!" },
+  "ok": "sol-ust",
+  "kanca_yazisi": { "en": "What is this tongue for?", "tr": "Bu dil neye yarıyor?" },
+  "sabit_yorum": {
+    "en": "Which giant animal body part should we cover next? 👇",
+    "tr": "Sırada hangi dev hayvanın hangi organını anlatalım? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "What does a blue whale do with an elephant-sized tongue?",
+      "aciklama": "A blue whale's tongue weighs as much as an elephant, so what is it for? Stanford's Jeremy Goldbogen says a feeding blue whale literally doubles in size.",
+      "hashtagler": ["#bluewhale", "#whale", "#ocean", "#shorts"]
+    },
+    "tr": {
+      "baslik": "Mavi balina fil ağırlığındaki diliyle ne yapar?",
+      "aciklama": "Mavi balinanın dili bir fil kadar ağır; peki bu dil ne işe yarıyor? Stanford'dan araştırmacı Jeremy Goldbogen'e göre beslenen bir mavi balina adeta iki katına çıkıyor.",
+      "hashtagler": ["#mavibalina", "#denizcanlıları", "#okyanus", "#bilgi", "#shorts"]
+    }
+  },
+  "kaynaklar": [
+    "https://www.nationalgeographic.com/animals/mammals/facts/blue-whale",
+    "https://www.guinnessworldrecords.com/news/2019/2/record-setting-anatomy-of-the-blue-whale-a-look-inside-the-largest-animal.html",
+    "https://www.discoverwildlife.com/animal-facts/which-animal-has-the-longest-tongue",
+    "https://www.amnh.org/explore/videos/oceans/blue-whale-feeding-in-ocean"
+  ],
+  "bolumler": [
+    {
+      "arama": "blue whale closeup",
+      "cumleler": [
+        { "tr": "Bu bir mavi balina.", "en": "This is a blue whale." },
+        { "tr": "Yalnızca dili, bir fil kadar ağır.", "en": "Its tongue alone weighs as much as an elephant." }
+      ]
+    },
+    {
+      "arama": "blue whale mouth",
+      "cumleler": [
+        { "tr": "Ama asıl sürpriz, yemek anında.", "en": "But the real surprise comes at mealtime." },
+        { "tr": "Ağzını açar ve ileri atılır.", "en": "It opens its mouth and lunges." },
+        { "tr": "Çenesi yaklaşık dört metre.", "en": "Its jaw is about four meters long." },
+        { "tr": "Boğazındaki kese suyla şişer.", "en": "Its throat pouch balloons with water." }
+      ]
+    },
+    {
+      "arama": "blue whale underwater",
+      "cumleler": [
+        { "tr": "Goldbogen'e göre o an adeta iki katına çıkar.", "en": "Goldbogen says it literally doubles in size." },
+        { "tr": "Sonra o dev dil devreye girer.", "en": "Then that giant tongue kicks in." },
+        { "tr": "Suyu dışarı iter, krilleri tutar.", "en": "It pushes the water out, keeping the krill." },
+        { "tr": "Ve o dili taşıyan dev...", "en": "And the giant carrying that tongue..." }
+      ]
+    }
+  ]
+}

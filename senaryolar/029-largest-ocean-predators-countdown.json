@@ -1,0 +1,66 @@
+{
+  "seri_no": 29,
+  "konu": "Top 3 largest ocean predators: great white shark, orca, sperm whale",
+  "hayvan": "sperm whale",
+  "format": "geri_sayim",
+  "mood": "tense",
+  "vurgu": { "en": "NIGHTMARE!", "tr": "KABUS!" },
+  "kanca_yazisi": { "en": "Who rules the ocean?", "tr": "Okyanusun kralı kim?" },
+  "sabit_yorum": {
+    "en": "Which of these three would you least want to meet? 👇",
+    "tr": "Bu üçünden hangisiyle karşılaşmak istemezdin? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Sperm whale, orca, great white: the ocean's biggest hunter?",
+      "aciklama": "Sperm whale, orca or great white shark: which is the ocean's biggest predator? In South Africa, Alison Towner's team documented two orcas removing great white sharks' livers.",
+      "hashtagler": ["#spermwhale", "#orca", "#ocean", "#shorts"]
+    },
+    "tr": {
+      "baslik": "Kaşalot, orka, büyük beyaz: okyanusun en büyük avcısı?",
+      "aciklama": "Kaşalot, katil balina ve büyük beyaz köpekbalığı: okyanusun en büyük avcısı hangisi? Güney Afrika'da Alison Towner'ın ekibi, iki orkanın büyük beyazların karaciğerini söktüğünü belgeledi.",
+      "hashtagler": ["#kaşalot", "#yırtıcıhayvanlar", "#okyanus", "#köpekbalığı", "#shorts"]
+    }
+  },
+  "kaynaklar": [
+    "https://www.nationalgeographic.com/animals/fish/facts/great-white-shark",
+    "https://nhm.ac.uk/discover/news/2022/july/killer-whales-attack-great-white-sharks-changing-marine-ecosystem.html",
+    "https://www.livescience.com/killer-whale-great-white-shark-killing-spree",
+    "https://livescience.com/sperm-whales",
+    "https://ocean.si.edu/node/108265",
+    "https://www.amnh.org/exhibitions/permanent/ocean-life/sperm-whale-and-giant-squid"
+  ],
+  "bolumler": [
+    {
+      "hayvan": "great white shark",
+      "arama": "great white shark teeth",
+      "cumleler": [
+        { "tr": "Okyanusun en büyük üç avcısı.", "en": "The ocean's three biggest hunters." },
+        { "tr": "Üç. Büyük beyaz köpekbalığı.", "en": "Three. The great white shark." },
+        { "tr": "En büyük yırtıcı balık.", "en": "The largest predatory fish." }
+      ]
+    },
+    {
+      "hayvan": "orca",
+      "arama": "orca killer whale",
+      "gerilim": true,
+      "cumleler": [
+        { "tr": "İki. Katil balina.", "en": "Two. The killer whale." },
+        { "tr": "Onu bile avlar.", "en": "It hunts even the great white." },
+        { "tr": "Güney Afrika'da iki orka, karaciğerini söküp yedi.", "en": "In South Africa, two orcas ripped out and ate their livers." },
+        { "tr": "Köpekbalıkları bölgeyi terk etti.", "en": "The sharks fled the area." }
+      ]
+    },
+    {
+      "hayvan": "sperm whale",
+      "arama": "sperm whale ocean",
+      "cumleler": [
+        { "tr": "Zirvede ise kaşalot.", "en": "And at the top: the sperm whale." },
+        { "tr": "Dünyanın en büyük dişli avcısı.", "en": "The largest toothed predator on Earth." },
+        { "tr": "Derinlerde dev kalamar avlar.", "en": "It hunts giant squid in the deep." },
+        { "tr": "Derisinde vantuz izleri taşır.", "en": "Its skin bears sucker scars." },
+        { "tr": "Yanında büyük beyaz bile küçük kalır.", "en": "Next to it, even a great white looks small." }
+      ]
+    }
+  ]
+}

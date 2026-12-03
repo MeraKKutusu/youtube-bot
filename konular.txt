@@ -15,8 +15,8 @@
 - [x] (deniz) Giant squid eye is as big as a dinner plate (format: olcek; arama ifadesi: "dev kalamar") -> senaryolar/026-giant-squid-giant-eye.json
 - [x] (deniz) Top 3 deadliest venomous sea creatures: stonefish, cone snail, box jellyfish (format: geri_sayim; çatışma; taş balığı ve koni salyangozunun stok görüntüsü yok → aslan balığı ve vatoz) -> senaryolar/027-deadliest-venomous-sea-creatures.json
 - [x] (kara) Saltwater crocodile: strongest bite ever measured (format: olcek; çatışma; arama ifadesi: "tuzlu su timsahı") -> senaryolar/028-saltwater-crocodile-bite-force.json
-- [ ] (deniz) Top 3 largest ocean predators: great white shark, orca, sperm whale (format: geri_sayim; çatışma)
-- [ ] (deniz) Blue whale tongue weighs as much as an elephant (format: olcek; arama ifadesi: "mavi balina")
+- [x] (deniz) Top 3 largest ocean predators: great white shark, orca, sperm whale (format: geri_sayim; çatışma) -> senaryolar/029-largest-ocean-predators-countdown.json
+- [x] (deniz) Blue whale tongue weighs as much as an elephant (format: olcek; arama ifadesi: "mavi balina") -> senaryolar/030-blue-whale-tongue-elephant.json
 - [x] (kara) Rhino (trend 2026-11-23; özgün bir şaşırtıcı bilgi seç) -> senaryolar/011-rhino-oxpecker-guard.json
 - [x] (deniz) Male seahorse pregnancy -> senaryolar/012-seahorse-male-pregnancy.json
 - [x] (deniz) Sperm whales sleep vertically -> senaryolar/001-sperm-whale-vertical-sleep.json
