@@ -1,0 +1,63 @@
+{
+  "seri_no": 31,
+  "konu": "Hagfish slime chokes attacking sharks",
+  "hayvan": "hagfish",
+  "format": "karsilasma",
+  "mood": "tense",
+  "vurgu": { "en": "GROSS!", "tr": "İĞRENÇ!" },
+  "ok": "sol-ust",
+  "kanca_yazisi": { "en": "Why did the shark flee?", "tr": "Köpekbalığı neden kaçtı?" },
+  "sabit_yorum": { "en": "Which defense is scarier: slime or venom? 👇", "tr": "Sence hangisi daha korkunç: sümük mü, zehir mi? 👇" },
+  "yayin": {
+    "en": {
+      "baslik": "How does a hagfish make a shark flee?",
+      "aciklama": "How does a hagfish escape a shark's bite? Te Papa scientist Vincent Zintzen's team filmed 14 attacks with baited cameras off New Zealand (Scientific Reports, 2011).",
+      "hashtagler": ["#hagfish", "#shark", "#oceanlife", "#shorts"]
+    },
+    "tr": {
+      "baslik": "Sümük balığı köpekbalığını nasıl kaçırdı?",
+      "aciklama": "Sümük balığı, köpekbalığının ısırığından nasıl kurtuluyor? Te Papa müzesinden Vincent Zintzen'in ekibi Yeni Zelanda açıklarında yemli kameralarla 14 saldırıyı kaydetti (Scientific Reports, 2011).",
+      "hashtagler": ["#sümükbalığı", "#tuhafhayvanlar", "#deniz", "#köpekbalığı", "#shorts"]
+    }
+  },
+  "kaynaklar": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3216612",
+    "https://www.nationalgeographic.com/science/article/hagfish-filmed-choking-sharks-with-slime-and-actively-hunting-fish",
+    "https://tepapa.govt.nz/about/press-and-media/press-releases/2011-news-and-media-releases/scientists-film-hagfish-anti-shark"
+  ],
+  "bolumler": [
+    {
+      "arama": "hagfish closeup",
+      "gerilim": true,
+      "cumleler": [
+        { "tr": "Bir köpekbalığı, sümük balığını ısırdı.", "en": "A shark bit a hagfish." },
+        { "tr": "Yarım saniye bile geçmedi.", "en": "Not even half a second passed." }
+      ]
+    },
+    {
+      "hayvan": "shark",
+      "arama": "shark open mouth",
+      "gerilim": true,
+      "cumleler": [
+        { "tr": "Köpekbalığının ağzı ve solungaçları sümükle doldu.", "en": "Its mouth and gills filled with slime." },
+        { "tr": "Öğürerek çırpındı ve kaçtı.", "en": "It gagged, thrashed and fled." }
+      ]
+    },
+    {
+      "arama": "hagfish deep sea",
+      "cumleler": [
+        { "tr": "Yeni Zelanda'da kameralar bunu on dört kez kaydetti.", "en": "Cameras in New Zealand filmed this 14 times." },
+        { "tr": "Sümük, deniz suyuyla anında kabarır.", "en": "The slime swells instantly in seawater." }
+      ]
+    },
+    {
+      "arama": "hagfish slime",
+      "cumleler": [
+        { "tr": "Ve sümük balığı mı?", "en": "And the hagfish?" },
+        { "tr": "Tek bir yarası yok.", "en": "Not a single wound." },
+        { "tr": "Sakince yemeğine döndü.", "en": "It calmly went back to eating." },
+        { "tr": "Ta ki bir köpekbalığı daha gelene kadar...", "en": "Until another shark came along..." }
+      ]
+    }
+  ]
+}

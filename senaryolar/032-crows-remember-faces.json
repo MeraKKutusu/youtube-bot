@@ -1,0 +1,65 @@
+{
+  "seri_no": 32,
+  "konu": "Crows remember human faces",
+  "hayvan": "crow",
+  "format": "tek_bilgi",
+  "mood": "mysterious",
+  "vurgu": { "en": "VENGEFUL!", "tr": "KİNCİ!" },
+  "kanca_yazisi": { "en": "Will a crow forget you?", "tr": "Karga seni unutur mu?" },
+  "sabit_yorum": { "en": "Have crows ever followed you? 👇", "tr": "Hiç bir karganın seni takip ettiğini hissettin mi? 👇" },
+  "yayin": {
+    "en": {
+      "baslik": "Do crows remember your face?",
+      "aciklama": "Do crows really remember human faces? In 2006, University of Washington biologist John Marzluff trapped seven crows in Seattle while wearing a mask, then tracked how crows reacted to it for years.",
+      "hashtagler": ["#crow", "#animalfacts", "#birds", "#shorts"]
+    },
+    "tr": {
+      "baslik": "Kargalar insan yüzünü unutur mu?",
+      "aciklama": "Kargalar insan yüzünü gerçekten hatırlar mı? Washington Üniversitesi'nden John Marzluff 2006'da Seattle'da maske takarak yedi karga yakaladı ve kargaların o maskeye tepkisini yıllarca izledi.",
+      "hashtagler": ["#karga", "#zekihayvanlar", "#hayvanlar", "#bilgi", "#shorts"]
+    }
+  },
+  "kaynaklar": [
+    "https://urban.uw.edu/news/crows-hold-grudges-against-individual-humans-for-up-to-17-years",
+    "https://www.livescience.com/14819-crows-learn-dangerous-faces.html",
+    "https://www.newser.com/story/358549/crows-may-hold-grudges-for-life.html"
+  ],
+  "bolumler": [
+    {
+      "arama": "crow closeup",
+      "cumleler": [
+        { "tr": "Bir kargayı kızdırırsan, seni unutur mu?", "en": "If you anger a crow, will it forget you?" },
+        { "tr": "Bilim insanları bunu test etti.", "en": "Scientists tested it." }
+      ]
+    },
+    {
+      "arama": "crow bird perched",
+      "cumleler": [
+        { "tr": "2006'da Seattle'da bir araştırmacı maske taktı.", "en": "In 2006, a Seattle researcher put on a mask." },
+        { "tr": "Yedi kargayı yakaladı, halkalayıp bıraktı.", "en": "He caught seven crows, ringed them, let them go." }
+      ]
+    },
+    {
+      "arama": "crow cawing",
+      "gerilim": true,
+      "cumleler": [
+        { "tr": "Sonra o maskeyle dışarı çıktığında...", "en": "Then, whenever he wore that mask..." },
+        { "tr": "Kargalar başına toplanıp bağırdı.", "en": "Crows mobbed him, screaming." }
+      ]
+    },
+    {
+      "arama": "crow flock",
+      "cumleler": [
+        { "tr": "Üstelik hiç yakalanmamış kargalar da.", "en": "Even crows that were never caught." },
+        { "tr": "Yavrular bile öğrendi.", "en": "Even their chicks learned." }
+      ]
+    },
+    {
+      "arama": "crow eye",
+      "cumleler": [
+        { "tr": "Bu kin yaklaşık on yedi yıl sürdü.", "en": "The grudge lasted about 17 years." },
+        { "tr": "Yani bir dahaki sefere...", "en": "So next time..." }
+      ]
+    }
+  ]
+}

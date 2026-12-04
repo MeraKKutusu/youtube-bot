@@ -35,8 +35,8 @@
 - [x] (kara) Wood frog freezes solid -> senaryolar/016-wood-frog-freezes-solid.json
 - [x] (kara) Bombardier beetle escapes from a toad's stomach (çatışma) -> senaryolar/017-bombardier-beetle-toad-escape.json
 - [x] (kara) Hippo "blood sweat" -> senaryolar/018-hippo-red-sweat.json
-- [ ] (deniz) Hagfish slime chokes attacking sharks (çatışma)
-- [ ] (kara) Crows remember human faces
+- [x] (deniz) Hagfish slime chokes attacking sharks (çatışma) -> senaryolar/031-hagfish-slime-chokes-sharks.json
+- [x] (kara) Crows remember human faces -> senaryolar/032-crows-remember-faces.json
 - [ ] (kara) Japanese honeybees cook a giant hornet alive (çatışma)
 - [ ] (kara) Platypus glows under UV
 - [ ] (deniz) Cone snail venom harpoon (çatışma)
