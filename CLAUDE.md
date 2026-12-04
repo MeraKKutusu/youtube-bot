@@ -52,7 +52,7 @@ olmadı. Kullanıcı aralıksız yayın istiyor. Bu yüzden **günlük görevin 
    adımlarla üret, kontrol et, onayla. Yeni senaryo için de iki deneme hakkı var.
 3. **Yedek:** Onaylardan sonra ileri tarihli planlı gönderi hâlâ 4'ün altındaysa eksik kadar
    (bir çalışmada en fazla 2) ek senaryo yaz ve aynı şekilde üretip onayla. Yedek için stokta
-   **bol görüntüsü olan** hayvanı seç (köpekbalığı, ahtapot, balon balığı, timsah, aslan, kurt,
+   **bol görüntüsü olan** hayvanı seç (köpekbalığı, ahtapot, timsah, aslan, kurt,
    baykuş, karga, yunus, mürekkep balığı gibi).
 4. **Günlük yayın sayısı artmaz:** Buffer günde 2 slot doldurur (`GUN_SLOTLARI`); fazla onaylanan
    video sonraki günün boş slotuna gider. Yedek üretim sırayı doldurur, günlük yayını artırmaz.
@@ -61,7 +61,7 @@ olmadı. Kullanıcı aralıksız yayın istiyor. Bu yüzden **günlük görevin 
    kullanıcıya bildir (hangi gün boş kalacak, neden).
 
 **Stokta bulunamayan hayvanlar (denendi, konu seçme):** sümük balığı (hagfish, #31), koni
-salyangozu, taş balığı (#27), bombardıman böceği (#17), bütün böcekler (`insect` etiketi
+salyangozu, taş balığı (#27), balon balığı (#33; Pixabay'de etiket yalnızca "fish", başka balıklar geliyor), bombardıman böceği (#17), bütün böcekler (`insect` etiketi
 reddedilir; arılar dahil). Dev kalamar (#26) ve mavi balina (#30) stokta yanlış tür ya da
 çizgi film olarak geliyor; dikkat. Yeni bir hayvan iki denemede de bulunamazsa bu listeye ekle.
 

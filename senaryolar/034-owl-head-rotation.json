@@ -1,0 +1,65 @@
+{
+  "seri_no": 34,
+  "konu": "Owl neck rotation",
+  "hayvan": "owl",
+  "format": "tuhaf_yasam",
+  "mood": "mysterious",
+  "vurgu": { "en": "IMPOSSIBLE!", "tr": "İMKANSIZ!" },
+  "ok": "sag-ust",
+  "kanca_yazisi": { "en": "Why doesn't it snap?", "tr": "Boynu neden kopmuyor?" },
+  "sabit_yorum": { "en": "How far can you turn your head? 👇", "tr": "Sen başını ne kadar çevirebiliyorsun? 👇" },
+  "yayin": {
+    "en": {
+      "baslik": "Owl head turning: how does it not break its neck?",
+      "aciklama": "How can an owl turn its head 270 degrees? A Johns Hopkins team led by Fabian de Kok-Mercado studied 12 snowy, barred and great horned owls (Science, 2013).",
+      "hashtagler": ["#owl", "#animalfacts", "#nature", "#shorts"]
+    },
+    "tr": {
+      "baslik": "Baykuş başını nasıl 270 derece çevirir?",
+      "aciklama": "Baykuş başını arkasına çevirirken boynu neden zarar görmüyor? Johns Hopkins'ten Fabian de Kok-Mercado'nun ekibi kar baykuşu, çizgili baykuş ve büyük boynuzlu baykuştan 12 kuşu inceledi (Science, 2013).",
+      "hashtagler": ["#baykuş", "#tuhafhayvanlar", "#hayvanlar", "#doğa", "#shorts"]
+    }
+  },
+  "kaynaklar": [
+    "https://www.smithsonianmag.com/science-nature/solving-the-mystery-of-owls-head-turning-abilities-9561557/",
+    "https://www.nationalgeographic.com/animals/article/how-owls-twist-heads-almost-360-degrees",
+    "https://hub.jhu.edu/2013/01/31/owls-rotate-heads-without-injury"
+  ],
+  "bolumler": [
+    {
+      "arama": "owl eyes closeup",
+      "cumleler": [
+        { "tr": "Bu baykuş başını arkasına çevirebilir.", "en": "This owl can turn its head backwards." },
+        { "tr": "Tam iki yüz yetmiş derece.", "en": "A full 270 degrees." }
+      ]
+    },
+    {
+      "arama": "owl head turning",
+      "gerilim": true,
+      "cumleler": [
+        { "tr": "İnsanda ani boyun burkulması, inmeye yol açabilir.", "en": "In humans, a sudden neck twist can cause a stroke." }
+      ]
+    },
+    {
+      "arama": "owl portrait",
+      "cumleler": [
+        { "tr": "Peki baykuş nasıl başarıyor?", "en": "So how does the owl do it?" },
+        { "tr": "Johns Hopkins'te on iki baykuş incelendi.", "en": "Johns Hopkins scientists studied twelve owls." }
+      ]
+    },
+    {
+      "arama": "owl tree branch",
+      "cumleler": [
+        { "tr": "Boynundaki kemik delikleri, damardan yaklaşık on kat geniş.", "en": "Its neck bone openings are about ten times wider than the artery." },
+        { "tr": "Çenesinin altında kan depoları var.", "en": "Under its jaw are tiny blood reservoirs." }
+      ]
+    },
+    {
+      "arama": "owl looking back",
+      "cumleler": [
+        { "tr": "Baş dönerken beyne kan akmaya devam eder.", "en": "As the head turns, blood keeps reaching the brain." },
+        { "tr": "Ve baykuş, yine arkasına bakar...", "en": "And the owl looks back again..." }
+      ]
+    }
+  ]
+}

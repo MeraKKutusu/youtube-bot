@@ -40,10 +40,10 @@
 - [ ] (kara) Japanese honeybees cook a giant hornet alive (çatışma) (stok yok)
 - [ ] (kara) Platypus glows under UV
 - [ ] (deniz) Cone snail venom harpoon (çatışma) (stok yok)
-- [ ] (kara) Owl neck rotation
+- [x] (kara) Owl neck rotation -> senaryolar/034-owl-head-rotation.json
 - [ ] (kara) Honey badger resists cobra venom (çatışma)
 - [ ] (deniz) Colorblind cuttlefish camouflage
-- [x] (deniz) Pufferfish tetrodotoxin defense (çatışma) -> senaryolar/033-pufferfish-toxic-defense.json
+- [x] (deniz) Pufferfish tetrodotoxin defense (çatışma) -> senaryolar/033-pufferfish-toxic-defense.json (stok yok: etiket "fish", iki denemede başka balık)
 - [ ] (deniz) Anglerfish male fuses to female
 - [ ] (kara) Rock python killed by swallowing a porcupine (çatışma)
 - [ ] (deniz) Dolphins call each other by name
