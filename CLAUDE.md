@@ -15,7 +15,9 @@ yazma, commit atma**; kullanıcıya sistemin durdurulduğunu söyle ve bitir.
 ## Günlük senaryo görevi
 
 1. `git pull` ile main'i güncelle. `DURDUR` dosyası varsa dur.
-2. `konular.txt`'de yukarıdan aşağı ilk **2** işaretsiz (`- [ ]`) konuyu al.
+2. `konular.txt`'de yukarıdan aşağı ilk **2** işaretsiz (`- [ ]`) konuyu al. `(stok yok)` etiketli
+   konuları ve stokta görüntüsü olmayacak hayvanları (aşağıda **Kesintisiz yayın** → stok listesi,
+   böcekler, çok nadir derin deniz canlıları) atla; satırın sonuna `(stok yok)` yazıp sıradakine geç.
 3. `seri_no`: `senaryolar/` içindeki en büyük `seri_no` + 1 (ikinci senaryo bir fazlası).
 4. Her konu için aşağıdaki kurallarla ve **Trendler** bölümüne uyarak senaryoyu yaz:
    `senaryolar/<seri_no 3 hane>-<kisa-ingilizce-konu>.json` (ör. `001-octopus-three-hearts.json`,
@@ -36,6 +38,32 @@ yazma, commit atma**; kullanıcıya sistemin durdurulduğunu söyle ve bitir.
 10. Push'tan sonra GitHub Actions (`Shorts Üret`) videoları üretir ve kalite kontrolünden
     geçirir ama **Buffer'a göndermez**. Sıraya koymak senin işin: aşağıdaki
     **Görsel kontrol** bölümünü uygula.
+
+## Kesintisiz yayın (yedek video, kullanıcı isteği 4 Aralık 2026)
+
+3-4 Aralık'ta 4 video görsel kontrolde takıldı, Buffer sırası boşaldı ve bir gün hiç paylaşım
+olmadı. Kullanıcı aralıksız yayın istiyor. Bu yüzden **günlük görevin son adımı** şu:
+
+1. **Sıra kontrolü:** `git pull` sonrası `yayinlar/kayit.jsonl`'de `durum` `planlandi`/`kismi`
+   olan ve `due_at`'i şu andan ileride olan gönderileri say. Hedef: **en az 4** (önümüzdeki iki
+   günün 2'şer slotu dolu).
+2. **Reddedilen videonun yerine:** Bir video iki denemede de görsel kontrolden geçmezse aynı
+   çalışmada yerine **yeni bir senaryo** yaz (sıradaki uygun konu, `seri_no` devam eder), aynı
+   adımlarla üret, kontrol et, onayla. Yeni senaryo için de iki deneme hakkı var.
+3. **Yedek:** Onaylardan sonra ileri tarihli planlı gönderi hâlâ 4'ün altındaysa eksik kadar
+   (bir çalışmada en fazla 2) ek senaryo yaz ve aynı şekilde üretip onayla. Yedek için stokta
+   **bol görüntüsü olan** hayvanı seç (köpekbalığı, ahtapot, balon balığı, timsah, aslan, kurt,
+   baykuş, karga, yunus, mürekkep balığı gibi).
+4. **Günlük yayın sayısı artmaz:** Buffer günde 2 slot doldurur (`GUN_SLOTLARI`); fazla onaylanan
+   video sonraki günün boş slotuna gider. Yedek üretim sırayı doldurur, günlük yayını artırmaz.
+   Format, vurgu ve kanca rotasyonu yedeklerde de geçerli.
+5. **Bildirim:** Bütün denemelere rağmen ileri tarihli planlı gönderi 2'nin altında kalırsa
+   kullanıcıya bildir (hangi gün boş kalacak, neden).
+
+**Stokta bulunamayan hayvanlar (denendi, konu seçme):** sümük balığı (hagfish, #31), koni
+salyangozu, taş balığı (#27), bombardıman böceği (#17), bütün böcekler (`insect` etiketi
+reddedilir; arılar dahil). Dev kalamar (#26) ve mavi balina (#30) stokta yanlış tür ya da
+çizgi film olarak geliyor; dikkat. Yeni bir hayvan iki denemede de bulunamazsa bu listeye ekle.
 
 ## Görsel kontrol (her video, Buffer'dan önce)
 
@@ -250,7 +278,8 @@ Aynı format art arda iki videoda kullanılmaz; haftada her formattan en az bir 
   Her madde 1-2 cümle; "Üç." / "İki." / "Ve bir numara…" geçişleri. 1 numarayı sona sakla,
   döngü cümlesi 3 numaraya bağlansın. Sayılar ekranda kanca yazısıyla da verilebilir.
   Görüntüsü bulunamayan hayvanı listeye koyma.
-- Video sayısı **günde 2** kalır, artırma. YouTube'un "özgün olmayan içerik" kuralı
+- Yayın sayısı **günde 2** kalır, artırma (yedek videolar sonraki günlerin slotlarına gider,
+  bkz. **Kesintisiz yayın**). YouTube'un "özgün olmayan içerik" kuralı
   (Temmuz 2026) şablonla seri üretilmiş görünen kanalların tamamının gelirini kesebiliyor;
   format, vurgu kelimesi, ok ve kanca biçimi bu yüzden sürekli değişir.
 

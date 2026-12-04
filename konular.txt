@@ -37,9 +37,9 @@
 - [x] (kara) Hippo "blood sweat" -> senaryolar/018-hippo-red-sweat.json
 - [x] (deniz) Hagfish slime chokes attacking sharks (çatışma) -> senaryolar/031-hagfish-slime-chokes-sharks.json
 - [x] (kara) Crows remember human faces -> senaryolar/032-crows-remember-faces.json
-- [ ] (kara) Japanese honeybees cook a giant hornet alive (çatışma)
+- [ ] (kara) Japanese honeybees cook a giant hornet alive (çatışma) (stok yok)
 - [ ] (kara) Platypus glows under UV
-- [ ] (deniz) Cone snail venom harpoon (çatışma)
+- [ ] (deniz) Cone snail venom harpoon (çatışma) (stok yok)
 - [ ] (kara) Owl neck rotation
 - [ ] (kara) Honey badger resists cobra venom (çatışma)
 - [ ] (deniz) Colorblind cuttlefish camouflage
