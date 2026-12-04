@@ -1,0 +1,61 @@
+{
+  "seri_no": 33,
+  "konu": "Pufferfish tetrodotoxin defense (çatışma)",
+  "hayvan": "pufferfish",
+  "format": "karsilasma",
+  "mood": "tense",
+  "vurgu": { "en": "TOXIC!", "tr": "ZEHİRLİ!" },
+  "ok": "sag-ust",
+  "kanca_yazisi": { "en": "Predator's big mistake!", "tr": "Avcı büyük hata yaptı!" },
+  "sabit_yorum": { "en": "Would you ever try fugu? 👇", "tr": "Balon balığını hiç yer miydin? 👇" },
+  "yayin": {
+    "en": {
+      "baslik": "Pufferfish: why grabbing one is a deadly mistake",
+      "aciklama": "Why is grabbing a pufferfish a mistake? London's Natural History Museum says a puffer swells to three or four times its size, and its toxin is over 1,000 times more powerful than cyanide.",
+      "hashtagler": ["#pufferfish", "#venomous", "#ocean", "#shorts"]
+    },
+    "tr": {
+      "baslik": "Balon balığını yakalamak neden ölümcül bir hata?",
+      "aciklama": "Balon balığını yakalayan avcı neden pişman olur? Londra Doğa Tarihi Müzesi'ne göre balon balığı üç dört katına şişebiliyor ve zehri siyanürden bin kattan fazla güçlü.",
+      "hashtagler": ["#balonbalığı", "#zehirlihayvanlar", "#deniz", "#belgesel", "#shorts"]
+    }
+  },
+  "kaynaklar": [
+    "https://nhm.ac.uk/discover/pufferfish-underwater-balloon-of-death.html",
+    "https://www.nationalgeographic.com/animals/fish/facts/pufferfish"
+  ],
+  "bolumler": [
+    {
+      "arama": "pufferfish closeup",
+      "gerilim": true,
+      "cumleler": [
+        { "tr": "Bir avcı, balon balığını yakaladı.", "en": "A predator grabbed a pufferfish." },
+        { "tr": "Ama büyük bir hata yaptı.", "en": "But it made a big mistake." }
+      ]
+    },
+    {
+      "arama": "pufferfish inflated",
+      "gerilim": true,
+      "cumleler": [
+        { "tr": "Balon balığı hızla su yutar.", "en": "The pufferfish gulps water fast." },
+        { "tr": "Üç dört katına şişer.", "en": "It swells to three or four times its size." }
+      ]
+    },
+    {
+      "arama": "pufferfish reef",
+      "cumleler": [
+        { "tr": "Asıl silahı zehir.", "en": "Its real weapon is poison." },
+        { "tr": "Siyanürden bin kattan fazla güçlü.", "en": "Over a thousand times stronger than cyanide." },
+        { "tr": "Panzehiri bile yok.", "en": "There is no antidote." }
+      ]
+    },
+    {
+      "arama": "pufferfish eye",
+      "cumleler": [
+        { "tr": "Ama şişmek çok yorucu.", "en": "But puffing up is exhausting." },
+        { "tr": "Toparlanması yaklaşık beş saat sürer.", "en": "Recovery takes about five hours." },
+        { "tr": "Ve o beş saatte bir avcı daha gelirse...", "en": "And if another predator comes in those hours..." }
+      ]
+    }
+  ]
+}

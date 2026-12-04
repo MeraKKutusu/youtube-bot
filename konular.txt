@@ -43,7 +43,7 @@
 - [ ] (kara) Owl neck rotation
 - [ ] (kara) Honey badger resists cobra venom (çatışma)
 - [ ] (deniz) Colorblind cuttlefish camouflage
-- [ ] (deniz) Pufferfish tetrodotoxin defense (çatışma)
+- [x] (deniz) Pufferfish tetrodotoxin defense (çatışma) -> senaryolar/033-pufferfish-toxic-defense.json
 - [ ] (deniz) Anglerfish male fuses to female
 - [ ] (kara) Rock python killed by swallowing a porcupine (çatışma)
 - [ ] (deniz) Dolphins call each other by name
