@@ -15,10 +15,11 @@ yazma, commit atma**; kullanıcıya sistemin durdurulduğunu söyle ve bitir.
 ## Günlük senaryo görevi
 
 1. `git pull` ile main'i güncelle. `DURDUR` dosyası varsa dur.
-2. `konular.txt`'de yukarıdan aşağı ilk **2** işaretsiz (`- [ ]`) konuyu al. `(stok yok)` etiketli
+2. `konular.txt`'de yukarıdan aşağı ilk **2** işaretsiz (`- [ ]`) konuyu al (aylık stok
+   dolana kadar **4**; bkz. **Kesintisiz yayın ve aylık stok**). `(stok yok)` etiketli
    konuları ve stokta görüntüsü olmayacak hayvanları (aşağıda **Kesintisiz yayın** → stok listesi,
    böcekler, çok nadir derin deniz canlıları) atla; satırın sonuna `(stok yok)` yazıp sıradakine geç.
-3. `seri_no`: `senaryolar/` içindeki en büyük `seri_no` + 1 (ikinci senaryo bir fazlası).
+3. `seri_no`: `senaryolar/` içindeki en büyük `seri_no` + 1 (sonrakiler birer fazlası).
 4. Her konu için aşağıdaki kurallarla ve **Trendler** bölümüne uyarak senaryoyu yaz:
    `senaryolar/<seri_no 3 hane>-<kisa-ingilizce-konu>.json` (ör. `001-octopus-three-hearts.json`,
    yalnızca küçük harf, rakam ve tire).
@@ -29,7 +30,7 @@ yazma, commit atma**; kullanıcıya sistemin durdurulduğunu söyle ve bitir.
    `kaynaklar` alanına yaz.
 6. `python3 scripts/senaryo_kontrol.py senaryolar/<yeni dosyalar>` hatasız geçmeli.
 7. `konular.txt`'de kullanılan konuları işaretle: `- [x] (deniz) Konu -> senaryolar/001-....json`.
-8. İşaretsiz konu sayısı **5'in altına** indiyse listenin sonuna **10 yeni konu** ekle:
+8. İşaretsiz konu sayısı **10'un altına** indiyse listenin sonuna **10 yeni konu** ekle:
    yaklaşık 6 deniz, 4 kara; daha önce işlenmemiş, doğrulanabilir, şaşırtıcı bilgiler.
    Haftada en az 2 video gerilim temalı olsun (zehirli hayvanlar, derin deniz, avcılar).
 9. Tek commit at ve **doğrudan main'e** push'la
@@ -39,26 +40,39 @@ yazma, commit atma**; kullanıcıya sistemin durdurulduğunu söyle ve bitir.
     geçirir ama **Buffer'a göndermez**. Sıraya koymak senin işin: aşağıdaki
     **Görsel kontrol** bölümünü uygula.
 
-## Kesintisiz yayın (yedek video, kullanıcı isteği 4 Aralık 2026)
+## Kesintisiz yayın ve aylık stok (kullanıcı isteği 4-5 Aralık 2026)
 
 3-4 Aralık'ta 4 video görsel kontrolde takıldı, Buffer sırası boşaldı ve bir gün hiç paylaşım
-olmadı. Kullanıcı aralıksız yayın istiyor. Bu yüzden **günlük görevin son adımı** şu:
+olmadı. Kullanıcı aralıksız yayın ve **aylık planlama** istiyor. Buffer ücretsiz planda (kullanıcı
+ücretsiz planda) kanal başına yaklaşık 10 planlı gönderi sınırı var; bu yüzden ay, iki katmanda tutulur:
 
-1. **Sıra kontrolü:** `git pull` sonrası `yayinlar/kayit.jsonl`'de `durum` `planlandi`/`kismi`
-   olan ve `due_at`'i şu andan ileride olan gönderileri say. Hedef: **en az 4** (önümüzdeki iki
-   günün 2'şer slotu dolu).
-2. **Reddedilen videonun yerine:** Bir video iki denemede de görsel kontrolden geçmezse aynı
-   çalışmada yerine **yeni bir senaryo** yaz (sıradaki uygun konu, `seri_no` devam eder), aynı
-   adımlarla üret, kontrol et, onayla. Yeni senaryo için de iki deneme hakkı var.
-3. **Yedek:** Onaylardan sonra ileri tarihli planlı gönderi hâlâ 4'ün altındaysa eksik kadar
-   (bir çalışmada en fazla 2) ek senaryo yaz ve aynı şekilde üretip onayla. Yedek için stokta
-   **bol görüntüsü olan** hayvanı seç (köpekbalığı, ahtapot, timsah, aslan, kurt,
-   baykuş, karga, yunus, mürekkep balığı gibi).
-4. **Günlük yayın sayısı artmaz:** Buffer günde 2 slot doldurur (`GUN_SLOTLARI`); fazla onaylanan
-   video sonraki günün boş slotuna gider. Yedek üretim sırayı doldurur, günlük yayını artırmaz.
-   Format, vurgu ve kanca rotasyonu yedeklerde de geçerli.
-5. **Bildirim:** Bütün denemelere rağmen ileri tarihli planlı gönderi 2'nin altında kalırsa
-   kullanıcıya bildir (hangi gün boş kalacak, neden).
+- **Buffer sırası:** ileri tarihli planlı gönderi (`yayinlar/kayit.jsonl`, `durum`
+  `planlandi`/`kismi`, `due_at` şu andan ileride). Hedef **8** (4 gün). 10'u geçirme.
+- **Hazır stok:** görsel kontrolden geçmiş ama henüz onaylanmamış videolar,
+  `yayinlar/hazir.txt` (her satır bir Release etiketi, en eski en üstte). Hazır stok + Buffer
+  sırası = **60 video (30 gün)** hedefi.
+
+**Günlük görevin akışı:**
+
+1. **Sırayı doldur:** Görev başında Buffer sırasını say. 8'in altındaysa `hazir.txt`'nin en
+   üstündeki etiketlerle `Videoyu Onayla`'yı çalıştır (eksik kadar), onaylananları dosyadan sil.
+2. **Üretim adedi:** Hazır stok + Buffer sırası 60'ın altındaysa o gün **4** senaryo yaz
+   (Günlük görev adım 2'de "ilk 2" yerine ilk 4 konu); 60'a ulaştıysa 2. Yayın her zaman günde 2
+   (`GUN_SLOTLARI`); fazlası stokta bekler.
+3. **Görsel kontrolden geçen** video, Buffer sırası 8'in altındaysa hemen onaylanır; değilse
+   etiketi `hazir.txt`'nin sonuna eklenir (onaylamadan).
+4. **Reddedilen videonun yerine:** Bir video iki denemede de görsel kontrolden geçmezse aynı
+   çalışmada yerine **yeni bir senaryo** yaz (sıradaki uygun konu, `seri_no` devam eder). Yeni
+   senaryo için de iki deneme hakkı var. Yedek için stokta **bol görüntüsü olan** hayvanı seç
+   (köpekbalığı, ahtapot, timsah, aslan, kurt, baykuş, karga, yunus, mürekkep balığı gibi).
+5. **Sıra:** Format, vurgu ve kanca rotasyonu onay (yayın) sırasına göre de geçerli; `hazir.txt`'den
+   onaylarken aynı format art arda gelmesin, gerekirse bir sonrakiyle yer değiştir.
+6. **Buffer sınırı:** Onay, Buffer'ın gönderi sınırı hatasıyla başarısız olursa o videoyu
+   `hazir.txt`'nin başına geri koy ve o gün başka onay deneme.
+7. **Bildirim:** Bütün denemelere rağmen Buffer sırası 2'nin altında kalırsa kullanıcıya bildir
+   (hangi gün boş kalacak, neden). Stok 60'a ilk kez ulaşınca bir kez haber ver.
+8. Kullanıcı Buffer'da ücretli plana geçtiğini söylerse Buffer sırası hedefini 60'a çıkar,
+   `hazir.txt`'yi kullanmayı bırak (her video doğrudan onaylanır).
 
 **Stokta bulunamayan hayvanlar (denendi, konu seçme):** sümük balığı (hagfish, #31), koni
 salyangozu, taş balığı (#27), balon balığı (#33; Pixabay'de etiket yalnızca "fish", başka balıklar geliyor), bombardıman böceği (#17), bütün böcekler (`insect` etiketi
@@ -279,7 +293,7 @@ Aynı format art arda iki videoda kullanılmaz; haftada her formattan en az bir 
   döngü cümlesi 3 numaraya bağlansın. Sayılar ekranda kanca yazısıyla da verilebilir.
   Görüntüsü bulunamayan hayvanı listeye koyma.
 - Yayın sayısı **günde 2** kalır, artırma (yedek videolar sonraki günlerin slotlarına gider,
-  bkz. **Kesintisiz yayın**). YouTube'un "özgün olmayan içerik" kuralı
+  bkz. **Kesintisiz yayın ve aylık stok**). YouTube'un "özgün olmayan içerik" kuralı
   (Temmuz 2026) şablonla seri üretilmiş görünen kanalların tamamının gelirini kesebiliyor;
   format, vurgu kelimesi, ok ve kanca biçimi bu yüzden sürekli değişir.
 
