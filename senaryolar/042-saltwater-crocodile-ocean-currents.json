@@ -46,7 +46,7 @@
   ],
   "bolumler": [
     {
-      "arama": "crocodile open mouth",
+      "arama": "crocodile teeth closeup",
       "cumleler": [
         {
           "tr": "Bu tuzlu su timsahı, okyanusta yüzlerce kilometre gidiyor.",
@@ -94,7 +94,7 @@
       ]
     },
     {
-      "arama": "crocodile eyes",
+      "arama": "crocodile swimming water",
       "cumleler": [
         {
           "tr": "Bir erkek, yirmi beş günde beş yüz doksan kilometre gitti.",
@@ -106,5 +106,9 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-173059",
+    "pixabay-v-13024"
   ]
 }

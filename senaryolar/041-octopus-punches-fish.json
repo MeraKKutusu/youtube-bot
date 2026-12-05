@@ -55,7 +55,7 @@
       ]
     },
     {
-      "arama": "octopus hunting reef",
+      "arama": "octopus underwater",
       "cumleler": [
         {
           "tr": "Kızıldeniz'de ahtapotlar balıklarla birlikte avlanıyor.",
@@ -82,7 +82,7 @@
       ]
     },
     {
-      "arama": "octopus tentacles",
+      "arama": "octopus sea floor",
       "cumleler": [
         {
           "tr": "Bunu Max Planck'tan Eduardo Sampaio kameraya aldı.",
@@ -103,5 +103,10 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-390473",
+    "pixabay-f-4454513",
+    "pixabay-f-7822038"
   ]
 }
