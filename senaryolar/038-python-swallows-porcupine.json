@@ -1,0 +1,116 @@
+{
+  "seri_no": 38,
+  "konu": "Rock python killed by swallowing a porcupine (çatışma)",
+  "hayvan": "python",
+  "format": "karsilasma",
+  "mood": "tense",
+  "vurgu": {
+    "en": "DEADLY!",
+    "tr": "ÖLÜMCÜL!"
+  },
+  "ok": "sag-ust",
+  "kanca_yazisi": {
+    "en": "It shouldn't have swallowed this!",
+    "tr": "Piton bunu yutmamalıydı!"
+  },
+  "sabit_yorum": {
+    "en": "What do you think killed the python? 👇",
+    "tr": "Sence pitonu ne öldürdü? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "A python swallowed a porcupine. Six days later...",
+      "aciklama": "What happens when a rock python swallows a porcupine? In 2015 at South Africa's Lake Eland Game Reserve, a 3.9 m python swallowed a 13.8 kg porcupine.",
+      "hashtagler": [
+        "#python",
+        "#predator",
+        "#wildlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Piton oklu kirpiyi yuttu: altı gün sonra ne oldu?",
+      "aciklama": "Kaya pitonu oklu kirpiyi yutunca ne oldu? 2015'te Güney Afrika'daki Lake Eland Doğa Rezervi'nde 3,9 metrelik bir piton, 13,8 kiloluk bir kirpiyi yuttu.",
+      "hashtagler": [
+        "#piton",
+        "#yırtıcıhayvanlar",
+        "#hayvanlar",
+        "#belgesel",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.livescience.com/51364-python-eats-porcupine.html",
+    "https://phys.org/news/2015-06-python-dies-giant-porcupine-safrica.html"
+  ],
+  "bolumler": [
+    {
+      "arama": "python snake closeup",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Bir kaya pitonu, koca bir oklu kirpiyi yuttu.",
+          "en": "A rock python swallowed a huge porcupine."
+        }
+      ]
+    },
+    {
+      "arama": "python snake",
+      "cumleler": [
+        {
+          "tr": "Kirpi yaklaşık on dört kilo.",
+          "en": "The porcupine weighed about 14 kilos."
+        },
+        {
+          "tr": "Piton ise neredeyse dört metre.",
+          "en": "The python was nearly four meters long."
+        }
+      ]
+    },
+    {
+      "arama": "python head",
+      "cumleler": [
+        {
+          "tr": "Güney Afrika, 2015.",
+          "en": "South Africa, 2015."
+        },
+        {
+          "tr": "Bir bisikletçi, şişkin yılanı patikada gördü.",
+          "en": "A cyclist spotted the bloated snake on a trail."
+        }
+      ]
+    },
+    {
+      "arama": "python snake ground",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Altı gün sonra piton ölü bulundu.",
+          "en": "Six days later, the python was found dead."
+        },
+        {
+          "tr": "Karnında kirpinin dikenleri vardı.",
+          "en": "Porcupine quills were in its belly."
+        }
+      ]
+    },
+    {
+      "arama": "python skin",
+      "cumleler": [
+        {
+          "tr": "Kesin sebep bilinmiyor.",
+          "en": "The exact cause is unknown."
+        },
+        {
+          "tr": "Ama dikenler bağırsağını delmiş olabilir.",
+          "en": "But the quills may have pierced its gut."
+        },
+        {
+          "tr": "Çünkü kirpi, ölürken bile silahını bırakmaz...",
+          "en": "Because a porcupine keeps its weapon, even in death..."
+        }
+      ]
+    }
+  ]
+}

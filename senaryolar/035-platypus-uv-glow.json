@@ -1,0 +1,110 @@
+{
+  "seri_no": 35,
+  "konu": "Platypus glows under UV",
+  "hayvan": "platypus",
+  "format": "tek_bilgi",
+  "mood": "mysterious",
+  "vurgu": {
+    "en": "MYSTERIOUS!",
+    "tr": "GİZEMLİ!"
+  },
+  "kanca_yazisi": {
+    "en": "What does it hide?",
+    "tr": "Karanlıkta ne saklıyor?"
+  },
+  "sabit_yorum": {
+    "en": "Why do you think it glows? 👇",
+    "tr": "Sence neden parlıyor? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Platypus fur glows in the dark under UV light",
+      "aciklama": "Why does platypus fur glow under UV light? A Northland College team led by Paula Spaeth Anich saw a blue-green glow in specimens at Chicago's Field Museum (Mammalia, 2020).",
+      "hashtagler": [
+        "#platypus",
+        "#animalfacts",
+        "#nature",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Ornitorenk karanlıkta neden parlıyor?",
+      "aciklama": "Ornitorenk morötesi ışıkta neden parlıyor? Northland College'dan Paula Spaeth Anich'in ekibi, Chicago'daki Field Museum'da saklanan örneklerin kürkünde mavi-yeşil bir ışıma gördü (Mammalia, 2020).",
+      "hashtagler": [
+        "#ornitorenk",
+        "#tuhafhayvanlar",
+        "#hayvanlar",
+        "#bilgi",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.smithsonianmag.com/smart-news/platypuses-glow-green-under-ultraviolet-light-180976196/",
+    "https://www.nationalgeographic.com/animals/article/glowing-platypus",
+    "https://www.sciencenews.org/article/platypus-glow-blue-green-ultraviolet-light-fluorescent-fur/amp"
+  ],
+  "bolumler": [
+    {
+      "arama": "platypus closeup",
+      "cumleler": [
+        {
+          "tr": "Bu bir ornitorenk.",
+          "en": "This is a platypus."
+        },
+        {
+          "tr": "Karanlıkta gizli bir sırrı var.",
+          "en": "It hides something in the dark."
+        }
+      ]
+    },
+    {
+      "arama": "platypus swimming",
+      "cumleler": [
+        {
+          "tr": "Morötesi ışık tutunca, kürkü mavi yeşil parlıyor.",
+          "en": "Under UV light, its fur glows blue-green."
+        }
+      ]
+    },
+    {
+      "arama": "platypus water",
+      "cumleler": [
+        {
+          "tr": "Bunu Chicago'daki bir müzede fark ettiler.",
+          "en": "Scientists spotted it in a Chicago museum."
+        },
+        {
+          "tr": "Hem dişi hem erkek örnek aynı şekilde parladı.",
+          "en": "Female and male specimens glowed the same."
+        }
+      ]
+    },
+    {
+      "arama": "platypus river",
+      "cumleler": [
+        {
+          "tr": "Nedeni hâlâ kesin bilinmiyor.",
+          "en": "Nobody knows exactly why."
+        },
+        {
+          "tr": "Bir teori: morötesi gören avcılardan saklanmak.",
+          "en": "One theory: hiding from predators that see UV."
+        }
+      ]
+    },
+    {
+      "arama": "platypus portrait",
+      "cumleler": [
+        {
+          "tr": "Üstelik yumurtlayan bir memeli bu.",
+          "en": "And it's a mammal that lays eggs."
+        },
+        {
+          "tr": "Ve ışık sönünce, sırrını yine karanlığa saklıyor...",
+          "en": "And when the light goes out, the dark hides it again..."
+        }
+      ]
+    }
+  ]
+}

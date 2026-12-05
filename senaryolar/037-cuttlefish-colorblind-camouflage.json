@@ -1,0 +1,110 @@
+{
+  "seri_no": 37,
+  "konu": "Colorblind cuttlefish camouflage",
+  "hayvan": "cuttlefish",
+  "format": "tuhaf_yasam",
+  "mood": "mysterious",
+  "vurgu": {
+    "en": "MAGICIAN!",
+    "tr": "SİHİRBAZ!"
+  },
+  "kanca_yazisi": {
+    "en": "It can't see colors, but...",
+    "tr": "Renkleri görmüyor ama..."
+  },
+  "sabit_yorum": {
+    "en": "How do you think it does it? 👇",
+    "tr": "Sence bunu nasıl yapıyor? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Cuttlefish are colorblind. So how do they match colors?",
+      "aciklama": "How does a colorblind cuttlefish match its background? Its skin holds up to 200 pigment sacs per square millimeter, says Roger Hanlon of the Marine Biological Laboratory, Woods Hole.",
+      "hashtagler": [
+        "#cuttlefish",
+        "#camouflage",
+        "#ocean",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Mürekkep balığı renk körü: kamuflajı nasıl yapıyor?",
+      "aciklama": "Renk körü mürekkep balığı renklere nasıl uyuyor? Woods Hole Deniz Biyolojisi Laboratuvarı'ndan Roger Hanlon'a göre derisinin her milimetrekaresinde 200'e kadar renk kesesi var.",
+      "hashtagler": [
+        "#mürekkepbalığı",
+        "#denizcanlıları",
+        "#deniz",
+        "#belgesel",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.nationalgeographic.com/animals/article/cuttlefish-shape-color-predators",
+    "https://www.sciencedaily.com/releases/2016/07/160704223413.htm",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4961147"
+  ],
+  "bolumler": [
+    {
+      "arama": "cuttlefish closeup",
+      "cumleler": [
+        {
+          "tr": "Bu bir mürekkep balığı.",
+          "en": "This is a cuttlefish."
+        },
+        {
+          "tr": "Ve renk körü.",
+          "en": "And it's colorblind."
+        }
+      ]
+    },
+    {
+      "arama": "cuttlefish camouflage",
+      "cumleler": [
+        {
+          "tr": "Gözünde tek tip ışık algılayıcı var.",
+          "en": "Its eye has just one type of light sensor."
+        },
+        {
+          "tr": "Ama çevresinin rengine kusursuz uyuyor.",
+          "en": "Yet it matches its surroundings perfectly."
+        }
+      ]
+    },
+    {
+      "arama": "cuttlefish color",
+      "cumleler": [
+        {
+          "tr": "Derisinin her milimetrekaresinde, iki yüze kadar renk kesesi var.",
+          "en": "Each square millimeter of skin has up to 200 color sacs."
+        }
+      ]
+    },
+    {
+      "arama": "cuttlefish eye",
+      "cumleler": [
+        {
+          "tr": "Peki rengi nasıl buluyor?",
+          "en": "So how does it find the color?"
+        },
+        {
+          "tr": "Belki tuhaf göz bebeği ipucu veriyor.",
+          "en": "Maybe its odd pupil gives it clues."
+        }
+      ]
+    },
+    {
+      "arama": "cuttlefish underwater",
+      "cumleler": [
+        {
+          "tr": "Beyaz hücreleri de çevredeki ışığı aynen yansıtıyor.",
+          "en": "Its white cells simply reflect the light around it."
+        },
+        {
+          "tr": "Ve renk körü bu usta, yine gözden kayboluyor...",
+          "en": "And this colorblind master vanishes again..."
+        }
+      ]
+    }
+  ]
+}

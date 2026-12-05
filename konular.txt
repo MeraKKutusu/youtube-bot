@@ -38,14 +38,24 @@
 - [x] (deniz) Hagfish slime chokes attacking sharks (çatışma) -> senaryolar/031-hagfish-slime-chokes-sharks.json
 - [x] (kara) Crows remember human faces -> senaryolar/032-crows-remember-faces.json
 - [ ] (kara) Japanese honeybees cook a giant hornet alive (çatışma) (stok yok)
-- [ ] (kara) Platypus glows under UV
+- [x] (kara) Platypus glows under UV -> senaryolar/035-platypus-uv-glow.json
 - [ ] (deniz) Cone snail venom harpoon (çatışma) (stok yok)
 - [x] (kara) Owl neck rotation -> senaryolar/034-owl-head-rotation.json
-- [ ] (kara) Honey badger resists cobra venom (çatışma)
-- [ ] (deniz) Colorblind cuttlefish camouflage
+- [x] (kara) Honey badger resists cobra venom (çatışma) -> senaryolar/036-honey-badger-adder-bite.json
+- [x] (deniz) Colorblind cuttlefish camouflage -> senaryolar/037-cuttlefish-colorblind-camouflage.json
 - [x] (deniz) Pufferfish tetrodotoxin defense (çatışma) -> senaryolar/033-pufferfish-toxic-defense.json (stok yok: etiket "fish", iki denemede başka balık)
-- [ ] (deniz) Anglerfish male fuses to female
-- [ ] (kara) Rock python killed by swallowing a porcupine (çatışma)
+- [ ] (deniz) Anglerfish male fuses to female (stok yok)
+- [x] (kara) Rock python killed by swallowing a porcupine (çatışma) -> senaryolar/038-python-swallows-porcupine.json
 - [ ] (deniz) Dolphins call each other by name
 - [ ] (deniz) Sea cucumber ejects its organs at attackers (çatışma)
 - [ ] (deniz) Boxer crab fights with anemone gloves (çatışma)
+- [ ] (deniz) Great white shark launches out of the water to ambush seals (çatışma; arama ifadesi: "büyük beyaz köpekbalığı")
+- [ ] (kara) Cape buffalo herds fight back and kill lions (çatışma)
+- [ ] (deniz) Moray eel has a second pair of jaws in its throat (tuhaf yaşam; çatışma)
+- [ ] (deniz) Octopus punches fish while hunting with them (çatışma)
+- [ ] (kara) Cuckoo chick pushes the host's eggs out of the nest (tuhaf yaşam; çatışma)
+- [ ] (deniz) Leatherback turtle has spikes lining its throat (tuhaf yaşam)
+- [ ] (kara) Spotted hyena bite crushes bones (format: olcek; çatışma)
+- [ ] (deniz) Saltwater crocodiles ride ocean currents between islands
+- [ ] (kara) Chameleon tongue shoots out faster than a sports car accelerates (format: olcek)
+- [ ] (deniz) Remora fish hitchhikes on sharks with a suction disc on its head (tuhaf yaşam; hayvan: shark)

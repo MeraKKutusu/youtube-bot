@@ -1,0 +1,121 @@
+{
+  "seri_no": 36,
+  "konu": "Honey badger resists cobra venom (çatışma)",
+  "hayvan": "honey badger",
+  "format": "karsilasma",
+  "mood": "tense",
+  "vurgu": {
+    "en": "FEARLESS!",
+    "tr": "KORKUSUZ!"
+  },
+  "ok": "sol-ust",
+  "kanca_yazisi": {
+    "en": "The adder bit. Then?",
+    "tr": "Engerek ısırdı. Sonra?"
+  },
+  "sabit_yorum": {
+    "en": "Which animal is the most fearless? 👇",
+    "tr": "Sence en korkusuz hayvan hangisi? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Honey badger bitten by a puff adder: what happened next?",
+      "aciklama": "How did a honey badger shrug off a puff adder bite? A 2015 University of Minnesota study led by Danielle Drabeck found mutations that stop cobra neurotoxins from binding to its muscles.",
+      "hashtagler": [
+        "#honeybadger",
+        "#venomous",
+        "#wildlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Bal porsuğu engerek ısırığından sonra ne yaptı?",
+      "aciklama": "Bal porsuğu engerek ısırığına nasıl dayandı? Minnesota Üniversitesi'nden Danielle Drabeck'in 2015 çalışması, kaslarındaki alıcıda kobra zehrinin tutunmasını engelleyen değişimler buldu.",
+      "hashtagler": [
+        "#balporsuğu",
+        "#zehirlihayvanlar",
+        "#hayvanlar",
+        "#vahşidoğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.discoverwildlife.com/mammals/honey-badger-facts",
+    "https://www.pubmed.gov/25796346/",
+    "https://experts.umn.edu/en/publications/why-the-honey-badger-dont-care-convergent-evolution-of-venom-targ/"
+  ],
+  "bolumler": [
+    {
+      "arama": "honey badger closeup",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Bir engerek, bal porsuğunu yüzünden ısırdı.",
+          "en": "A puff adder bit a honey badger in the face."
+        },
+        {
+          "tr": "Yanağı kocaman şişti.",
+          "en": "Its cheek swelled up."
+        }
+      ]
+    },
+    {
+      "arama": "honey badger attack",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Ama beş saat sonra...",
+          "en": "But five hours later..."
+        },
+        {
+          "tr": "Yine yılan kovalıyordu.",
+          "en": "It was chasing snakes again."
+        }
+      ]
+    },
+    {
+      "arama": "honey badger walking",
+      "cumleler": [
+        {
+          "tr": "Bunu araştırmacı Colleen Begg gözlemledi.",
+          "en": "Researcher Colleen Begg saw it happen."
+        }
+      ]
+    },
+    {
+      "arama": "honey badger digging",
+      "cumleler": [
+        {
+          "tr": "Kobralara karşı gizli silahı var.",
+          "en": "Against cobras, it has a hidden weapon."
+        },
+        {
+          "tr": "Kaslarındaki kilit değişmiş.",
+          "en": "The lock on its muscles has changed."
+        },
+        {
+          "tr": "Kobra zehri oraya tutunamıyor.",
+          "en": "Cobra venom can't grab hold."
+        },
+        {
+          "tr": "Yine de tamamen bağışık değil.",
+          "en": "Still, it's not fully immune."
+        }
+      ]
+    },
+    {
+      "arama": "honey badger",
+      "cumleler": [
+        {
+          "tr": "Benzer değişim mangusta ve kirpide de var.",
+          "en": "Mongooses and hedgehogs have a similar change."
+        },
+        {
+          "tr": "Ve bal porsuğu, yeni bir engerek arıyor...",
+          "en": "And the honey badger looks for another adder..."
+        }
+      ]
+    }
+  ]
+}
