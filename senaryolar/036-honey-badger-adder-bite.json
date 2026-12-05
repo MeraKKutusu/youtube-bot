@@ -47,7 +47,7 @@
   ],
   "bolumler": [
     {
-      "arama": "honey badger closeup",
+      "arama": "honey badger africa",
       "gerilim": true,
       "cumleler": [
         {
@@ -61,7 +61,7 @@
       ]
     },
     {
-      "arama": "honey badger attack",
+      "arama": "honey badger ratel",
       "gerilim": true,
       "cumleler": [
         {
@@ -75,7 +75,7 @@
       ]
     },
     {
-      "arama": "honey badger walking",
+      "arama": "honey badger wild",
       "cumleler": [
         {
           "tr": "Bunu araştırmacı Colleen Begg gözlemledi.",
@@ -105,7 +105,7 @@
       ]
     },
     {
-      "arama": "honey badger",
+      "arama": "honey badger savanna",
       "cumleler": [
         {
           "tr": "Benzer değişim mangusta ve kirpide de var.",
@@ -117,5 +117,9 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-286064",
+    "pixabay-v-27149"
   ]
 }
