@@ -46,7 +46,7 @@
   ],
   "bolumler": [
     {
-      "arama": "dolphin closeup",
+      "arama": "dolphin underwater closeup",
       "cumleler": [
         {
           "tr": "Bu yunusların her birinin bir adı var.",
@@ -55,7 +55,7 @@
       ]
     },
     {
-      "arama": "dolphin swimming",
+      "arama": "bottlenose dolphin underwater",
       "cumleler": [
         {
           "tr": "Ad, yunusun kendine özgü ıslığı.",
@@ -64,7 +64,7 @@
       ]
     },
     {
-      "arama": "dolphin underwater",
+      "arama": "dolphin swimming underwater",
       "cumleler": [
         {
           "tr": "İskoçya'da bu ıslıklar yunuslara geri çalındı.",
@@ -77,7 +77,7 @@
       ]
     },
     {
-      "arama": "dolphin pod",
+      "arama": "dolphins pod underwater",
       "cumleler": [
         {
           "tr": "Üstelik yakın dostlarının adını da taklit ediyorlar.",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "arama": "dolphin jumping",
+      "arama": "dolphin jumping ocean",
       "cumleler": [
         {
           "tr": "Hafızaları ise inanılmaz.",
@@ -102,5 +102,11 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-166115",
+    "pixabay-v-372241",
+    "pixabay-v-30968",
+    "pixabay-v-28167"
   ]
 }

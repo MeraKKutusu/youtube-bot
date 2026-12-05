@@ -60,7 +60,7 @@
       ]
     },
     {
-      "arama": "great white shark attack",
+      "arama": "great white shark swimming",
       "gerilim": true,
       "cumleler": [
         {
@@ -74,7 +74,7 @@
       ]
     },
     {
-      "arama": "great white shark ocean",
+      "arama": "white shark underwater",
       "cumleler": [
         {
           "tr": "Güney Afrika'da saldırılar en çok gün doğumunda.",
@@ -83,7 +83,7 @@
       ]
     },
     {
-      "arama": "great white shark",
+      "arama": "great white shark jaws",
       "cumleler": [
         {
           "tr": "Loş ışıkta saldırıların yarısından fazlası başarılı.",
@@ -92,7 +92,7 @@
       ]
     },
     {
-      "arama": "great white shark underwater",
+      "arama": "great white shark ocean",
       "cumleler": [
         {
           "tr": "Ama ilk saldırıdan kurtulan yavru, köpekbalığından hızlı dönebiliyor.",
@@ -104,5 +104,10 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-f-197191",
+    "pixabay-f-79836",
+    "pixabay-v-182914"
   ]
 }
