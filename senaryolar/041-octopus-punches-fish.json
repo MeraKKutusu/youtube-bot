@@ -1,0 +1,107 @@
+{
+  "seri_no": 41,
+  "konu": "Octopus punches fish while hunting with them (çatışma)",
+  "hayvan": "octopus",
+  "format": "karsilasma",
+  "mood": "tense",
+  "vurgu": {
+    "en": "BULLY!",
+    "tr": "ZORBA!"
+  },
+  "kanca_yazisi": {
+    "en": "Why did it punch?",
+    "tr": "Ahtapot neden yumruk attı?"
+  },
+  "sabit_yorum": {
+    "en": "Who deserved the punch: octopus or fish? 👇",
+    "tr": "Sence yumruğu hak eden kimdi? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Octopus punches fish during group hunts: here's why",
+      "aciklama": "Why does an octopus punch fish? Eduardo Sampaio of the Max Planck Institute of Animal Behavior filmed day octopuses hunting with goatfish and groupers in the Red Sea (Nature Ecology & Evolution, 2024).",
+      "hashtagler": [
+        "#octopus",
+        "#ocean",
+        "#animalfacts",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Ahtapot balıklara neden yumruk atıyor?",
+      "aciklama": "Ahtapot birlikte avlandığı balıklara neden yumruk atıyor? Max Planck Hayvan Davranışı Enstitüsü'nden Eduardo Sampaio, Kızıldeniz'de ahtapotların keçi balıkları ve orfozlarla avını kameraya aldı (Nature Ecology & Evolution, 2024).",
+      "hashtagler": [
+        "#ahtapot",
+        "#denizcanlıları",
+        "#deniz",
+        "#belgesel",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.nationalgeographic.com/animals/article/octopuses-punch-fish-predators-red-sea",
+    "https://www.npr.org/2024/09/23/nx-s1-5120912/octopuses-and-fish-hunt-enforce"
+  ],
+  "bolumler": [
+    {
+      "arama": "octopus closeup",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Bir ahtapot, yanındaki balığa yumruk attı.",
+          "en": "An octopus punched the fish beside it."
+        }
+      ]
+    },
+    {
+      "arama": "octopus hunting reef",
+      "cumleler": [
+        {
+          "tr": "Kızıldeniz'de ahtapotlar balıklarla birlikte avlanıyor.",
+          "en": "In the Red Sea, octopuses hunt together with fish."
+        },
+        {
+          "tr": "Balıklar avı arıyor, ahtapot yönü seçiyor.",
+          "en": "The fish search, the octopus picks the direction."
+        }
+      ]
+    },
+    {
+      "arama": "octopus reef",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Ama bazı balıklar bedavacı.",
+          "en": "But some fish are freeloaders."
+        },
+        {
+          "tr": "Bir orfoz türü, katıldığı avların yaklaşık yarısında yumruk yedi.",
+          "en": "One grouper got punched in about half the hunts it joined."
+        }
+      ]
+    },
+    {
+      "arama": "octopus tentacles",
+      "cumleler": [
+        {
+          "tr": "Bunu Max Planck'tan Eduardo Sampaio kameraya aldı.",
+          "en": "Eduardo Sampaio of Max Planck caught it on camera."
+        }
+      ]
+    },
+    {
+      "arama": "octopus eye",
+      "cumleler": [
+        {
+          "tr": "Yani son kararı ahtapot veriyor.",
+          "en": "So the octopus makes the final call."
+        },
+        {
+          "tr": "Ve tembellik eden balık, yine yumruğu yiyor...",
+          "en": "And the lazy fish gets punched again..."
+        }
+      ]
+    }
+  ]
+}

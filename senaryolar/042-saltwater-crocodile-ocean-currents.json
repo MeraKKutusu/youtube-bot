@@ -1,0 +1,110 @@
+{
+  "seri_no": 42,
+  "konu": "Saltwater crocodiles ride ocean currents between islands",
+  "hayvan": "crocodile",
+  "format": "tek_bilgi",
+  "mood": "epic",
+  "vurgu": {
+    "en": "VOYAGER!",
+    "tr": "GEZGİN!"
+  },
+  "ok": "sag-ust",
+  "kanca_yazisi": {
+    "en": "How does it cross oceans?",
+    "tr": "Timsah okyanusu nasıl geçiyor?"
+  },
+  "sabit_yorum": {
+    "en": "Would you swim near a river mouth in Australia? 👇",
+    "tr": "Avustralya'da bir nehir ağzında yüzer miydin? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Saltwater crocodiles surf ocean currents for hundreds of km",
+      "aciklama": "How do saltwater crocodiles cross the sea? Hamish Campbell's University of Queensland team, with Steve Irwin, tagged 27 crocodiles (Journal of Animal Ecology, 2010).",
+      "hashtagler": [
+        "#crocodile",
+        "#ocean",
+        "#wildlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Tuzlu su timsahı okyanusu nasıl geçiyor?",
+      "aciklama": "Tuzlu su timsahı denizde yüzlerce kilometreyi nasıl aşıyor? Queensland Üniversitesi'nden Hamish Campbell'ın ekibi, Steve Irwin'le birlikte 27 timsahı izledi (Journal of Animal Ecology, 2010).",
+      "hashtagler": [
+        "#timsah",
+        "#yırtıcıhayvanlar",
+        "#okyanus",
+        "#doğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.nationalgeographic.com/animals/article/100607-science-animals-crocodiles-hunter-surfing",
+    "https://www.livescience.com/6534-secret-revealed-crocodiles-cross-oceans.html"
+  ],
+  "bolumler": [
+    {
+      "arama": "crocodile open mouth",
+      "cumleler": [
+        {
+          "tr": "Bu tuzlu su timsahı, okyanusta yüzlerce kilometre gidiyor.",
+          "en": "This saltwater crocodile travels hundreds of kilometers at sea."
+        }
+      ]
+    },
+    {
+      "arama": "crocodile swimming",
+      "cumleler": [
+        {
+          "tr": "Ama uzun yüzüşte iyi değil.",
+          "en": "But it's bad at long swims."
+        },
+        {
+          "tr": "Sırrı: akıntıya binmek.",
+          "en": "Its trick: riding the current."
+        }
+      ]
+    },
+    {
+      "arama": "crocodile water",
+      "cumleler": [
+        {
+          "tr": "Avustralya'da yirmi yedi timsaha verici takıldı.",
+          "en": "In Australia, 27 crocodiles were tagged."
+        },
+        {
+          "tr": "Gelgit dönünce bir saatte yola çıktılar.",
+          "en": "When the tide turned, they set off within an hour."
+        }
+      ]
+    },
+    {
+      "arama": "crocodile river",
+      "cumleler": [
+        {
+          "tr": "Akıntı tersse, kıyıda bekliyorlar.",
+          "en": "If the current is wrong, they wait."
+        },
+        {
+          "tr": "Biri dört gün bekledi.",
+          "en": "One waited four whole days."
+        }
+      ]
+    },
+    {
+      "arama": "crocodile eyes",
+      "cumleler": [
+        {
+          "tr": "Bir erkek, yirmi beş günde beş yüz doksan kilometre gitti.",
+          "en": "One male traveled 590 kilometers in 25 days."
+        },
+        {
+          "tr": "Ve akıntı dönünce, yine yola çıkıyor...",
+          "en": "And when the current turns, it sets off again..."
+        }
+      ]
+    }
+  ]
+}
