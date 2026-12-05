@@ -75,7 +75,7 @@ olmadı. Kullanıcı aralıksız yayın ve **aylık planlama** istiyor. Buffer �
    `hazir.txt`'yi kullanmayı bırak (her video doğrudan onaylanır).
 
 **Stokta bulunamayan hayvanlar (denendi, konu seçme):** sümük balığı (hagfish, #31), koni
-salyangozu, taş balığı (#27), balon balığı (#33; Pixabay'de etiket yalnızca "fish", başka balıklar geliyor), bombardıman böceği (#17), bütün böcekler (`insect` etiketi
+salyangozu, taş balığı (#27), balon balığı (#33; Pixabay'de etiket yalnızca "fish", başka balıklar geliyor), bombardıman böceği (#17), bal porsuğu (#36; "honey badger" etiketiyle Tazmanya canavarı, aramada yalnızca Avrupa porsuğu geliyor), ornitorenk (#35; Pixabay'de tek gerçekçi görünen klip yapay ve anatomisi bozuk, diğeri çizgi film şişe), bütün böcekler (`insect` etiketi
 reddedilir; arılar dahil). Dev kalamar (#26) ve mavi balina (#30) stokta yanlış tür ya da
 çizgi film olarak geliyor; dikkat. Yeni bir hayvan iki denemede de bulunamazsa bu listeye ekle.
 

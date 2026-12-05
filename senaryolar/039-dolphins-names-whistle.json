@@ -1,0 +1,106 @@
+{
+  "seri_no": 39,
+  "konu": "Dolphins call each other by name",
+  "hayvan": "dolphin",
+  "format": "tek_bilgi",
+  "mood": "fun",
+  "vurgu": {
+    "en": "GENIUS!",
+    "tr": "DAHİ!"
+  },
+  "kanca_yazisi": {
+    "en": "What is this dolphin's name?",
+    "tr": "Bu yunusun adı ne?"
+  },
+  "sabit_yorum": {
+    "en": "Which animal do you think is smartest? 👇",
+    "tr": "Sence en zeki hayvan hangisi? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Dolphins have names: each one answers to its own whistle",
+      "aciklama": "Do dolphins really have names? St Andrews researchers Stephanie King and Vincent Janik played wild Scottish dolphins their own signature whistles (PNAS, 2013).",
+      "hashtagler": [
+        "#dolphin",
+        "#animalfacts",
+        "#ocean",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Yunusların gerçekten adı var mı?",
+      "aciklama": "Yunusların gerçekten adı var mı? St Andrews Üniversitesi'nden Stephanie King ve Vincent Janik, İskoçya'daki yabani yunuslara kendi ıslıklarını geri çaldı (PNAS, 2013).",
+      "hashtagler": [
+        "#yunus",
+        "#denizcanlıları",
+        "#deniz",
+        "#bilgi",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://news.st-andrews.ac.uk/archive/dolphins-respond-to-individual-names/",
+    "https://www.nationalgeographic.com/science/article/scientists-address-wild-dolphins-by-their-natural-names",
+    "https://news.uchicago.edu/story/dolphins-keep-lifelong-social-memories-longest-non-human-species"
+  ],
+  "bolumler": [
+    {
+      "arama": "dolphin closeup",
+      "cumleler": [
+        {
+          "tr": "Bu yunusların her birinin bir adı var.",
+          "en": "Each of these dolphins has a name."
+        }
+      ]
+    },
+    {
+      "arama": "dolphin swimming",
+      "cumleler": [
+        {
+          "tr": "Ad, yunusun kendine özgü ıslığı.",
+          "en": "The name is its own unique whistle."
+        }
+      ]
+    },
+    {
+      "arama": "dolphin underwater",
+      "cumleler": [
+        {
+          "tr": "İskoçya'da bu ıslıklar yunuslara geri çalındı.",
+          "en": "In Scotland, researchers played these whistles back to the dolphins."
+        },
+        {
+          "tr": "Her yunus yalnızca kendi adına tepki verdi.",
+          "en": "Each dolphin reacted only to its own name."
+        }
+      ]
+    },
+    {
+      "arama": "dolphin pod",
+      "cumleler": [
+        {
+          "tr": "Üstelik yakın dostlarının adını da taklit ediyorlar.",
+          "en": "They even copy the names of close friends."
+        }
+      ]
+    },
+    {
+      "arama": "dolphin jumping",
+      "cumleler": [
+        {
+          "tr": "Hafızaları ise inanılmaz.",
+          "en": "And their memory is incredible."
+        },
+        {
+          "tr": "Bailey adlı yunus, eski arkadaşının ıslığını yirmi yıl sonra tanıdı.",
+          "en": "A dolphin named Bailey recognized an old friend's whistle after twenty years."
+        },
+        {
+          "tr": "Ve okyanusta, biri yine onun adını ıslıklıyor...",
+          "en": "And somewhere in the ocean, someone whistles its name again..."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "seri_no": 40,
+  "konu": "Great white shark launches out of the water to ambush seals (çatışma)",
+  "hayvan": "great white shark",
+  "format": "karsilasma",
+  "mood": "tense",
+  "vurgu": {
+    "en": "RUTHLESS!",
+    "tr": "ACIMASIZ!"
+  },
+  "ok": "sag-ust",
+  "kanca_yazisi": {
+    "en": "Where is the shark?",
+    "tr": "Köpekbalığı şu an nerede?"
+  },
+  "sabit_yorum": {
+    "en": "Would you dive in False Bay? 👇",
+    "tr": "False Bay'de dalmaya cesaret eder miydin? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Great white shark ambush: the seal gets a tenth of a second",
+      "aciklama": "How does a great white ambush a seal? In South Africa's False Bay, University of Miami's Neil Hammerschlag found most attacks come from below within two hours of sunrise.",
+      "hashtagler": [
+        "#greatwhiteshark",
+        "#predator",
+        "#ocean",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Büyük beyaz köpekbalığı foku nasıl avlıyor?",
+      "aciklama": "Büyük beyaz köpekbalığı foka nereden saldırıyor? Miami Üniversitesi'nden Neil Hammerschlag, Güney Afrika'nın False Bay körfezindeki saldırıları inceledi (Marine Biology Research, 2011).",
+      "hashtagler": [
+        "#köpekbalığı",
+        "#yırtıcıhayvanlar",
+        "#okyanus",
+        "#vahşidoğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://sciencedaily.com/releases/2011/12/111209105326.htm",
+    "https://www.smithsonianmag.com/science-nature/the-secrets-of-a-shark-attack-3390334/"
+  ],
+  "bolumler": [
+    {
+      "arama": "great white shark teeth",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Bir fok yavrusu yüzeyde yüzüyor.",
+          "en": "A seal pup swims at the surface."
+        },
+        {
+          "tr": "Altında, büyük beyaz köpekbalığı bekliyor.",
+          "en": "Below it, a great white shark waits."
+        }
+      ]
+    },
+    {
+      "arama": "great white shark attack",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Derinden fırlıyor, saatte yaklaşık otuz beş kilometreyle.",
+          "en": "It shoots up from the deep at about 35 km/h."
+        },
+        {
+          "tr": "Fokun tepki süresi: saniyenin onda biri.",
+          "en": "The seal gets a tenth of a second to react."
+        }
+      ]
+    },
+    {
+      "arama": "great white shark ocean",
+      "cumleler": [
+        {
+          "tr": "Güney Afrika'da saldırılar en çok gün doğumunda.",
+          "en": "In South Africa, most attacks come around sunrise."
+        }
+      ]
+    },
+    {
+      "arama": "great white shark",
+      "cumleler": [
+        {
+          "tr": "Loş ışıkta saldırıların yarısından fazlası başarılı.",
+          "en": "In dim light, more than half of attacks succeed."
+        }
+      ]
+    },
+    {
+      "arama": "great white shark underwater",
+      "cumleler": [
+        {
+          "tr": "Ama ilk saldırıdan kurtulan yavru, köpekbalığından hızlı dönebiliyor.",
+          "en": "But a pup that survives the first strike can turn faster than the shark."
+        },
+        {
+          "tr": "Ve fok, yine yüzeye çıkıyor...",
+          "en": "And the seal rises to the surface again..."
+        }
+      ]
+    }
+  ]
+}
