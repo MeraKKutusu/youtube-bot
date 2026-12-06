@@ -1,0 +1,108 @@
+{
+  "seri_no": 46,
+  "konu": "Chameleon tongue shoots out faster than a sports car accelerates",
+  "hayvan": "chameleon",
+  "format": "tek_bilgi",
+  "mood": "fun",
+  "vurgu": {
+    "en": "LIGHTNING!",
+    "tr": "YILDIRIM!"
+  },
+  "ok": "sol-ust",
+  "kanca_yazisi": {
+    "en": "How fast is this tongue?",
+    "tr": "Bu dil ne kadar hızlı?"
+  },
+  "sabit_yorum": {
+    "en": "Guess: how far can your tongue reach? 👇",
+    "tr": "Tahmin et: senin dilin ne kadar uzanır? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Chameleon tongue: 0 to 97 km/h in a hundredth of a second",
+      "aciklama": "How fast is a chameleon's tongue? Brown University's Christopher Anderson filmed 20 species; the tiniest reached 264 g (Scientific Reports, 2016).",
+      "hashtagler": [
+        "#chameleon",
+        "#reptile",
+        "#animalfacts",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Bukalemunun dili ne kadar hızlı?",
+      "aciklama": "Bukalemunun dili bir yarış arabasından hızlı mı? Brown Üniversitesi'nden Christopher Anderson 20 türü kayda aldı (Scientific Reports, 2016).",
+      "hashtagler": [
+        "#bukalemun",
+        "#sürüngenler",
+        "#hayvanlar",
+        "#doğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.brown.edu/news/2016-01-04/chameleon",
+    "https://www.nationalgeographic.com/animals/article/160105-chameleons-tongue-speed-animals-science",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4698635"
+  ],
+  "bolumler": [
+    {
+      "arama": "chameleon eye closeup",
+      "cumleler": [
+        {
+          "tr": "Bir bukalemunun dili ne kadar hızlı olabilir?",
+          "en": "How fast can a chameleon's tongue be?"
+        }
+      ]
+    },
+    {
+      "arama": "chameleon tongue",
+      "cumleler": [
+        {
+          "tr": "Cevap, en küçüklerinde saklı.",
+          "en": "The answer hides in the tiniest ones."
+        },
+        {
+          "tr": "En küçük türleri bir başparmağa sığıyor.",
+          "en": "The smallest species fit on a thumb."
+        }
+      ]
+    },
+    {
+      "arama": "chameleon branch",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Dilleri bir araba olsaydı?",
+          "en": "What if their tongue were a car?"
+        },
+        {
+          "tr": "Saniyenin yüzde birinde saatte doksan yedi kilometreye çıkardı.",
+          "en": "0 to 97 km/h in a hundredth of a second."
+        }
+      ]
+    },
+    {
+      "arama": "chameleon closeup",
+      "cumleler": [
+        {
+          "tr": "En küçüğünün dili, vücudunun iki buçuk katı uzanıyor.",
+          "en": "The tiniest one's tongue stretches 2.5 times its body."
+        },
+        {
+          "tr": "Bunu Brown Üniversitesi'nden Christopher Anderson ölçtü.",
+          "en": "Christopher Anderson of Brown University measured it."
+        }
+      ]
+    },
+    {
+      "arama": "chameleon",
+      "cumleler": [
+        {
+          "tr": "Ve dil geri çekilince, bukalemun yine nişan alıyor...",
+          "en": "And once the tongue snaps back, the chameleon takes aim again..."
+        }
+      ]
+    }
+  ]
+}

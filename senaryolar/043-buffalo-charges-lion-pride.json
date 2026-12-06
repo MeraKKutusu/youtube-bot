@@ -1,0 +1,111 @@
+{
+  "seri_no": 43,
+  "konu": "Cape buffalo herds fight back against lions (çatışma): a lone buffalo charged a pride of 10 lions in Kruger",
+  "hayvan": "buffalo",
+  "format": "karsilasma",
+  "mood": "tense",
+  "vurgu": {
+    "en": "FURIOUS!",
+    "tr": "ÖFKELİ!"
+  },
+  "kanca_yazisi": {
+    "en": "Why did it charge?",
+    "tr": "Manda neden saldırdı?"
+  },
+  "sabit_yorum": {
+    "en": "Who would you bet on: buffalo or lion? 👇",
+    "tr": "Sence kim kazanır: manda mı aslan mı? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "African buffalo charges a pride of 10 lions",
+      "aciklama": "Why would a buffalo attack ten lions? Julio and Mabel de Castro recorded it at Kruger's Shingwedzi River in October 2017 (Biodiversity Observations, 2019).",
+      "hashtagler": [
+        "#buffalo",
+        "#lion",
+        "#wildlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Afrika mandası on aslanın üstüne yürüdü",
+      "aciklama": "Afrika mandası neden on aslana saldırdı? Julio ve Mabel de Castro olayı Ekim 2017'de Kruger Parkı'nda, Shingwedzi Nehri kıyısında kaydetti (Biodiversity Observations, 2019).",
+      "hashtagler": [
+        "#afrikamandası",
+        "#yırtıcıhayvanlar",
+        "#hayvanlar",
+        "#vahşidoğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://journals.uct.ac.za/index.php/BO/article/download/619/593/",
+    "https://animals.howstuffworks.com/mammals/african-buffalo-defense.htm"
+  ],
+  "bolumler": [
+    {
+      "arama": "african buffalo horns closeup",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Bir Afrika mandası, on aslanlık sürünün üstüne yürüdü.",
+          "en": "An African buffalo walked straight at a pride of ten lions."
+        }
+      ]
+    },
+    {
+      "arama": "african buffalo charging",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Aslanlar bir kudu yiyordu.",
+          "en": "The lions were eating a kudu."
+        },
+        {
+          "tr": "Manda hücum etti, aslanlar dağıldı.",
+          "en": "The buffalo charged. The lions scattered."
+        }
+      ]
+    },
+    {
+      "arama": "african buffalo herd",
+      "cumleler": [
+        {
+          "tr": "Sonra avı boynuzlarıyla savurdu.",
+          "en": "Then it tossed the carcass with its horns."
+        },
+        {
+          "tr": "Aslanlar karşılık vermedi.",
+          "en": "The lions didn't fight back."
+        }
+      ]
+    },
+    {
+      "arama": "african buffalo savanna",
+      "cumleler": [
+        {
+          "tr": "Yarım saat sonra yine saldırdı.",
+          "en": "Half an hour later, it charged again."
+        },
+        {
+          "tr": "Olay, iki bin on yedide Kruger Parkı'nda kaydedildi.",
+          "en": "It was recorded in Kruger Park in 2017."
+        }
+      ]
+    },
+    {
+      "arama": "african buffalo staring",
+      "cumleler": [
+        {
+          "tr": "Araştırmacılar nedenini hâlâ tam bilmiyor.",
+          "en": "Researchers still don't fully know why."
+        },
+        {
+          "tr": "Ve öfkesi dinmeyen manda, yine aslanlara yürüyor...",
+          "en": "And the furious buffalo walks at the lions again..."
+        }
+      ]
+    }
+  ]
+}

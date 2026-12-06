@@ -1,0 +1,116 @@
+{
+  "seri_no": 45,
+  "konu": "Spotted hyena bite crushes bones (çatışma)",
+  "hayvan": "hyena",
+  "format": "olcek",
+  "mood": "epic",
+  "vurgu": {
+    "en": "CRUSHER!",
+    "tr": "EZİCİ!"
+  },
+  "kanca_yazisi": {
+    "en": "It even eats the bones?",
+    "tr": "Kemiği bile mi yiyor?"
+  },
+  "sabit_yorum": {
+    "en": "Hyena or lion: who has the stronger jaws? 👇",
+    "tr": "Sence kimin çenesi daha güçlü: sırtlan mı aslan mı? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Spotted hyena can break a giraffe's leg bone",
+      "aciklama": "Can a hyena really eat bones? In South Africa, Andrew Abraham's team found hyena dung holds thousands of times more calcium than the soil (African Journal of Ecology, 2021).",
+      "hashtagler": [
+        "#hyena",
+        "#predator",
+        "#wildlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Benekli sırtlan zürafa kemiğini nasıl kırıyor?",
+      "aciklama": "Benekli sırtlan kemiği bile mi yiyor? Güney Afrika'da Andrew Abraham'ın ekibi, sırtlan dışkısında topraktan binlerce kat fazla kalsiyum ölçtü (African Journal of Ecology, 2021).",
+      "hashtagler": [
+        "#sırtlan",
+        "#yırtıcıhayvanlar",
+        "#hayvanlar",
+        "#bilgi",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.sciencefocus.com/nature/hyenas-fascinating-misunderstood-yet-absolutely-essential",
+    "https://www.aip.org/inside-science/hyenas-bone-crunching-helps-recycle-nutrients",
+    "https://digimorph.geo.utexas.edu/specimens/Crocuta_crocuta"
+  ],
+  "bolumler": [
+    {
+      "arama": "hyena teeth closeup",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Bu benekli sırtlan, zürafanın bacak kemiğini kırabilir.",
+          "en": "This spotted hyena can break a giraffe's leg bone."
+        }
+      ]
+    },
+    {
+      "arama": "hyena eating",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Kemiği kırıp iliğine ulaşıyor.",
+          "en": "It cracks the bone to reach the marrow."
+        },
+        {
+          "tr": "Sonra kemiği de yutuyor.",
+          "en": "Then it swallows the bone too."
+        }
+      ]
+    },
+    {
+      "arama": "hyena savanna",
+      "cumleler": [
+        {
+          "tr": "Midesi kemiği tamamen eritiyor.",
+          "en": "Its stomach dissolves the bone completely."
+        },
+        {
+          "tr": "Geriye yalnızca mineraller kalıyor.",
+          "en": "Only minerals are left."
+        }
+      ]
+    },
+    {
+      "arama": "spotted hyena",
+      "cumleler": [
+        {
+          "tr": "Bu yüzden dışkısı bembeyaz.",
+          "en": "That's why its dung is white."
+        },
+        {
+          "tr": "Güney Afrika'da ölçüldü:",
+          "en": "Measured in South Africa:"
+        },
+        {
+          "tr": "Toprağın binlerce katı kalsiyum taşıyor.",
+          "en": "It holds thousands of times more calcium than soil."
+        }
+      ]
+    },
+    {
+      "arama": "hyena walking",
+      "cumleler": [
+        {
+          "tr": "Kuşlar bile bıraktığı kemik kırıntılarını kullanıyor.",
+          "en": "Even birds use the bone splinters it leaves."
+        },
+        {
+          "tr": "Ve sırtlan, yeni bir kemiğe dişlerini geçiriyor...",
+          "en": "And the hyena sinks its teeth into another bone..."
+        }
+      ]
+    }
+  ]
+}

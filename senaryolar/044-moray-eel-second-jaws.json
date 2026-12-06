@@ -1,0 +1,109 @@
+{
+  "seri_no": 44,
+  "konu": "Moray eel has a second pair of jaws in its throat",
+  "hayvan": "moray eel",
+  "format": "tuhaf_yasam",
+  "mood": "mysterious",
+  "vurgu": {
+    "en": "NIGHTMARE!",
+    "tr": "KABUS!"
+  },
+  "ok": "sag-ust",
+  "kanca_yazisi": {
+    "en": "What's hiding in its throat?",
+    "tr": "Boğazında ne saklıyor?"
+  },
+  "sabit_yorum": {
+    "en": "Would you dive near a moray eel? 👇",
+    "tr": "Bir müren balığının yanında dalar mıydın? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Moray eel hides a second set of jaws in its throat",
+      "aciklama": "What is hiding in a moray eel's throat? UC Davis researchers Rita Mehta and Peter Wainwright filmed it with high-speed cameras (Nature, 2007).",
+      "hashtagler": [
+        "#morayeel",
+        "#ocean",
+        "#weirdanimals",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Müren balığının boğazında ne saklı?",
+      "aciklama": "Müren balığının boğazında ikinci bir çene mi var? UC Davis'ten Rita Mehta ve Peter Wainwright bunu yüksek hızlı kamerayla çözdü (Nature, 2007).",
+      "hashtagler": [
+        "#mürenbalığı",
+        "#tuhafhayvanlar",
+        "#deniz",
+        "#belgesel",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.ucdavis.edu/news/alien-jaws-help-moray-eels-feed",
+    "https://www.npr.org/2007/09/06/14194579/concealed-weapon-eels-second-set-of-teeth",
+    "https://ideas.repec.org/a/nat/nature/v449y2007i7158d10.1038_nature06062.html"
+  ],
+  "bolumler": [
+    {
+      "arama": "moray eel open mouth",
+      "cumleler": [
+        {
+          "tr": "Bu müren balığının boğazında ikinci bir çene var.",
+          "en": "This moray eel has a second jaw in its throat."
+        }
+      ]
+    },
+    {
+      "arama": "moray eel teeth",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Önce dış çenesiyle avı yakalıyor.",
+          "en": "First, its outer jaws grab the prey."
+        },
+        {
+          "tr": "Sonra boğazdaki çene ileri fırlıyor.",
+          "en": "Then the throat jaw shoots forward."
+        }
+      ]
+    },
+    {
+      "arama": "moray eel reef",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Avı kavrıyor ve içeri çekiyor.",
+          "en": "It grips the prey and drags it in."
+        },
+        {
+          "tr": "Hepsi saniyenin kesirlerinde.",
+          "en": "All in a fraction of a second."
+        }
+      ]
+    },
+    {
+      "arama": "moray eel coral",
+      "cumleler": [
+        {
+          "tr": "Davis'teki Rita Mehta, bunu yüksek hızlı kamerayla çekti.",
+          "en": "Rita Mehta at UC Davis filmed it in high speed."
+        }
+      ]
+    },
+    {
+      "arama": "moray eel hole",
+      "cumleler": [
+        {
+          "tr": "Çünkü müren, avını emerek içeri çekemiyor.",
+          "en": "Because a moray can't suck its prey in."
+        },
+        {
+          "tr": "Ve her lokmada, o gizli çene yine ileri fırlıyor...",
+          "en": "And with every bite, that hidden jaw shoots forward again..."
+        }
+      ]
+    }
+  ]
+}
