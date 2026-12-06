@@ -45,7 +45,7 @@
   ],
   "bolumler": [
     {
-      "arama": "african buffalo horns closeup",
+      "arama": "cape buffalo horns",
       "gerilim": true,
       "cumleler": [
         {
@@ -55,7 +55,7 @@
       ]
     },
     {
-      "arama": "african buffalo charging",
+      "arama": "cape buffalo running",
       "gerilim": true,
       "cumleler": [
         {
@@ -69,7 +69,7 @@
       ]
     },
     {
-      "arama": "african buffalo herd",
+      "arama": "cape buffalo herd africa",
       "cumleler": [
         {
           "tr": "Sonra avı boynuzlarıyla savurdu.",
@@ -82,7 +82,7 @@
       ]
     },
     {
-      "arama": "african buffalo savanna",
+      "arama": "cape buffalo safari",
       "cumleler": [
         {
           "tr": "Yarım saat sonra yine saldırdı.",
@@ -95,7 +95,7 @@
       ]
     },
     {
-      "arama": "african buffalo staring",
+      "arama": "cape buffalo",
       "cumleler": [
         {
           "tr": "Araştırmacılar nedenini hâlâ tam bilmiyor.",
@@ -107,5 +107,11 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-3355",
+    "pixabay-v-41002",
+    "pixabay-v-40999",
+    "pixabay-v-32415"
   ]
 }

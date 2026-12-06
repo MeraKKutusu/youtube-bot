@@ -83,7 +83,7 @@
       ]
     },
     {
-      "arama": "chameleon closeup",
+      "arama": "chameleon eyes",
       "cumleler": [
         {
           "tr": "En küçüğünün dili, vücudunun iki buçuk katı uzanıyor.",
@@ -96,7 +96,7 @@
       ]
     },
     {
-      "arama": "chameleon",
+      "arama": "chameleon green",
       "cumleler": [
         {
           "tr": "Ve dil geri çekilince, bukalemun yine nişan alıyor...",
@@ -104,5 +104,9 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-72381",
+    "pixabay-v-267698"
   ]
 }
