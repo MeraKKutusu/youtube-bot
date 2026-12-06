@@ -1,0 +1,107 @@
+{
+  "seri_no": 47,
+  "konu": "Leopard seals steal each other's prey (çatışma; yedek)",
+  "hayvan": "leopard seal",
+  "format": "karsilasma",
+  "mood": "tense",
+  "vurgu": {
+    "en": "THIEF!",
+    "tr": "HIRSIZ!"
+  },
+  "kanca_yazisi": {
+    "en": "Who stole its prey?",
+    "tr": "Avını kim çaldı?"
+  },
+  "sabit_yorum": {
+    "en": "Would you swim in Antarctic waters? 👇",
+    "tr": "Antarktika sularında yüzmeye cesaret eder miydin? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Leopard seal catches its prey, then it gets stolen",
+      "aciklama": "Who steals a leopard seal's meal? NOAA's Doug Krause glued cameras on seven female leopard seals at Cape Shirreff, Antarctica (Animal Biotelemetry, 2015).",
+      "hashtagler": [
+        "#leopardseal",
+        "#antarctica",
+        "#wildlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Leopar fokun avını kim çaldı?",
+      "aciklama": "Leopar fok avını yakalıyor ama yiyebiliyor mu? NOAA'dan Doug Krause, Antarktika'daki Cape Shirreff'te yedi dişi leopar foka kamera taktı (Animal Biotelemetry, 2015).",
+      "hashtagler": [
+        "#leoparfok",
+        "#yırtıcıhayvanlar",
+        "#okyanus",
+        "#vahşidoğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://link.springer.com/doi/10.1186/s40317-015-0059-2",
+    "https://www.nationalgeographic.com/animals/article/150807-leopard-seals-antarctica-behavior-ocean-animals-science"
+  ],
+  "bolumler": [
+    {
+      "arama": "leopard seal teeth",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Bir leopar fok, avını yakaladı.",
+          "en": "A leopard seal caught its prey."
+        },
+        {
+          "tr": "Ama yiyemedi.",
+          "en": "But it never ate it."
+        }
+      ]
+    },
+    {
+      "arama": "leopard seal ocean",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Başka bir leopar fok gelip avı kaptı.",
+          "en": "Another leopard seal came and snatched it."
+        }
+      ]
+    },
+    {
+      "arama": "leopard seal antarctica",
+      "cumleler": [
+        {
+          "tr": "Bilim insanları bunu fokun sırtındaki kameradan izledi.",
+          "en": "Scientists watched it from a camera on the seal's back."
+        }
+      ]
+    },
+    {
+      "arama": "leopard seal swimming",
+      "cumleler": [
+        {
+          "tr": "Antarktika'da yedi dişi foka kamera takıldı.",
+          "en": "Seven female seals in Antarctica wore cameras."
+        },
+        {
+          "tr": "Biri, on avından altısını kaptırdı.",
+          "en": "One lost six of her ten catches."
+        }
+      ]
+    },
+    {
+      "arama": "leopard seal ice",
+      "cumleler": [
+        {
+          "tr": "Bazı fokların avını deniz dibine sakladığı düşünülüyor.",
+          "en": "Some seals may hide their kills on the seafloor."
+        },
+        {
+          "tr": "Ve sıradaki av, yine kapılmayı bekliyor...",
+          "en": "And the next catch is waiting to be stolen again..."
+        }
+      ]
+    }
+  ]
+}

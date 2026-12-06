@@ -1,0 +1,107 @@
+{
+  "seri_no": 48,
+  "konu": "Remora fish hitchhikes on sharks with a suction disc on its head (yedek)",
+  "hayvan": "shark",
+  "format": "tek_bilgi",
+  "mood": "mysterious",
+  "vurgu": {
+    "en": "FREELOADER!",
+    "tr": "BEDAVACI!"
+  },
+  "ok": "sag-ust",
+  "kanca_yazisi": {
+    "en": "What's stuck to this shark?",
+    "tr": "Köpekbalığına ne yapışmış?"
+  },
+  "sabit_yorum": {
+    "en": "Would you let a remora ride on you? 👇",
+    "tr": "Bir remoranın sana yapışmasına izin verir miydin? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "The fish that rides sharks with a sucker on its head",
+      "aciklama": "What is that fish stuck to the shark? Smithsonian zoologist Dave Johnson showed the remora's sucker grows from its dorsal fin (Journal of Morphology, 2012).",
+      "hashtagler": [
+        "#shark",
+        "#remora",
+        "#ocean",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Köpekbalığına yapışan vantuz balığının sırrı",
+      "aciklama": "Köpekbalığına yapışan o balık kim? Smithsonian'dan zoolog Dave Johnson, remoranın vantuzunun sırt yüzgecinden oluştuğunu gösterdi (Journal of Morphology, 2012).",
+      "hashtagler": [
+        "#köpekbalığı",
+        "#tuhafhayvanlar",
+        "#okyanus",
+        "#belgesel",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.livescience.com/37286-remora-fish-get-suckers-discs.html",
+    "https://insider.si.edu/?p=23768",
+    "https://utmsi.utexas.edu/science-and-the-sea/print-article/hitching-a-ride-on-a-shark/"
+  ],
+  "bolumler": [
+    {
+      "arama": "shark remora",
+      "cumleler": [
+        {
+          "tr": "Bu köpekbalığına yapışan balık kim?",
+          "en": "Who is the fish stuck to this shark?"
+        }
+      ]
+    },
+    {
+      "arama": "shark remoras swimming",
+      "cumleler": [
+        {
+          "tr": "Adı vantuz balığı, yani remora.",
+          "en": "It's a sharksucker, the remora."
+        },
+        {
+          "tr": "Başının üstünde bir vantuz var.",
+          "en": "It has a suction cup on its head."
+        }
+      ]
+    },
+    {
+      "arama": "shark underwater",
+      "cumleler": [
+        {
+          "tr": "Bu vantuz aslında bir yüzgeç.",
+          "en": "That sucker is actually a fin."
+        },
+        {
+          "tr": "Sırt yüzgeci, büyürken vantuza dönüşüyor.",
+          "en": "Its dorsal fin turns into a sucker as it grows."
+        }
+      ]
+    },
+    {
+      "arama": "shark ocean",
+      "cumleler": [
+        {
+          "tr": "Smithsonian'dan Dave Johnson bunu larvaları izleyerek kanıtladı.",
+          "en": "Dave Johnson of the Smithsonian proved it by tracking larvae."
+        }
+      ]
+    },
+    {
+      "arama": "shark reef",
+      "cumleler": [
+        {
+          "tr": "Remora, köpekbalığının artıklarını ve parazitlerini yiyor.",
+          "en": "The remora eats the shark's scraps and parasites."
+        },
+        {
+          "tr": "Ve köpekbalığı nereye giderse, bedava yolcusu da oraya...",
+          "en": "And wherever the shark goes, its free rider follows..."
+        }
+      ]
+    }
+  ]
+}
