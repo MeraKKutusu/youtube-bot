@@ -76,7 +76,7 @@ olmadı. Kullanıcı aralıksız yayın ve **aylık planlama** istiyor. Buffer �
 
 **Stokta bulunamayan hayvanlar (denendi, konu seçme):** sümük balığı (hagfish, #31), koni
 salyangozu, taş balığı (#27), balon balığı (#33; Pixabay'de etiket yalnızca "fish", başka balıklar geliyor), bombardıman böceği (#17), bal porsuğu (#36; "honey badger" etiketiyle Tazmanya canavarı, aramada yalnızca Avrupa porsuğu geliyor), ornitorenk (#35; Pixabay'de tek gerçekçi görünen klip yapay ve anatomisi bozuk, diğeri çizgi film şişe), bütün böcekler (`insect` etiketi
-reddedilir; arılar dahil). Büyük beyaz köpekbalığı (#40) aramada maket, duvar resmi ve başka köpekbalıkları geliyor; yunus (#39) aramada akvaryum balıkları ve yunussuz deniz manzarası geliyor (genel "shark"/"dolphin" konusu seç, tür adına bağlı konu seçme). Dev kalamar (#26) ve mavi balina (#30) stokta yanlış tür ya da
+reddedilir; arılar dahil). Büyük beyaz köpekbalığı (#40) aramada maket, duvar resmi ve başka köpekbalıkları geliyor; yunus (#39) aramada akvaryum balıkları ve yunussuz deniz manzarası geliyor (genel "shark"/"dolphin" konusu seç, tür adına bağlı konu seçme). Afrika mandası (#43; "buffalo" etiketiyle bizon, ahırdaki inek ve su mandası geliyor) ve bukalemun (#46; "chameleon" etiketiyle iguana, agama ve başka kertenkeleler geliyor). Dev kalamar (#26) ve mavi balina (#30) stokta yanlış tür ya da
 çizgi film olarak geliyor; dikkat. Yeni bir hayvan iki denemede de bulunamazsa bu listeye ekle.
 
 ## Görsel kontrol (her video, Buffer'dan önce)
