@@ -69,7 +69,7 @@
       ]
     },
     {
-      "arama": "leopard seal antarctica",
+      "arama": "leopard seal closeup",
       "cumleler": [
         {
           "tr": "Bilim insanları bunu fokun sırtındaki kameradan izledi.",
@@ -78,7 +78,7 @@
       ]
     },
     {
-      "arama": "leopard seal swimming",
+      "arama": "seal beach",
       "cumleler": [
         {
           "tr": "Antarktika'da yedi dişi foka kamera takıldı.",
@@ -103,5 +103,9 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-171604",
+    "pixabay-v-12480"
   ]
 }

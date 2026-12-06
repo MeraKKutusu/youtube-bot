@@ -47,7 +47,7 @@
   ],
   "bolumler": [
     {
-      "arama": "shark remora",
+      "arama": "shark teeth closeup",
       "cumleler": [
         {
           "tr": "Bu köpekbalığına yapışan balık kim?",
@@ -91,7 +91,7 @@
       ]
     },
     {
-      "arama": "shark reef",
+      "arama": "shark swimming ocean",
       "cumleler": [
         {
           "tr": "Remora, köpekbalığının artıklarını ve parazitlerini yiyor.",
@@ -103,5 +103,9 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-338283",
+    "pixabay-v-166115"
   ]
 }
