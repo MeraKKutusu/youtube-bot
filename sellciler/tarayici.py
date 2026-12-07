@@ -126,10 +126,13 @@ def run(coin, b, btc, L=12, R=4):
         # pivotlar (i-R mumunda, sol L sag R)
         if i >= L + R:
             j = i - R
-            if h[j] == max(h[j-L:i+1]) and h[j] > max(h[j-L:j] or [-1e18]):
+            # TradingView ta.pivothigh/pivotlow ile ayni: tepe hem soldaki hem sagdaki mumlardan KESIN yuksek olmali.
+            # (Eski kod sagda esit tepeye izin veriyordu; CAKE 06.12 23:00'daki 1.379 uc kez esit test edildi,
+            #  tarayici bunu direnc sayip 07.12 19:00'da short verdi, v4.4 vermedi.)
+            if h[j] > max(h[j-L:j]) and h[j] > max(h[j+1:i+1]):
                 res.append(h[j]); resR.append(rs[j])
                 if len(res) > 22: res.pop(0); resR.pop(0)
-            if l[j] == min(l[j-L:i+1]) and l[j] < min(l[j-L:j] or [1e18]):
+            if l[j] < min(l[j-L:j]) and l[j] < min(l[j+1:i+1]):
                 sup.append(l[j]); supR.append(rs[j])
                 if len(sup) > 22: sup.pop(0); supR.pop(0)
         bt = btc.get(b[i]["t"])
