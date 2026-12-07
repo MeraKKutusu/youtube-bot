@@ -45,7 +45,7 @@
   ],
   "bolumler": [
     {
-      "arama": "cheetah running",
+      "arama": "cheetah face closeup",
       "gerilim": true,
       "cumleler": [
         {
@@ -59,7 +59,7 @@
       ]
     },
     {
-      "arama": "cheetah hunting",
+      "arama": "cheetah running savannah",
       "gerilim": true,
       "cumleler": [
         {
@@ -103,5 +103,9 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-172331",
+    "pixabay-v-264361"
   ]
 }

@@ -45,7 +45,7 @@
   ],
   "bolumler": [
     {
-      "arama": "king cobra attack",
+      "arama": "cobra snake hood",
       "gerilim": true,
       "cumleler": [
         {
@@ -59,7 +59,7 @@
       ]
     },
     {
-      "arama": "king cobra hood",
+      "arama": "king cobra snake",
       "gerilim": true,
       "cumleler": [
         {
@@ -73,7 +73,7 @@
       ]
     },
     {
-      "arama": "king cobra",
+      "arama": "cobra snake reptile",
       "cumleler": [
         {
           "tr": "Üç metreye kadar pitonları yediği biliniyor.",
@@ -82,7 +82,7 @@
       ]
     },
     {
-      "arama": "cobra snake",
+      "arama": "cobra snake jungle",
       "cumleler": [
         {
           "tr": "Boyu beş buçuk metreyi bulabiliyor.",
@@ -95,7 +95,7 @@
       ]
     },
     {
-      "arama": "cobra closeup",
+      "arama": "cobra snake closeup",
       "cumleler": [
         {
           "tr": "Tek ısırığı bir fili öldürebilecek kadar zehirli.",
@@ -107,5 +107,11 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-f-1752915",
+    "pixabay-f-1752916",
+    "pixabay-f-432375",
+    "pixabay-f-84058"
   ]
 }
