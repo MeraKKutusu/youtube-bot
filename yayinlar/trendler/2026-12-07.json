@@ -1,0 +1,285 @@
+{
+  "tarih": "2026-12-07",
+  "kota": 808,
+  "toplanan": 373,
+  "incelenen": 104,
+  "hayvanli": 27,
+  "konular": [
+    {
+      "hayvan": "Elephant",
+      "tur": "kara",
+      "izlenme": 38903047,
+      "video": 2,
+      "kanal": 2,
+      "durum": "kullanildi"
+    },
+    {
+      "hayvan": "Wolf",
+      "tur": "kara",
+      "izlenme": 17577956,
+      "video": 2,
+      "kanal": 2,
+      "durum": "kullanildi"
+    },
+    {
+      "hayvan": "Jellyfish",
+      "tur": "deniz",
+      "izlenme": 3112992,
+      "video": 2,
+      "kanal": 2,
+      "durum": "kullanildi"
+    },
+    {
+      "hayvan": "Whale",
+      "tur": "deniz",
+      "izlenme": 995584,
+      "video": 5,
+      "kanal": 5,
+      "durum": "kullanildi"
+    },
+    {
+      "hayvan": "Shark",
+      "tur": "deniz",
+      "izlenme": 668086,
+      "video": 3,
+      "kanal": 3,
+      "durum": "kullanildi"
+    }
+  ],
+  "kaliplar": [
+    {
+      "kalip": "soru",
+      "ad": "Soruyla açılış",
+      "sablon": "Bu hayvan neden ...? / Sence ... ne yapar?",
+      "oran": 0.48,
+      "kat": 1.33,
+      "video": 13
+    },
+    {
+      "kalip": "unlem",
+      "ad": "Ünlem / büyük harf vurgusu",
+      "sablon": "Kısa ve tek kelimelik vurgu",
+      "oran": 0.26,
+      "kat": 0.31,
+      "video": 7
+    }
+  ],
+  "en_cok": [
+    {
+      "baslik": "What It Is Finding In This Elephant's Eyes??? #wildlife",
+      "kanal": "Info Nest",
+      "izlenme": 38154616,
+      "tarih": "2026-11-13",
+      "hayvan": "Elephant",
+      "dil": "en"
+    },
+    {
+      "baslik": "Reality Of The Viral Wolf Story",
+      "kanal": "Facts' Mine",
+      "izlenme": 15051335,
+      "tarih": "2026-11-14",
+      "hayvan": "Wolf",
+      "dil": "en"
+    },
+    {
+      "baslik": "This is how wolves protect their entire pack. #wolves #wolvespack #wildlife #animalfacts #shorts",
+      "kanal": "Mindset  Mastery",
+      "izlenme": 2526621,
+      "tarih": "2026-11-28",
+      "hayvan": "Wolf",
+      "dil": "en"
+    },
+    {
+      "baslik": "Spy octopus saves his coconut octopus friend from sharks 🐙 #shorts #octopus",
+      "kanal": "That Good News Girl",
+      "izlenme": 2343626,
+      "tarih": "2026-11-16",
+      "hayvan": "Octopus",
+      "dil": "en"
+    },
+    {
+      "baslik": "Saved a Jellyfish... She Returned with a Deep Sea Treasure!#usa #shorts",
+      "kanal": "Wonder Wild",
+      "izlenme": 2021257,
+      "tarih": "2026-11-20",
+      "hayvan": "Jellyfish",
+      "dil": "en"
+    },
+    {
+      "baslik": "Why This Leopard Ran Away From Two Warthogs #shorts #wildlife #animalfacts",
+      "kanal": "Wildframe Files",
+      "izlenme": 1366511,
+      "tarih": "2026-11-09",
+      "hayvan": "Leopard",
+      "dil": "en"
+    },
+    {
+      "baslik": "A Baby Bat Is Born Upside Down! 😱 The Mother’s Amazing Parenting | #Shorts#wildlife #nature",
+      "kanal": "Arjun UK",
+      "izlenme": 1291375,
+      "tarih": "2026-11-12",
+      "hayvan": "Bat",
+      "dil": "en"
+    },
+    {
+      "baslik": "😱 Ölü Denizanasının Arasında Saklanan Şey Herkesi Şaşırttı! 🐙",
+      "kanal": "FlashFacts ",
+      "izlenme": 1091735,
+      "tarih": "2026-12-01",
+      "hayvan": "Jellyfish",
+      "dil": "tr"
+    },
+    {
+      "baslik": "Never put your finger in sea turtle mouth || #ocean #facts #shorts",
+      "kanal": "Fact and Tech",
+      "izlenme": 865247,
+      "tarih": "2026-11-29",
+      "hayvan": "Sea turtle",
+      "dil": "en"
+    },
+    {
+      "baslik": "Elephant Grabs Coconuts at Night! 🐘🌴#Shorts #YouTubeShorts #YTShorts #ViralShorts",
+      "kanal": "manoj bisht",
+      "izlenme": 748431,
+      "tarih": "2026-12-01",
+      "hayvan": "Elephant",
+      "dil": "en"
+    },
+    {
+      "baslik": "Whale Drinking Water & Eating Fish 😱🐋 | Amazing Ocean Fact #shorts​ #facts #sheru",
+      "kanal": "Facts Baaz",
+      "izlenme": 575374,
+      "tarih": "2026-12-02",
+      "hayvan": "Whale",
+      "dil": "en"
+    },
+    {
+      "baslik": "Why Doesn't a Shark Eat This Tiny Fish? #shorts #facts #amazingfacts",
+      "kanal": "Decode Arjun ",
+      "izlenme": 371758,
+      "tarih": "2026-12-04",
+      "hayvan": "Shark",
+      "dil": "en"
+    },
+    {
+      "baslik": "Shark apna bachha kaise paida karti hai? 🦈🤯 #shorts  #facts  #ocean",
+      "kanal": "crazyunifacts ",
+      "izlenme": 267382,
+      "tarih": "2026-11-20",
+      "hayvan": "Shark",
+      "dil": "en"
+    },
+    {
+      "baslik": "3 Animals With Incredible Superpowers!🙄#shorts #animals #shortsfeed #sea #new #snake",
+      "kanal": "Unique Fact Official",
+      "izlenme": 193138,
+      "tarih": "2026-12-02",
+      "hayvan": "Snake",
+      "dil": "en"
+    },
+    {
+      "baslik": "How Do Whales Feed Their Babies Underwater 😱  #facts #education #shorts",
+      "kanal": "FactGle",
+      "izlenme": 189989,
+      "tarih": "2026-11-30",
+      "hayvan": "Whale",
+      "dil": "en"
+    },
+    {
+      "baslik": "Why No Snake Could Make a Sea Serpent's Humps #shorts",
+      "kanal": "Could It Exist?",
+      "izlenme": 163500,
+      "tarih": "2026-11-21",
+      "hayvan": "Snake",
+      "dil": "en"
+    },
+    {
+      "baslik": "Whale Drinking Water & Eating Fish 😱🐋 | Amazing Ocean Fact #shorts",
+      "kanal": "Princess Fact ",
+      "izlenme": 155047,
+      "tarih": "2026-12-02",
+      "hayvan": "Whale",
+      "dil": "en"
+    },
+    {
+      "baslik": "Sea otters sleep tethered… to a forest 🦦",
+      "kanal": "Rygy",
+      "izlenme": 106873,
+      "tarih": "2026-11-30",
+      "hayvan": "Sea otter",
+      "dil": "en"
+    },
+    {
+      "baslik": "Why Do Male Seahorses Give Birth? 🐴🌊 #shorts",
+      "kanal": "Goldfish3D",
+      "izlenme": 66068,
+      "tarih": "2026-12-06",
+      "hayvan": "Seahorse",
+      "dil": "en"
+    },
+    {
+      "baslik": "How Does a Whale Shark Eat? 😲 The Ocean's Biggest Filter Feeder! 🦈#facts#shorts#viral",
+      "kanal": "NY Facts Telugu",
+      "izlenme": 61206,
+      "tarih": "2026-12-02",
+      "hayvan": "Whale shark",
+      "dil": "en"
+    },
+    {
+      "baslik": "Bilim İnsanları Neden Okyanusa Timsah Attı? 🧪 #ilginç #bilim #shorts",
+      "kanal": "VAY CANINA!",
+      "izlenme": 47586,
+      "tarih": "2026-11-25",
+      "hayvan": "Crocodile",
+      "dil": "tr"
+    },
+    {
+      "baslik": "Whale Ka Doodh Pani Mein Kyun Nahi Ghulta? 🐋🥛🤯 #shorts #facts #whale #amazingfacts",
+      "kanal": "Ashirwad Singh",
+      "izlenme": 45800,
+      "tarih": "2026-12-03",
+      "hayvan": "Whale",
+      "dil": "en"
+    },
+    {
+      "baslik": "Oceans: Mother Humpback Whale Nursing It’s Babes #ocean #whale #nature #shorts",
+      "kanal": "Viral Scene Vault",
+      "izlenme": 29543,
+      "tarih": "2026-12-01",
+      "hayvan": "Humpback whale",
+      "dil": "en"
+    },
+    {
+      "baslik": "A Shark That Can Live for Centuries! 😱| Greenland Shark #shorts #mystery",
+      "kanal": "AngShudeep YT",
+      "izlenme": 29408,
+      "tarih": "2026-11-29",
+      "hayvan": "Greenland shark",
+      "dil": "en"
+    },
+    {
+      "baslik": "Balina Ölünce Ne Olur? Deniz Canlıları Belgeseli",
+      "kanal": "Bilgi Ağacı",
+      "izlenme": 29374,
+      "tarih": "2026-12-02",
+      "hayvan": "Whale",
+      "dil": "tr"
+    },
+    {
+      "baslik": "Interesting fact about vahl shark short video || #shorts #fact",
+      "kanal": "BN BHAI",
+      "izlenme": 28946,
+      "tarih": "2026-12-02",
+      "hayvan": "Shark",
+      "dil": "en"
+    },
+    {
+      "baslik": "Erkek Deniz Atı Nasıl Doğum Yapıyor? 😳🐴 #shorts",
+      "kanal": "Merak Kutusuu",
+      "izlenme": 24872,
+      "tarih": "2026-12-04",
+      "hayvan": "Seahorse",
+      "dil": "tr"
+    }
+  ]
+}
