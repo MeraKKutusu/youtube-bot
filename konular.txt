@@ -65,7 +65,7 @@
 - [x] (deniz) Octopus tastes with its suckers (tuhaf yaşam) -> senaryolar/051-octopus-tastes-with-suckers.json
 - [x] (deniz) Emperor penguin dives deeper than 500 metres (format: olcek) -> senaryolar/052-emperor-penguin-deep-dive.json (iki denemede imparator penguen yerine kral, Afrika ve Gentoo pengueni geldi; onaylanmadı)
 - [ ] (deniz) Sea turtles navigate with Earth's magnetic field (hayvan: turtle)
-- [x] (kara) King cobra hunts and eats other snakes (çatışma) -> senaryolar/053-king-cobra-eats-snakes.json (yedek)
-- [x] (kara) Poison dart frog gets its poison from its food (tuhaf yaşam; çatışma) -> senaryolar/054-poison-dart-frog-diet-toxin.json (yedek)
-- [x] (kara) Cheetah loses its kills to lions and hyenas (çatışma) -> senaryolar/055-cheetah-loses-kills.json (yedek)
+- [x] (kara) King cobra hunts and eats other snakes (çatışma) -> senaryolar/053-king-cobra-eats-snakes.json (yedek) (iki denemede araba amblemi, ahşap oyma, siyah boş kare ve renkli çizim geldi; onaylanmadı)
+- [x] (kara) Poison dart frog gets its poison from its food (tuhaf yaşam; çatışma) -> senaryolar/054-poison-dart-frog-diet-toxin.json (yedek) (iki denemede zehirli ok kurbağası yalnızca ilk bölümde, gerisi sıradan kurbağa; onaylanmadı)
+- [x] (kara) Cheetah loses its kills to lions and hyenas (çatışma) -> senaryolar/055-cheetah-loses-kills.json (yedek) (iki denemede jaguar, leopar ve vaşak karıştı; onaylanmadı, haric listesiyle yeniden denenebilir)
 - [ ] (kara) Vampire bats share blood with starving roostmates (tuhaf yaşam)
