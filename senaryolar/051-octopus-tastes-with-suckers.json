@@ -1,0 +1,114 @@
+{
+  "seri_no": 51,
+  "konu": "Octopus tastes with its suckers (tuhaf yaşam)",
+  "hayvan": "octopus",
+  "format": "tek_bilgi",
+  "mood": "mysterious",
+  "vurgu": {
+    "tr": "TUHAF!",
+    "en": "WEIRD!"
+  },
+  "ok": "sol-alt",
+  "kanca_yazisi": {
+    "tr": "Kolu neyi tadıyor?",
+    "en": "What do its arms taste?"
+  },
+  "sabit_yorum": {
+    "tr": "Elinle tat almak ister miydin? 👇",
+    "en": "Would you want to taste with your hands? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Octopus can taste what it touches",
+      "aciklama": "Can an octopus taste with its arms? Nicholas Bellono's Harvard team found taste-by-touch receptors in its suckers (Cell, 2020).",
+      "hashtagler": [
+        "#octopus",
+        "#oceanlife",
+        "#science",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Ahtapot dokunduğu şeyin tadını alabilir mi?",
+      "aciklama": "Ahtapot kollarıyla tat alabilir mi? Harvard'dan Nicholas Bellono'nun ekibi vantuzlarda dokunarak tat alan algılayıcılar buldu (Cell, 2020).",
+      "hashtagler": [
+        "#ahtapot",
+        "#denizcanlıları",
+        "#deniz",
+        "#doğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://news.harvard.edu/gazette/story/2020/10/octopus-suction-cups-hold-its-taste-and-touch-sensors/",
+    "https://www.sciencedaily.com/releases/2020/10/201029142025.htm",
+    "https://www.sciencenews.org/article/octopus-taste-touch-arm-suckers"
+  ],
+  "bolumler": [
+    {
+      "arama": "octopus closeup",
+      "cumleler": [
+        {
+          "tr": "Bir ahtapot, dokunduğu şeyin tadını alabilir mi?",
+          "en": "Can an octopus taste what it touches?"
+        },
+        {
+          "tr": "Evet. Hem de vantuzlarıyla.",
+          "en": "Yes. With its suckers."
+        }
+      ]
+    },
+    {
+      "arama": "octopus underwater",
+      "cumleler": [
+        {
+          "tr": "Vantuzlarında dokunarak tat alan özel algılayıcılar var.",
+          "en": "Its suckers hold special taste-by-touch sensors."
+        },
+        {
+          "tr": "Bunu 2020'de Harvard'dan Nicholas Bellono'nun ekibi buldu.",
+          "en": "Nicholas Bellono's Harvard team found them in 2020."
+        }
+      ]
+    },
+    {
+      "arama": "octopus reef",
+      "cumleler": [
+        {
+          "tr": "Üstelik sinir hücrelerinin yaklaşık üçte ikisi kollarında.",
+          "en": "And about two-thirds of its neurons are in its arms."
+        }
+      ]
+    },
+    {
+      "arama": "octopus sea floor",
+      "cumleler": [
+        {
+          "tr": "Kollar, beyinden kısmen bağımsız çalışıyor.",
+          "en": "The arms work partly on their own."
+        },
+        {
+          "tr": "Kopmuş bir kol bile nesneleri tanıyabiliyor.",
+          "en": "Even a severed arm can reach and identify an object."
+        }
+      ]
+    },
+    {
+      "arama": "octopus eye",
+      "cumleler": [
+        {
+          "tr": "Yani bu ahtapot, dokunduğu her şeyi tadıyor...",
+          "en": "So this octopus tastes everything it touches..."
+        }
+      ]
+    }
+  ],
+  "haric": [
+    "pixabay-v-390473",
+    "pixabay-f-4454513",
+    "pixabay-f-7822038",
+    "pixabay-v-152482",
+    "pixabay-f-3232758"
+  ]
+}

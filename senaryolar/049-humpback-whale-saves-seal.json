@@ -1,0 +1,109 @@
+{
+  "seri_no": 49,
+  "konu": "Humpback whales rescue seals from attacking orcas (çatışma)",
+  "hayvan": "humpback whale",
+  "format": "karsilasma",
+  "mood": "epic",
+  "vurgu": {
+    "tr": "KAHRAMAN!",
+    "en": "HERO!"
+  },
+  "kanca_yazisi": {
+    "tr": "Bu fok nereye kaçtı?",
+    "en": "Where did this seal hide?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence balina bunu bilerek mi yaptı? 👇",
+    "en": "Do you think the whale did it on purpose? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Humpback whale lifts a seal away from killer whales",
+      "aciklama": "Why would a humpback whale protect a seal from orcas? NOAA's Robert Pitman photographed it near the Antarctic Peninsula in 2009.",
+      "hashtagler": [
+        "#humpbackwhale",
+        "#orca",
+        "#wildlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Kambur balina, katil balinalardan foku kurtardı mı?",
+      "aciklama": "Kambur balina, katil balinaların avını neden elinden alıyor? NOAA'dan Robert Pitman bunu 2009'da Antarktika Yarımadası açıklarında fotoğrafladı.",
+      "hashtagler": [
+        "#kamburbalina",
+        "#katilbalina",
+        "#okyanus",
+        "#belgesel",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://livescience.com/55639-humpbacks-protect-when-killer-whales-attack.html",
+    "https://earthsky.org/earth/humpback-whales-heroes-of-the-sea/",
+    "https://news.mongabay.com/2016/08/humpback-whales-rescue-seals-and-other-animals-from-killer-whales",
+    "https://www.discovermagazine.com/humpback-whales-show-inadvertent-altruism-when-they-save-other-mammals-from-orcas-48044"
+  ],
+  "bolumler": [
+    {
+      "arama": "humpback whale breach",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Katil balinalar, bir foku buzun üstünden düşürdü.",
+          "en": "Killer whales knocked a seal off the ice."
+        },
+        {
+          "tr": "Sonra bir kambur balina geldi.",
+          "en": "Then a humpback whale came."
+        }
+      ]
+    },
+    {
+      "arama": "humpback whale underwater",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Sırtüstü döndü.",
+          "en": "It rolled onto its back."
+        },
+        {
+          "tr": "Foku göğsüne alıp sudan kaldırdı.",
+          "en": "It lifted the seal onto its chest."
+        }
+      ]
+    },
+    {
+      "arama": "killer whale orca",
+      "cumleler": [
+        {
+          "tr": "Bunu 2009'da Antarktika'da NOAA'dan Robert Pitman fotoğrafladı.",
+          "en": "NOAA's Robert Pitman photographed it in Antarctica in 2009."
+        }
+      ]
+    },
+    {
+      "arama": "humpback whale tail",
+      "cumleler": [
+        {
+          "tr": "Araştırmacılar 62 yılda 115 benzer olay derledi.",
+          "en": "Researchers gathered 115 similar encounters over 62 years."
+        },
+        {
+          "tr": "Deniz aslanları ve başka balinalar da kurtarıldı.",
+          "en": "Sea lions and other whales were saved too."
+        }
+      ]
+    },
+    {
+      "arama": "humpback whale ocean",
+      "cumleler": [
+        {
+          "tr": "Ve bir sonraki fok düştüğünde, kambur balina yine orada olabilir...",
+          "en": "And when the next seal falls, a humpback may be there again..."
+        }
+      ]
+    }
+  ]
+}

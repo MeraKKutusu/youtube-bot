@@ -1,0 +1,103 @@
+{
+  "seri_no": 52,
+  "konu": "Emperor penguin dives deeper than 500 metres (format: olcek)",
+  "hayvan": "emperor penguin",
+  "format": "olcek",
+  "mood": "epic",
+  "vurgu": {
+    "tr": "İNANILMAZ!",
+    "en": "INCREDIBLE!"
+  },
+  "kanca_yazisi": {
+    "tr": "Bir kuş ne kadar dalar?",
+    "en": "How deep do birds dive?"
+  },
+  "sabit_yorum": {
+    "tr": "Sen nefesini kaç saniye tutabiliyorsun? 👇",
+    "en": "How long can you hold your breath? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Emperor penguin dives deeper than the Eiffel Tower is tall",
+      "aciklama": "How deep can an emperor penguin dive? Australian Antarctic Division trackers recorded a 564-metre dive off East Antarctica.",
+      "hashtagler": [
+        "#emperorpenguin",
+        "#antarctica",
+        "#wildlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "İmparator penguen ne kadar derine dalabilir?",
+      "aciklama": "İmparator penguen bir nefeste ne kadar derine iner? Avustralya Antarktika Dairesi'nin cihazları Doğu Antarktika'da 564 metrelik bir dalış kaydetti.",
+      "hashtagler": [
+        "#imparatorpenguen",
+        "#denizcanlıları",
+        "#okyanus",
+        "#vahşidoğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://guinnessworldrecords.com/world-records/deepest-dive-by-a-bird",
+    "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/how-deep-can-they-dive/",
+    "https://www.bristol.ac.uk/news/2013/9702.html"
+  ],
+  "bolumler": [
+    {
+      "arama": "emperor penguin closeup",
+      "cumleler": [
+        {
+          "tr": "Bu imparator penguen, kuşlar arasında en derine dalan tür.",
+          "en": "The emperor penguin dives deeper than any other bird."
+        },
+        {
+          "tr": "Kaydedilen en derin dalışı 564 metre.",
+          "en": "Its deepest recorded dive: 564 metres."
+        }
+      ]
+    },
+    {
+      "arama": "emperor penguin swimming",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Bu, Eyfel Kulesi'nin boyunun bir buçuk katından fazla.",
+          "en": "That's more than one and a half Eiffel Towers."
+        }
+      ]
+    },
+    {
+      "arama": "emperor penguin ice",
+      "cumleler": [
+        {
+          "tr": "Peki nefesini nasıl tutuyor?",
+          "en": "So how does it hold its breath?"
+        },
+        {
+          "tr": "Kalbi dakikada yetmiş atıştan ona kadar düşebiliyor.",
+          "en": "Its heart can drop from 70 beats a minute to 10."
+        }
+      ]
+    },
+    {
+      "arama": "penguin underwater",
+      "cumleler": [
+        {
+          "tr": "Gerekmeyen organlarını adeta kapatıyor.",
+          "en": "It almost shuts down organs it doesn't need."
+        }
+      ]
+    },
+    {
+      "arama": "emperor penguin colony",
+      "cumleler": [
+        {
+          "tr": "Ve tek nefesle, yirmi dakikadan uzun su altında kalabiliyor...",
+          "en": "And on one breath, it can stay under for over twenty minutes..."
+        }
+      ]
+    }
+  ]
+}

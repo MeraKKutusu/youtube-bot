@@ -1,0 +1,113 @@
+{
+  "seri_no": 50,
+  "konu": "Sand tiger shark embryos eat their siblings in the womb (tuhaf yaşam; çatışma)",
+  "hayvan": "sand tiger shark",
+  "format": "tuhaf_yasam",
+  "mood": "tense",
+  "vurgu": {
+    "tr": "YAMYAM!",
+    "en": "CANNIBAL!"
+  },
+  "ok": "sag-ust",
+  "kanca_yazisi": {
+    "tr": "Doğmadan önce ne yiyor?",
+    "en": "Born a hunter?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence en ürkütücü köpekbalığı hangisi? 👇",
+    "en": "Which shark fact shocked you most? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Sand tiger shark pups hunt their siblings before birth",
+      "aciklama": "What does a sand tiger shark eat before it is born? Stony Brook's Demian Chapman studied its litters (Biology Letters, 2013).",
+      "hashtagler": [
+        "#sandtigershark",
+        "#shark",
+        "#oceanlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Köpekbalığı yavrusu doğmadan önce ne yiyor?",
+      "aciklama": "Kum kaplanı köpekbalığı yavrusu, annesinin karnında ne yiyor? Stony Brook Üniversitesi'nden Demian Chapman bu yavruların babalarını DNA ile inceledi (Biology Letters, 2013).",
+      "hashtagler": [
+        "#köpekbalığı",
+        "#tuhafhayvanlar",
+        "#okyanus",
+        "#bilgi",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.nationalgeographic.com/science/article/shark-dads-lose-babies-to-unborn-cannibal-siblings",
+    "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/sand-tiger-shark",
+    "https://www.npr.org/2013/05/02/180635945/sibling-rivalry-spurs-sand-tiger-shark-embryos-to-eat-each-other"
+  ],
+  "bolumler": [
+    {
+      "arama": "sand tiger shark teeth",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Bu kum kaplanı köpekbalığı, ilk avını annesinin karnında yaptı.",
+          "en": "This sand tiger shark made its first kill in the womb."
+        },
+        {
+          "tr": "Av, kendi kardeşleriydi.",
+          "en": "Its prey was its own siblings."
+        }
+      ]
+    },
+    {
+      "arama": "sand tiger shark",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Annenin iki rahmi var.",
+          "en": "The mother has two uteri."
+        },
+        {
+          "tr": "Her birinde en büyük yavru, ötekileri tek tek yiyor.",
+          "en": "In each, the biggest pup eats the others one by one."
+        }
+      ]
+    },
+    {
+      "arama": "shark teeth closeup",
+      "cumleler": [
+        {
+          "tr": "Daha doğmadan keskin dişleri var.",
+          "en": "It has sharp teeth before birth."
+        }
+      ]
+    },
+    {
+      "arama": "sand tiger shark swimming",
+      "cumleler": [
+        {
+          "tr": "Sonunda yalnızca iki yavru doğuyor.",
+          "en": "In the end, only two pups are born."
+        },
+        {
+          "tr": "Boyları yaklaşık bir metre.",
+          "en": "They are about a metre long."
+        }
+      ]
+    },
+    {
+      "arama": "shark underwater",
+      "cumleler": [
+        {
+          "tr": "Kardeşlerin babaları farklı olabiliyor.",
+          "en": "The siblings can have different fathers."
+        },
+        {
+          "tr": "Ve bir sonraki batında, karındaki av yeniden başlıyor...",
+          "en": "And in the next litter, the hunt in the womb begins again..."
+        }
+      ]
+    }
+  ]
+}
