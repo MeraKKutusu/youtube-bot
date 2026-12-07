@@ -2,7 +2,10 @@ name: Sellciler Tarayici
 
 on:
   schedule:
-    - cron: "7 0,4,8,12,16,20 * * *"   # her 4H mum kapanisindan ~7 dk sonra (TR 03,07,11,15,19,23)
+    # GitHub zamanlanmis isleri 1-4 saat geciktirebiliyor ya da atlayabiliyor (Ara 2026: 23:07 isi 00:46'da calisti,
+    # gunde 6 yerine ~2-3 calisma oldu). Bu yuzden 15 dakikada bir denenir; tarayici gonderdigi mesajlari
+    # data.json'da tuttugu icin ayni sinyal iki kez gelmez, kacirilan sinyal de sonraki calismada gelir.
+    - cron: "4,19,34,49 * * * *"
   workflow_dispatch:
     inputs:
       telegram_test:
@@ -15,7 +18,7 @@ permissions:
 
 concurrency:
   group: sellciler-tara
-  cancel-in-progress: true
+  cancel-in-progress: false   # Telegram gonderen calisma yarida kesilmesin
 
 jobs:
   tara:
@@ -32,7 +35,10 @@ jobs:
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
           TG_CHAT: ${{ secrets.TG_CHAT }}
           TG_TEST: ${{ github.event_name == 'workflow_dispatch' && inputs.telegram_test }}
-        run: python tarayici.py
+          ONCEKI: onceki.json   # onceki calismanin gonderilen mesaj listesi (ayni mesaj iki kez gitmesin)
+        run: |
+          git fetch -q --depth 1 origin sellciler-sayfa && git show FETCH_HEAD:data.json > onceki.json || rm -f onceki.json
+          python tarayici.py
       - name: Sayfayi sellciler-sayfa dalina yaz
         run: |
           cd sellciler/docs

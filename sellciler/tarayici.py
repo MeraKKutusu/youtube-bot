@@ -28,6 +28,7 @@ BUYUK = set("BTC ETH BNB SOL XRP DOGE ADA TRX AVAX LINK DOT LTC BCH TON SUI SHIB
 BTC_ACIL    = 5.0       # BTC 4H mumu % hareket -> acil kapat
 SOK_KAT     = 3.0       # mum boyu 20 mum ortalamasinin kac kati -> acil kapat
 SON_SINYAL_GUN = 7
+GEC_PENCERE = 2        # mum: gecikmeli calismada bu kadar eski olay hala bildirilir (daha eskisi bayat)
 LIMIT       = 1000
 API = ["https://data-api.binance.vision/api/v3/klines", "https://api.binance.com/api/v3/klines"]
 TR = dt.timezone(dt.timedelta(hours=3))
@@ -326,12 +327,27 @@ def telegram(text):
     req = urllib.request.Request(f"https://api.telegram.org/bot{tok}/sendMessage", data=data, headers={"Content-Type": "application/json"})
     try:
         urllib.request.urlopen(req, timeout=20).read()
-        TG_DURUM.append("gonderildi")
+        TG_DURUM.append("gonderildi"); print("telegram: gonderildi", file=sys.stderr)
+        return True
     except urllib.error.HTTPError as e:
         TG_DURUM.append(f"hata {e.code}: " + e.read().decode(errors="ignore")[:200])
     except Exception as e:
         TG_DURUM.append("hata: " + type(e).__name__)
     print("telegram:", TG_DURUM[-1], file=sys.stderr)
+    return False
+
+def onceki_gonderilen():
+    """Onceki calismanin data.json'undaki gonderilmis mesaj anahtarlari. None -> durum yok (ilk calisma)."""
+    yol = os.environ.get("ONCEKI", "")
+    try:
+        d = json.load(open(yol))
+        g = d.get("gonderilen")
+        return set(g) if isinstance(g, list) else None
+    except Exception:
+        return None
+
+def tv_link(coin):
+    return f"https://www.tradingview.com/chart/?symbol=BINANCE:{coin}USDT"
 
 def main():
     coins = open(os.path.join(os.path.dirname(__file__), "coins.txt")).read().split()
@@ -375,32 +391,58 @@ def main():
     son.sort(key=lambda s: -s["t"])
     seviye = {1.0: "normal", 0.5: "YARIM (sistem kasası 60 günlük zirveden %10+ aşağıda)", 0.25: "ÇEYREK (sistem kasası 60 günlük zirveden %20+ aşağıda)"}[pf["carpan"]]
     pf_line = f"Sistem kasası (son ~5,5 ay, maks. {MAKS_ACIK} işlem): %{pf['kasa_pct']:+.0f} · son 60 gün zirvesinden düşüş %{pf['dd']:.0f} · risk {seviye}"
-    # ---- Telegram: son kapanan mumda olusan yeni giris (gercek acilis fiyatiyla), acil kapat, kapanan islem
-    msgs = []
+    # ---- Telegram (durumlu): GitHub zamanlanmis calismalari 1-4 saat gecikebiliyor ya da hic calismiyor.
+    # Eskiden yalnizca "son kapanan mum"daki olay gonderiliyordu; kacan calismada sinyal sessizce kayboluyordu.
+    # Simdi her olayin anahtari data.json'da tutulur; son GEC_PENCERE mum icindeki gonderilmemis her olay gonderilir.
+    onceki = onceki_gonderilen()
+    ilk = onceki is None
+    gonderilen = set() if ilk else set(onceki)
+    pencere = son_mum - GEC_PENCERE * H4
+    olaylar = []   # (anahtar, metin)
+    def mum_saat(t):
+        return dt.datetime.fromtimestamp(t / 1000, TR).strftime("%d.%m %H:%M")
     for p in acik:
-        if p.get("E") is None and p["t"] == son_mum:
-            yon = "LONG" if p["d"] == 1 else "SHORT"
+        yon = "LONG" if p["d"] == 1 else "SHORT"
+        if p["t"] >= pencere:
             cv = CANLI.get(p["coin"] + "USDT")
-            E = cv["o"] if cv else p["sig"]
+            E = p.get("E") or (cv["o"] if cv else p["sig"])
+            simdi = cv["c"] if cv else E
+            gec = p.get("E") is not None                      # emir dolali en az bir mum gecmis -> gecikmeli bildirim
             q, kayip, kasa5 = boyut(p["d"], E, p["sl"], KASA, p["carpan"])
-            gecersiz = cv and ((p["d"] == -1 and (cv["h"] >= p["sl"] or cv["l"] <= p["tp"])) or (p["d"] == 1 and (cv["l"] <= p["sl"] or cv["h"] >= p["tp"])))
-            sinir = E + p["d"] * 0.3 * p["rd"]           # TP yonunde 0.3R'den fazla kacmissa girme
-            if gecersiz:
-                msgs.append(f"⛔ {yon} {p['coin']}USDT.P — GİRME\nsinyal geldi ama fiyat bu mumda SL ya da TP'ye zaten değdi (SL {fmt(p['sl'])} | TP {fmt(p['tp'])})")
-                continue
-            msgs.append(("🟢 LONG GİRİŞ " if p["d"] == 1 else "🔴 SHORT GİRİŞ ") + p["coin"] + "USDT.P"
-                        + f"\ngiriş ~{fmt(E)} (mum açılışı) | şu an {fmt(cv['c']) if cv else '-'}"
-                        + f"\nSL {fmt(p['sl'])} | TP {fmt(p['tp'])}"
-                        + f"\nmiktar {fmt(q)} | teminat {q * E / KALDIRAC:.2f} USDT | {KALDIRAC:g}x"
-                        + f"\nstop olursa kayıp ≈ kasanın %{kayip:.1f}" + (f" (risk {seviye.split(' ')[0].lower()})" if p["carpan"] < 1 else "")
-                        + f"\nfiyat {fmt(sinir)} {'üstündeyse' if p['d'] == 1 else 'altındaysa'} girme (kaçmış)")
-        if p.get("acil") and p.get("acil_t") == son_mum:
-            msgs.append("⚠️ İŞLEM KAPAT " + p["coin"] + "USDT.P (" + ("LONG" if p["d"] == 1 else "SHORT") + ")\nacil: " + p["acil"] + "\nHEMEN KAPAT")
-    for x in yeni_atla:
-        msgs.append(f"⏸ {('LONG' if x['d'] == 1 else 'SHORT')} {x['coin']}USDT.P atlandı: {MAKS_ACIK} işlem dolu ({', '.join(x['atlandi'])}).\nBu işlemlerden birinde değilsen tarayıcı sayfasındaki SL/TP ile girebilirsin.")
-    for x in kapanan:
-        ik = "✅" if x["R"] > 0 else "❌"
-        msgs.append(f"{ik} İŞLEM KAPANDI {x['coin']}USDT.P ({'LONG' if x['d'] == 1 else 'SHORT'})\n{x['why']} | çıkış ~{fmt(x['cikis'])} | {x['R']:+.2f}R\n(SL/TP emrin Binance'te çalıştıysa yapacak bir şey yok; çalışmadıysa pozisyonu kapat)")
+            sinir = E + p["d"] * 0.3 * p["rd"]               # TP yonunde 0.3R'den fazla kacmissa girme
+            degdi = cv and ((p["d"] == -1 and (cv["h"] >= p["sl"] or cv["l"] <= p["tp"])) or (p["d"] == 1 and (cv["l"] <= p["sl"] or cv["h"] >= p["tp"])))
+            kacti = (simdi - sinir) * p["d"] > 0
+            ust = f"sinyal mumu {mum_saat(p['t'])}–{mum_saat(p['t'] + H4)} (TR)" + (" · GECİKMELİ BİLDİRİM" if gec else "")
+            kontrol = f"kontrol: TradingView {p['coin']}USDT (spot) · v4.4 hacim ayarı {MIN_HACIM_M:g} · hacim {p['qv']:.2f}M\n{tv_link(p['coin'])}"
+            if degdi or kacti:
+                metin = (f"⛔ {yon} {p['coin']}USDT.P — GİRME\n{ust}\n"
+                         + ("fiyat bu mumda SL ya da TP'ye zaten değdi" if degdi else f"fiyat kaçmış: şu an {fmt(simdi)}, sınır {fmt(sinir)}")
+                         + f" (SL {fmt(p['sl'])} | TP {fmt(p['tp'])})")
+            else:
+                metin = (("🟢 LONG GİRİŞ " if p["d"] == 1 else "🔴 SHORT GİRİŞ ") + p["coin"] + "USDT.P\n" + ust
+                         + f"\ngiriş ~{fmt(E)} (mum açılışı) | şu an {fmt(simdi)}"
+                         + f"\nSL {fmt(p['sl'])} | TP {fmt(p['tp'])}"
+                         + f"\nmiktar {fmt(q)} | teminat {q * E / KALDIRAC:.2f} USDT | {KALDIRAC:g}x"
+                         + f"\nstop olursa kayıp ≈ kasanın %{kayip:.1f}" + (f" (risk {seviye.split(' ')[0].lower()})" if p["carpan"] < 1 else "")
+                         + f"\nfiyat {fmt(sinir)} {'üstündeyse' if p['d'] == 1 else 'altındaysa'} girme (kaçmış)\n" + kontrol)
+            olaylar.append((f"GIRIS|{p['coin']}|{p['t']}", metin, p["t"]))
+        if p.get("acil") and p.get("acil_t", 0) >= pencere:
+            olaylar.append((f"ACIL|{p['coin']}|{p['t']}|{p['acil_t']}", "⚠️ İŞLEM KAPAT " + p["coin"] + "USDT.P (" + yon + ")\nacil: " + p["acil"]
+                            + f" (mum {mum_saat(p['acil_t'])})\nHEMEN KAPAT", p["acil_t"]))
+    for x in atla:
+        if x["t"] >= pencere:
+            olaylar.append((f"ATLA|{x['coin']}|{x['t']}", f"⏸ {('LONG' if x['d'] == 1 else 'SHORT')} {x['coin']}USDT.P atlandı: {MAKS_ACIK} işlem dolu ({', '.join(x['atlandi'])}).\nBu işlemlerden birinde değilsen tarayıcı sayfasındaki SL/TP ile girebilirsin.", x["t"]))
+    for x in al:
+        if x["cikis_t"] is not None and x["cikis_t"] >= pencere:
+            ik = "✅" if x["R"] > 0 else "❌"
+            olaylar.append((f"KAPANDI|{x['coin']}|{x['t']}", f"{ik} İŞLEM KAPANDI {x['coin']}USDT.P ({'LONG' if x['d'] == 1 else 'SHORT'})\n{x['why']} | çıkış ~{fmt(x['cikis'])} | {x['R']:+.2f}R (mum {mum_saat(x['cikis_t'])})\n(SL/TP emrin Binance'te çalıştıysa yapacak bir şey yok; çalışmadıysa pozisyonu kapat)", x["cikis_t"]))
+    if ilk:
+        # durum yok (ilk calisma): eski kural gibi yalnizca son mumun olaylarini gonder, gerisini gonderilmis say (mesaj yagmuru olmasin)
+        gonderilen |= {k for k, _, t in olaylar if t < son_mum}
+    msgs, yeni_anahtar = [], []
+    for k, m, _ in olaylar:
+        if k not in gonderilen:
+            msgs.append(m); yeni_anahtar.append(k)
     lb = btcb[-1]; bm = btc[lb["t"]]
     btc_line = f'BTC {fmt(bm["c"])} · EMA200 {"üstü → long açılabilir" if bm["c"] > bm["e200"] else "altı → short açılabilir"} · son mum %{bm["chg"]:+.1f}'
     durum = f"{ok}/{len(coins)} coin tarandı" + (f" · veri yok: {', '.join(yok)}" if yok else "")
@@ -409,10 +451,12 @@ def main():
         ozet = "\n".join(("LONG " if p["d"] == 1 else "SHORT ") + p["coin"] + f" | SL {fmt(p['sl'])} | TP {fmt(p['tp'])}" for p in acik) or "açık işlem yok"
         telegram(f"✅ Sellciler Tarayıcı bağlandı ({now})\n{durum}\n{btc_line}\n{pf_line}\n\nAÇIK İŞLEMLER:\n{ozet}")
     if msgs:
-        telegram("\n\n".join(msgs) + f"\n\n{pf_line}\n(aynı anda en fazla {MAKS_ACIK} işlem | SL ve TP emirlerini hemen koy)")
+        if telegram("\n\n".join(msgs) + f"\n\n{pf_line}\n(aynı anda en fazla {MAKS_ACIK} işlem | SL ve TP emirlerini hemen koy)"):
+            gonderilen |= set(yeni_anahtar)
+    gonderilen = sorted(gonderilen, key=lambda k: int(k.split("|")[2]))[-400:]
     os.makedirs("docs", exist_ok=True)
     open("docs/index.html", "w", encoding="utf-8").write(page(acik, son, btc_line, durum + "<br>" + pf_line, now))
-    json.dump(dict(guncelleme=now, portfoy=pf, tani={k: (len(v) if isinstance(v, set) else v) for k, v in TANI.items()}, hacim_medyan=HACIM, telegram=TG_DURUM, tg_test=os.environ.get("TG_TEST", ""), acik=acik, son=son, atlanan=atla[-10:]), open("docs/data.json", "w"), default=str, ensure_ascii=False)
+    json.dump(dict(guncelleme=now, portfoy=pf, tani={k: (len(v) if isinstance(v, set) else v) for k, v in TANI.items()}, hacim_medyan=HACIM, telegram=TG_DURUM, tg_test=os.environ.get("TG_TEST", ""), acik=acik, son=son, atlanan=atla[-10:], gonderilen=gonderilen), open("docs/data.json", "w"), default=str, ensure_ascii=False)
     print(durum, "|", pf_line, "| acik", len(acik), "| son sinyal", len(son))
 
 if __name__ == "__main__":
