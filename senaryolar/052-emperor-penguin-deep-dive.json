@@ -46,7 +46,7 @@
   ],
   "bolumler": [
     {
-      "arama": "emperor penguin closeup",
+      "arama": "emperor penguin antarctica",
       "cumleler": [
         {
           "tr": "Bu imparator penguen, kuşlar arasında en derine dalan tür.",
@@ -59,7 +59,7 @@
       ]
     },
     {
-      "arama": "emperor penguin swimming",
+      "arama": "emperor penguin underwater",
       "gerilim": true,
       "cumleler": [
         {
@@ -82,7 +82,7 @@
       ]
     },
     {
-      "arama": "penguin underwater",
+      "arama": "emperor penguin chick",
       "cumleler": [
         {
           "tr": "Gerekmeyen organlarını adeta kapatıyor.",
@@ -99,5 +99,11 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-f-9504250",
+    "pixabay-v-137574",
+    "pixabay-v-153923",
+    "pixabay-v-180676"
   ]
 }

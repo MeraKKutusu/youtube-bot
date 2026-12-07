@@ -75,7 +75,7 @@
       ]
     },
     {
-      "arama": "shark teeth closeup",
+      "arama": "sand tiger shark teeth closeup",
       "cumleler": [
         {
           "tr": "Daha doğmadan keskin dişleri var.",
@@ -97,7 +97,7 @@
       ]
     },
     {
-      "arama": "shark underwater",
+      "arama": "sand tiger shark aquarium",
       "cumleler": [
         {
           "tr": "Kardeşlerin babaları farklı olabiliyor.",
@@ -109,5 +109,8 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-f-197191"
   ]
 }

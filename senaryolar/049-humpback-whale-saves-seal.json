@@ -47,7 +47,7 @@
   ],
   "bolumler": [
     {
-      "arama": "humpback whale breach",
+      "arama": "humpback whale underwater closeup",
       "gerilim": true,
       "cumleler": [
         {
@@ -61,7 +61,7 @@
       ]
     },
     {
-      "arama": "humpback whale underwater",
+      "arama": "humpback whale fin",
       "gerilim": true,
       "cumleler": [
         {
@@ -75,7 +75,7 @@
       ]
     },
     {
-      "arama": "killer whale orca",
+      "arama": "orca killer whale jump",
       "cumleler": [
         {
           "tr": "Bunu 2009'da Antarktika'da NOAA'dan Robert Pitman fotoğrafladı.",
@@ -84,7 +84,7 @@
       ]
     },
     {
-      "arama": "humpback whale tail",
+      "arama": "humpback whale breaching",
       "cumleler": [
         {
           "tr": "Araştırmacılar 62 yılda 115 benzer olay derledi.",
@@ -97,7 +97,7 @@
       ]
     },
     {
-      "arama": "humpback whale ocean",
+      "arama": "humpback whale tail",
       "cumleler": [
         {
           "tr": "Ve bir sonraki fok düştüğünde, kambur balina yine orada olabilir...",
@@ -105,5 +105,10 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-124502",
+    "pixabay-v-134093",
+    "pixabay-v-161954"
   ]
 }

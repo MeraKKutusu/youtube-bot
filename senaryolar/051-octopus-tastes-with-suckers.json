@@ -47,7 +47,7 @@
   ],
   "bolumler": [
     {
-      "arama": "octopus closeup",
+      "arama": "octopus aquarium",
       "cumleler": [
         {
           "tr": "Bir ahtapot, dokunduğu şeyin tadını alabilir mi?",
@@ -95,7 +95,7 @@
       ]
     },
     {
-      "arama": "octopus eye",
+      "arama": "octopus swimming",
       "cumleler": [
         {
           "tr": "Yani bu ahtapot, dokunduğu her şeyi tadıyor...",
@@ -105,10 +105,11 @@
     }
   ],
   "haric": [
-    "pixabay-v-390473",
+    "pixabay-f-289998",
+    "pixabay-f-3232758",
     "pixabay-f-4454513",
     "pixabay-f-7822038",
     "pixabay-v-152482",
-    "pixabay-f-3232758"
+    "pixabay-v-390473"
   ]
 }
