@@ -1,0 +1,107 @@
+{
+  "seri_no": 55,
+  "konu": "Cheetah loses its kills to lions and hyenas (çatışma; yedek)",
+  "hayvan": "cheetah",
+  "format": "karsilasma",
+  "mood": "epic",
+  "vurgu": {
+    "tr": "DAYANIKLI!",
+    "en": "TOUGH!"
+  },
+  "kanca_yazisi": {
+    "tr": "Çita aç mı kalır?",
+    "en": "Does the cheetah starve?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence savanın en zor hayatı kimde? 👇",
+    "en": "Who has the toughest life on the savanna? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Cheetah loses its kill to lions and hyenas. Then what?",
+      "aciklama": "What happens when lions steal a cheetah's kill? Michael Scantlebury's team tracked 19 cheetahs in South Africa and Botswana (Science, 2014).",
+      "hashtagler": [
+        "#cheetah",
+        "#predators",
+        "#wildlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Çitanın avını aslanlar çalınca ne oluyor?",
+      "aciklama": "Çita avını aslanlara ve sırtlanlara kaptırınca aç mı kalıyor? Michael Scantlebury'nin ekibi Güney Afrika ve Botsvana'da 19 çitayı izledi (Science, 2014).",
+      "hashtagler": [
+        "#çita",
+        "#yırtıcıhayvanlar",
+        "#hayvanlar",
+        "#vahşidoğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.nationalgeographic.com/science/article/cheetahs-prosper-new-study-debunks-more-old-myths",
+    "https://www.nrdc.org/stories/walking-fast-track-extinction"
+  ],
+  "bolumler": [
+    {
+      "arama": "cheetah running",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Bu çita avını yakaladı.",
+          "en": "This cheetah made its kill."
+        },
+        {
+          "tr": "Ama aslanlar ve sırtlanlar onu çalabilir.",
+          "en": "But lions and hyenas can steal it."
+        }
+      ]
+    },
+    {
+      "arama": "cheetah hunting",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Peki çita aç mı kalır?",
+          "en": "So does the cheetah go hungry?"
+        },
+        {
+          "tr": "Genellikle bir saat içinde yeniden avlanıyor.",
+          "en": "It usually hunts again within an hour."
+        }
+      ]
+    },
+    {
+      "arama": "cheetah closeup",
+      "cumleler": [
+        {
+          "tr": "Bilim insanları Güney Afrika ve Botsvana'da 19 çitayı izledi.",
+          "en": "Scientists tracked 19 cheetahs in South Africa and Botswana."
+        }
+      ]
+    },
+    {
+      "arama": "cheetah walking",
+      "cumleler": [
+        {
+          "tr": "Bir kovalamaca ortalama 38 saniye sürüyor.",
+          "en": "A chase lasts 38 seconds on average."
+        }
+      ]
+    },
+    {
+      "arama": "cheetah eye",
+      "cumleler": [
+        {
+          "tr": "Hesaplara göre avının yarısını kaptırsa bile idare edebilir.",
+          "en": "Models say it could lose half its kills and still cope."
+        },
+        {
+          "tr": "Ve çalınan her avdan sonra, çita yeniden koşuyor...",
+          "en": "And after every stolen kill, the cheetah runs again..."
+        }
+      ]
+    }
+  ]
+}

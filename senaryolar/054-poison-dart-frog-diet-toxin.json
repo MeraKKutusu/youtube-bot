@@ -1,0 +1,103 @@
+{
+  "seri_no": 54,
+  "konu": "Poison dart frog gets its poison from its food (tuhaf yaşam; çatışma; yedek)",
+  "hayvan": "poison dart frog",
+  "format": "tuhaf_yasam",
+  "mood": "mysterious",
+  "vurgu": {
+    "tr": "ZEHİRLİ!",
+    "en": "TOXIC!"
+  },
+  "ok": "sag-ust",
+  "kanca_yazisi": {
+    "tr": "Zehri nereden geliyor?",
+    "en": "Where's its poison from?"
+  },
+  "sabit_yorum": {
+    "tr": "Böyle bir kurbağaya dokunur muydun? 👇",
+    "en": "Would you touch a frog like this? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Poison dart frogs don't make their own poison",
+      "aciklama": "Where does a poison dart frog get its poison? Ralph Saporito's team found over 80 alkaloids in tiny soil mites (PNAS, 2007).",
+      "hashtagler": [
+        "#poisondartfrog",
+        "#frog",
+        "#rainforest",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Zehirli ok kurbağası zehrini nereden alıyor?",
+      "aciklama": "Zehirli ok kurbağası zehrini kendisi mi üretiyor? Ralph Saporito'nun ekibi minik toprak akarlarında 80'den fazla alkaloit buldu (PNAS, 2007).",
+      "hashtagler": [
+        "#zehirlikurbağa",
+        "#tuhafhayvanlar",
+        "#hayvanlar",
+        "#doğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://news.mongabay.com/2007/05/why-poison-dart-frogs-are-poisonous/",
+    "https://nationalzoo.si.edu/center-species-survival/news/after-insect-detox-can-once-poisonous-frogs-get-their-spice-back"
+  ],
+  "bolumler": [
+    {
+      "arama": "poison dart frog closeup",
+      "cumleler": [
+        {
+          "tr": "Bu zehirli ok kurbağası, zehrini kendisi üretmiyor.",
+          "en": "This poison dart frog doesn't make its own poison."
+        },
+        {
+          "tr": "Onu yediklerinden topluyor.",
+          "en": "It collects it from its food."
+        }
+      ]
+    },
+    {
+      "arama": "poison dart frog",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Zehrin kaynağı, ormandaki minik akarlar ve karıncalar.",
+          "en": "The source: tiny forest mites and ants."
+        }
+      ]
+    },
+    {
+      "arama": "dart frog rainforest",
+      "cumleler": [
+        {
+          "tr": "Ralph Saporito'nun ekibi akarlarda seksenden fazla zehirli bileşik buldu.",
+          "en": "Ralph Saporito's team found over 80 toxic compounds in mites."
+        },
+        {
+          "tr": "Bunların kırk ikisi kurbağanın derisinde de vardı.",
+          "en": "Forty-two were also in the frog's skin."
+        }
+      ]
+    },
+    {
+      "arama": "blue poison dart frog",
+      "cumleler": [
+        {
+          "tr": "Esarette başka yemle beslenen kurbağalar ise zehirsiz kalıyor.",
+          "en": "Captive frogs fed other food stay harmless."
+        }
+      ]
+    },
+    {
+      "arama": "red poison dart frog",
+      "cumleler": [
+        {
+          "tr": "Yani asıl zehirli olan kurbağa değil, sofrası...",
+          "en": "So the real poison isn't the frog. It's the menu..."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "seri_no": 53,
+  "konu": "King cobra hunts and eats other snakes (çatışma; yedek)",
+  "hayvan": "king cobra",
+  "format": "karsilasma",
+  "mood": "tense",
+  "vurgu": {
+    "tr": "ÖLÜMCÜL!",
+    "en": "DEADLY!"
+  },
+  "kanca_yazisi": {
+    "tr": "Bu yılan kimi yiyor?",
+    "en": "Who does this snake eat?"
+  },
+  "sabit_yorum": {
+    "tr": "Karşına çıksa ne yapardın? 👇",
+    "en": "What would you do if you met one? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "King cobra: the snake that hunts other snakes",
+      "aciklama": "What does a king cobra hunt? It mostly eats other snakes, even venomous cobras and pythons up to about 3 metres.",
+      "hashtagler": [
+        "#kingcobra",
+        "#snake",
+        "#wildlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Kral kobra neden başka yılanları avlıyor?",
+      "aciklama": "Kral kobra en çok neyi avlıyor? Zehirli kobraları ve yaklaşık 3 metrelik pitonları bile yediği biliniyor.",
+      "hashtagler": [
+        "#kralkobra",
+        "#zehirlihayvanlar",
+        "#hayvanlar",
+        "#belgesel",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.nationalgeographic.com/animals/reptiles/facts/king-cobra",
+    "https://www.pbs.org/wnet/nature/blog/king-cobra-fact-sheet/"
+  ],
+  "bolumler": [
+    {
+      "arama": "king cobra attack",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Bir kral kobra, başka bir yılanın peşinde.",
+          "en": "A king cobra is chasing another snake."
+        },
+        {
+          "tr": "Çünkü en sevdiği av, yılanlar.",
+          "en": "Because its favourite prey is snakes."
+        }
+      ]
+    },
+    {
+      "arama": "king cobra hood",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Zehirli kobraları bile avlıyor.",
+          "en": "It even hunts venomous cobras."
+        },
+        {
+          "tr": "Hatta küçük kral kobraları.",
+          "en": "Even smaller king cobras."
+        }
+      ]
+    },
+    {
+      "arama": "king cobra",
+      "cumleler": [
+        {
+          "tr": "Üç metreye kadar pitonları yediği biliniyor.",
+          "en": "It's known to eat pythons up to three metres long."
+        }
+      ]
+    },
+    {
+      "arama": "cobra snake",
+      "cumleler": [
+        {
+          "tr": "Boyu beş buçuk metreyi bulabiliyor.",
+          "en": "It can reach five and a half metres."
+        },
+        {
+          "tr": "Dünyanın en uzun zehirli yılanı.",
+          "en": "The world's longest venomous snake."
+        }
+      ]
+    },
+    {
+      "arama": "cobra closeup",
+      "cumleler": [
+        {
+          "tr": "Tek ısırığı bir fili öldürebilecek kadar zehirli.",
+          "en": "One bite carries enough venom to kill an elephant."
+        },
+        {
+          "tr": "Ve sürünen her yılan, onun için yeni bir av...",
+          "en": "And every snake that slithers by is its next prey..."
+        }
+      ]
+    }
+  ]
+}

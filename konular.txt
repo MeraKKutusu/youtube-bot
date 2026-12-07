@@ -59,13 +59,13 @@
 - [x] (deniz) Saltwater crocodiles ride ocean currents between islands -> senaryolar/042-saltwater-crocodile-ocean-currents.json (yedek; iki denemede ilk karede timsah görünmedi; onaylanmadı, ilk bölüm araması değiştirilip yeniden denenebilir)
 - [x] (kara) Chameleon tongue shoots out faster than a sports car accelerates (format: olcek) -> senaryolar/046-chameleon-tongue-speed.json (iki denemede iguana, agama ve başka kertenkele geldi; onaylanmadı)
 - [x] (deniz) Remora fish hitchhikes on sharks with a suction disc on its head (tuhaf yaşam; hayvan: shark) -> senaryolar/048-remora-shark-hitchhiker.json (yedek)
-- [x] (deniz) Humpback whales rescue seals from attacking orcas (çatışma; hayvan: whale) -> senaryolar/049-humpback-whale-saves-seal.json
-- [x] (deniz) Sand tiger shark embryos eat their siblings in the womb (tuhaf yaşam; çatışma; hayvan: shark) -> senaryolar/050-sand-tiger-shark-womb-cannibal.json
+- [x] (deniz) Humpback whales rescue seals from attacking orcas (çatışma; hayvan: whale) -> senaryolar/049-humpback-whale-saves-seal.json (iki denemede boş deniz, insanlı tekne, balina köpekbalığı ve logolu kompozit geldi; onaylanmadı)
+- [x] (deniz) Sand tiger shark embryos eat their siblings in the womb (tuhaf yaşam; çatışma; hayvan: shark) -> senaryolar/050-sand-tiger-shark-womb-cannibal.json (iki denemede köpekbalığı maketi/fotoğraf panosu geldi; onaylanmadı)
 - [x] (deniz) Leopard seal ambushes penguins at the ice edge (çatışma; hayvan: seal) -> senaryolar/047-leopard-seal-stolen-prey.json (yedek; konu: leopar fokların av hırsızlığı)
 - [x] (deniz) Octopus tastes with its suckers (tuhaf yaşam) -> senaryolar/051-octopus-tastes-with-suckers.json
-- [x] (deniz) Emperor penguin dives deeper than 500 metres (format: olcek) -> senaryolar/052-emperor-penguin-deep-dive.json
+- [x] (deniz) Emperor penguin dives deeper than 500 metres (format: olcek) -> senaryolar/052-emperor-penguin-deep-dive.json (iki denemede imparator penguen yerine kral, Afrika ve Gentoo pengueni geldi; onaylanmadı)
 - [ ] (deniz) Sea turtles navigate with Earth's magnetic field (hayvan: turtle)
-- [ ] (kara) King cobra hunts and eats other snakes (çatışma)
-- [ ] (kara) Poison dart frog gets its poison from its food (tuhaf yaşam; çatışma)
-- [ ] (kara) Cheetah loses its kills to lions and hyenas (çatışma)
+- [x] (kara) King cobra hunts and eats other snakes (çatışma) -> senaryolar/053-king-cobra-eats-snakes.json (yedek)
+- [x] (kara) Poison dart frog gets its poison from its food (tuhaf yaşam; çatışma) -> senaryolar/054-poison-dart-frog-diet-toxin.json (yedek)
+- [x] (kara) Cheetah loses its kills to lions and hyenas (çatışma) -> senaryolar/055-cheetah-loses-kills.json (yedek)
 - [ ] (kara) Vampire bats share blood with starving roostmates (tuhaf yaşam)
