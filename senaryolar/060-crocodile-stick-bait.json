@@ -46,7 +46,7 @@
   ],
   "bolumler": [
     {
-      "arama": "crocodile head closeup",
+      "arama": "crocodile open mouth",
       "cumleler": [
         {
           "tr": "Bir timsah, burnunun üstünde dal taşıyor.",
@@ -59,7 +59,7 @@
       ]
     },
     {
-      "arama": "crocodile water eyes",
+      "arama": "crocodile eyes",
       "cumleler": [
         {
           "tr": "Kuş yuva yapıyor. Ona dal lazım.",
@@ -95,7 +95,7 @@
       ]
     },
     {
-      "arama": "crocodile swimming",
+      "arama": "crocodile riverbank",
       "cumleler": [
         {
           "tr": "Ve sıradaki kuş, yine bir dal arıyor...",
@@ -103,5 +103,10 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-13022",
+    "pixabay-v-13024",
+    "pixabay-v-173059"
   ]
 }
