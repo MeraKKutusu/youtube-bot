@@ -46,7 +46,7 @@
   ],
   "bolumler": [
     {
-      "arama": "vampire bat closeup",
+      "arama": "vampire bat",
       "cumleler": [
         {
           "tr": "Bu vampir yarasa, iki gece aç kalırsa ölebilir.",
@@ -73,7 +73,7 @@
       ]
     },
     {
-      "arama": "bat colony hanging",
+      "arama": "bat cave dark",
       "cumleler": [
         {
           "tr": "Gerald Carter bunu üç yıl boyunca kızılötesi kamerayla izledi.",
@@ -82,7 +82,7 @@
       ]
     },
     {
-      "arama": "bat cave night",
+      "arama": "vampire bat closeup",
       "cumleler": [
         {
           "tr": "Paylaşan dişiler, aç kaldığında daha çok kan aldı.",
@@ -99,5 +99,9 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-f-5756131",
+    "pixabay-f-7528083"
   ]
 }

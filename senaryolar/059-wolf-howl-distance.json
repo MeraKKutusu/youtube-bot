@@ -60,7 +60,7 @@
       ]
     },
     {
-      "arama": "wolf howling",
+      "arama": "gray wolf forest",
       "cumleler": [
         {
           "tr": "Ama kurtlar Ay'a ulumaz.",
@@ -104,5 +104,8 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-108771"
   ]
 }
