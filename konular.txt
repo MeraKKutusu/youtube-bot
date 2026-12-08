@@ -64,8 +64,18 @@
 - [x] (deniz) Leopard seal ambushes penguins at the ice edge (çatışma; hayvan: seal) -> senaryolar/047-leopard-seal-stolen-prey.json (yedek; konu: leopar fokların av hırsızlığı)
 - [x] (deniz) Octopus tastes with its suckers (tuhaf yaşam) -> senaryolar/051-octopus-tastes-with-suckers.json
 - [x] (deniz) Emperor penguin dives deeper than 500 metres (format: olcek) -> senaryolar/052-emperor-penguin-deep-dive.json (iki denemede imparator penguen yerine kral, Afrika ve Gentoo pengueni geldi; onaylanmadı)
-- [ ] (deniz) Sea turtles navigate with Earth's magnetic field (hayvan: turtle)
+- [x] (deniz) Sea turtles navigate with Earth's magnetic field (hayvan: turtle) -> senaryolar/056-sea-turtle-magnetic-home.json
 - [x] (kara) King cobra hunts and eats other snakes (çatışma) -> senaryolar/053-king-cobra-eats-snakes.json (yedek) (iki denemede araba amblemi, ahşap oyma, siyah boş kare ve renkli çizim geldi; onaylanmadı)
 - [x] (kara) Poison dart frog gets its poison from its food (tuhaf yaşam; çatışma) -> senaryolar/054-poison-dart-frog-diet-toxin.json (yedek) (iki denemede zehirli ok kurbağası yalnızca ilk bölümde, gerisi sıradan kurbağa; onaylanmadı)
 - [x] (kara) Cheetah loses its kills to lions and hyenas (çatışma) -> senaryolar/055-cheetah-loses-kills.json (yedek) (iki denemede jaguar, leopar ve vaşak karıştı; onaylanmadı, haric listesiyle yeniden denenebilir)
-- [ ] (kara) Vampire bats share blood with starving roostmates (tuhaf yaşam)
+- [x] (kara) Vampire bats share blood with starving roostmates (tuhaf yaşam) -> senaryolar/057-vampire-bat-blood-sharing.json
+- [x] (kara) Elephants flee from the buzz of angry bees; beehive fences in Kenya (çatışma; hayvan: elephant) -> senaryolar/058-elephants-flee-bees.json
+- [x] (kara) Wolf howl can be heard about 10 km away (format: olcek; hayvan: wolf) -> senaryolar/059-wolf-howl-distance.json
+- [ ] (kara) Crocodiles balance sticks on their snouts to lure nest-building birds (çatışma; hayvan: crocodile)
+- [ ] (kara) Owl's silent flight: comb-like feathers let it strike unheard (çatışma; hayvan: owl)
+- [ ] (deniz) Sharks sense the electric field of hidden prey (çatışma; hayvan: shark)
+- [ ] (deniz) Orcas make waves to wash seals off ice floes (çatışma; hayvan: orca)
+- [ ] (deniz) Cuttlefish flash hypnotic color waves at prey (çatışma; hayvan: cuttlefish)
+- [ ] (deniz) Octopus squeezes through any hole bigger than its beak (tuhaf yaşam; hayvan: octopus)
+- [ ] (deniz) Jellyfish have no brain, heart or blood (tuhaf yaşam; hayvan: jellyfish)
+- [ ] (deniz) Sea otters keep a favorite rock to smash shells (hayvan: otter)

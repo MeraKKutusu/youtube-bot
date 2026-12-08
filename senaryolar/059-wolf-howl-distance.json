@@ -1,0 +1,108 @@
+{
+  "seri_no": 59,
+  "konu": "Wolf howl can be heard about 10 km away (format: olcek)",
+  "hayvan": "wolf",
+  "format": "olcek",
+  "mood": "epic",
+  "vurgu": {
+    "tr": "ÜRKÜTÜCÜ!",
+    "en": "CHILLING!"
+  },
+  "ok": "sag-ust",
+  "kanca_yazisi": {
+    "tr": "Bu ses nereye ulaşıyor?",
+    "en": "How far does it carry?"
+  },
+  "sabit_yorum": {
+    "tr": "Gece ormanda bu sesi duysan ne yapardın? 👇",
+    "en": "What would you do if you heard this at night? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "How far away can a wolf howl be heard?",
+      "aciklama": "How far does a wolf howl travel? Smithsonian's National Zoo says other wolves can hear an individual howl from 6-7 miles away.",
+      "hashtagler": [
+        "#wolf",
+        "#wildlife",
+        "#animalfacts",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Kurt uluması kaç kilometre öteden duyulur?",
+      "aciklama": "Kurt uluması ne kadar uzağa ulaşır? Smithsonian Ulusal Hayvanat Bahçesi'ne göre başka kurtlar bir kurdun ulumasını 10-11 kilometre öteden duyabiliyor.",
+      "hashtagler": [
+        "#kurt",
+        "#yırtıcıhayvanlar",
+        "#hayvanlar",
+        "#vahşidoğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://nationalzoo.si.edu/node/10397",
+    "https://wolf.org/?p=48975",
+    "https://explore.britannica.com/explore/savingearth/demystified-why-do-wolves-howl"
+  ],
+  "bolumler": [
+    {
+      "arama": "wolf howling closeup",
+      "cumleler": [
+        {
+          "tr": "Bir kurdun ulumasını, başka kurtlar yaklaşık on kilometre öteden duyabilir.",
+          "en": "Other wolves can hear a wolf's howl about 10 km away."
+        },
+        {
+          "tr": "Bu, uç uca dizilmiş yaklaşık yüz futbol sahası.",
+          "en": "That's about a hundred soccer fields end to end."
+        }
+      ]
+    },
+    {
+      "arama": "wolf howling",
+      "cumleler": [
+        {
+          "tr": "Ama kurtlar Ay'a ulumaz.",
+          "en": "But wolves don't howl at the moon."
+        },
+        {
+          "tr": "Uluma, dağılan sürüyü bir araya toplar.",
+          "en": "A howl rallies a scattered pack."
+        }
+      ]
+    },
+    {
+      "arama": "wolf forest",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Yalnız kalan kurt, tizleşen bir uluma salar.",
+          "en": "A lone wolf lets out a rising howl."
+        },
+        {
+          "tr": "Cevap gelirse, yerini bildirir.",
+          "en": "If answered, it reveals where it is."
+        }
+      ]
+    },
+    {
+      "arama": "wolf pack snow",
+      "cumleler": [
+        {
+          "tr": "Üstelik her kurdun uluması, ona özgü.",
+          "en": "And every wolf's howl is its own."
+        }
+      ]
+    },
+    {
+      "arama": "wolf pack",
+      "cumleler": [
+        {
+          "tr": "Ve uzaktan, sürüden biri yine cevap veriyor...",
+          "en": "And far away, one of the pack answers again..."
+        }
+      ]
+    }
+  ]
+}

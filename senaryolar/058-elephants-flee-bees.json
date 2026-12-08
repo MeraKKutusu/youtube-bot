@@ -1,0 +1,107 @@
+{
+  "seri_no": 58,
+  "konu": "Elephants flee from the buzz of angry bees; beehive fences protect farms (çatışma)",
+  "hayvan": "elephant",
+  "format": "karsilasma",
+  "mood": "tense",
+  "vurgu": {
+    "tr": "PANİK!",
+    "en": "PANIC!"
+  },
+  "kanca_yazisi": {
+    "tr": "Dev fili ne kaçırıyor?",
+    "en": "What makes a giant run?"
+  },
+  "sabit_yorum": {
+    "tr": "Sen arıdan mı korkarsın, filden mi? 👇",
+    "en": "Which scares you more: bees or elephants? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Elephants run from this tiny sound",
+      "aciklama": "What makes an elephant herd turn back? In Kenya, Lucy King's team found beehive fences turned away about three in four approaching elephants over nine years.",
+      "hashtagler": [
+        "#elephant",
+        "#wildlife",
+        "#animalfacts",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Fil neden bu sesten kaçıyor?",
+      "aciklama": "Dev fil sürüsünü geri kaçıran ses ne? Kenya'da Lucy King'in ekibi, arı kovanından çitlerin dokuz yılda yaklaşan fillerin dörtte üçünden fazlasını geri çevirdiğini buldu.",
+      "hashtagler": [
+        "#fil",
+        "#vahşidoğa",
+        "#hayvanlar",
+        "#belgesel",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.ox.ac.uk/news/2024-10-30-new-study-confirms-beehive-fences-are-highly-effective-reducing-human-elephant",
+    "https://www.scientificamerican.com/article/living-bee-fences-protect-farmers-from-elephants-and-vice-versa/",
+    "https://www.cbc.ca/1.6808203"
+  ],
+  "bolumler": [
+    {
+      "arama": "elephant trunk closeup",
+      "cumleler": [
+        {
+          "tr": "Bir fil sürüsü, tarlaya yaklaşıyor.",
+          "en": "An elephant herd moves toward a farm."
+        },
+        {
+          "tr": "Ama bir ses duyunca geri kaçıyor.",
+          "en": "But one sound sends it running."
+        }
+      ]
+    },
+    {
+      "arama": "elephant running",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Kızgın arıların vızıltısı.",
+          "en": "The buzz of angry bees."
+        },
+        {
+          "tr": "Derisi kalın. Ama arılar gözünü ve hortumunu sokuyor.",
+          "en": "Its skin is thick. But bees sting its eyes and trunk."
+        }
+      ]
+    },
+    {
+      "arama": "elephant herd dust",
+      "cumleler": [
+        {
+          "tr": "Filler kaçarken gürleyip sürüyü uyarıyor.",
+          "en": "Fleeing elephants rumble to warn the herd."
+        }
+      ]
+    },
+    {
+      "arama": "elephant savanna",
+      "cumleler": [
+        {
+          "tr": "Kenya'da Lucy King'in ekibi, tarlalara arı kovanından çit kurdu.",
+          "en": "In Kenya, Lucy King's team built beehive fences around farms."
+        },
+        {
+          "tr": "Yaklaşan fillerin dörtte üçünden fazlası geri döndü.",
+          "en": "More than three in four approaching elephants turned back."
+        }
+      ]
+    },
+    {
+      "arama": "elephant herd walking",
+      "cumleler": [
+        {
+          "tr": "Ve ertesi gece, sürü yine tarlaya yaklaşıyor...",
+          "en": "And the next night, the herd approaches again..."
+        }
+      ]
+    }
+  ]
+}

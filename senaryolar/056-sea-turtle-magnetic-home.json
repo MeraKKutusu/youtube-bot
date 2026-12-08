@@ -1,0 +1,103 @@
+{
+  "seri_no": 56,
+  "konu": "Sea turtles navigate with Earth's magnetic field (hayvan: turtle)",
+  "hayvan": "sea turtle",
+  "format": "tek_bilgi",
+  "mood": "epic",
+  "vurgu": {
+    "tr": "GİZEMLİ!",
+    "en": "MYSTERIOUS!"
+  },
+  "kanca_yazisi": {
+    "tr": "Yolu nasıl buluyor?",
+    "en": "How does it find home?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence insanlar da bunu hissedebilir mi? 👇",
+    "en": "Do you think humans could sense it too? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "How does a sea turtle find the beach it was born on?",
+      "aciklama": "How do sea turtles find their birth beach after crossing oceans? UNC's Kenneth Lohmann team studied 19 years of Florida nest records (Current Biology, 2015).",
+      "hashtagler": [
+        "#seaturtle",
+        "#oceanlife",
+        "#animalfacts",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Deniz kaplumbağası doğduğu kumsalı nasıl bulur?",
+      "aciklama": "Deniz kaplumbağası okyanusu aştıktan sonra doğduğu kumsalı nasıl buluyor? Kuzey Carolina Üniversitesi'nden Kenneth Lohmann'ın ekibi Florida'daki 19 yıllık yuva kayıtlarını inceledi (Current Biology, 2015).",
+      "hashtagler": [
+        "#denizkaplumbağası",
+        "#denizcanlıları",
+        "#okyanus",
+        "#bilgi",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.sciencenews.org/article/earths-magnetic-field-guides-sea-turtles-home",
+    "https://www.nationalgeographic.com/animals/article/150115-loggerheads-sea-turtles-navigation-magnetic-field-science",
+    "https://lohmannlab.web.unc.edu/geomagnetic-imprinting/",
+    "https://www.nsf.gov/news/geomagnetic-landmarks-give-turtles-sense-where"
+  ],
+  "bolumler": [
+    {
+      "arama": "sea turtle closeup",
+      "cumleler": [
+        {
+          "tr": "Bir deniz kaplumbağası, doğduğu kumsalı nasıl bulur?",
+          "en": "How does a sea turtle find the beach it was born on?"
+        },
+        {
+          "tr": "Okyanusları aşar. Yıllar sonra aynı kıyıya döner.",
+          "en": "It crosses oceans. Years later, it returns to the same shore."
+        }
+      ]
+    },
+    {
+      "arama": "sea turtle swimming ocean",
+      "cumleler": [
+        {
+          "tr": "Her kıyının, kendine ait bir manyetik imzası var.",
+          "en": "Every coastline has its own magnetic signature."
+        },
+        {
+          "tr": "Yavruyken bu imzayı hafızasına kazıdığı düşünülüyor.",
+          "en": "It is thought to memorize it as a hatchling."
+        }
+      ]
+    },
+    {
+      "arama": "sea turtle beach",
+      "cumleler": [
+        {
+          "tr": "Lohmann'ın ekibi, Florida'da on dokuz yıllık yuva kaydını inceledi.",
+          "en": "Lohmann's team studied 19 years of Florida nest records."
+        }
+      ]
+    },
+    {
+      "arama": "sea turtle underwater",
+      "cumleler": [
+        {
+          "tr": "Manyetik alan kaydıkça, yuvalar da kaydı.",
+          "en": "As the magnetic field drifted, the nests shifted with it."
+        }
+      ]
+    },
+    {
+      "arama": "sea turtle reef",
+      "cumleler": [
+        {
+          "tr": "Ve o imza nereye giderse, kaplumbağa da oraya dönüyor...",
+          "en": "And wherever that signature goes, the turtle returns..."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "seri_no": 57,
+  "konu": "Vampire bats share blood with starving roostmates (tuhaf yaşam)",
+  "hayvan": "vampire bat",
+  "format": "tuhaf_yasam",
+  "mood": "mysterious",
+  "vurgu": {
+    "tr": "VAMPİR!",
+    "en": "VAMPIRE!"
+  },
+  "kanca_yazisi": {
+    "tr": "Arkadaşına ne kusuyor?",
+    "en": "What does it spit up?"
+  },
+  "sabit_yorum": {
+    "tr": "Bu yardımlaşma mı, pazarlık mı? 👇",
+    "en": "Is this kindness or a deal? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Vampire bats feed starving friends with blood",
+      "aciklama": "What does a vampire bat give a starving roostmate? Gerald Carter filmed captive vampire bats for three years with an infrared camera (Proc. R. Soc. B, 2015).",
+      "hashtagler": [
+        "#vampirebat",
+        "#bats",
+        "#animalfacts",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Vampir yarasa aç arkadaşına ne veriyor?",
+      "aciklama": "Vampir yarasa aç kalan arkadaşına ne veriyor? Gerald Carter, vampir yarasaları üç yıl boyunca kızılötesi kamerayla izledi (Proc. R. Soc. B, 2015).",
+      "hashtagler": [
+        "#vampiryarasa",
+        "#tuhafhayvanlar",
+        "#hayvanlar",
+        "#belgesel",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.nationalgeographic.com/animals/article/151117-vampire-bats-blood-food-science-animals",
+    "https://www.discoverwildlife.com/mammals/vampire-bats-donate-food",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3574350"
+  ],
+  "bolumler": [
+    {
+      "arama": "vampire bat closeup",
+      "cumleler": [
+        {
+          "tr": "Bu vampir yarasa, iki gece aç kalırsa ölebilir.",
+          "en": "This vampire bat can starve after two nights without food."
+        },
+        {
+          "tr": "Ama koloni onu yalnız bırakmıyor.",
+          "en": "But the colony won't let it go."
+        }
+      ]
+    },
+    {
+      "arama": "vampire bat cave",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Tok bir yarasa, içtiği kanı kusuyor.",
+          "en": "A well-fed bat throws up the blood it drank."
+        },
+        {
+          "tr": "Ve aç arkadaşının ağzına veriyor.",
+          "en": "And feeds it to its hungry friend."
+        }
+      ]
+    },
+    {
+      "arama": "bat colony hanging",
+      "cumleler": [
+        {
+          "tr": "Gerald Carter bunu üç yıl boyunca kızılötesi kamerayla izledi.",
+          "en": "Gerald Carter filmed this for three years with an infrared camera."
+        }
+      ]
+    },
+    {
+      "arama": "bat cave night",
+      "cumleler": [
+        {
+          "tr": "Paylaşan dişiler, aç kaldığında daha çok kan aldı.",
+          "en": "Females that shared got more blood when they were hungry."
+        }
+      ]
+    },
+    {
+      "arama": "vampire bat",
+      "cumleler": [
+        {
+          "tr": "Yani bu yarasa, bir gün kendisine dönecek kanı paylaşıyor...",
+          "en": "So this bat shares blood that may one day come back to it..."
+        }
+      ]
+    }
+  ]
+}
