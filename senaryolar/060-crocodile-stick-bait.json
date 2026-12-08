@@ -1,0 +1,107 @@
+{
+  "seri_no": 60,
+  "konu": "Crocodiles balance sticks on their snouts to lure nest-building birds (çatışma; yedek)",
+  "hayvan": "crocodile",
+  "format": "karsilasma",
+  "mood": "tense",
+  "vurgu": {
+    "tr": "KURNAZ!",
+    "en": "SNEAKY!"
+  },
+  "kanca_yazisi": {
+    "tr": "Bu dal bir tuzak mı?",
+    "en": "Is this stick a trap?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence timsahlar bu kadar zeki mi? 👇",
+    "en": "Do you think crocodiles are this smart? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Crocodiles use sticks as bait for birds",
+      "aciklama": "Why is this crocodile carrying a stick? Vladimir Dinets first saw it in India in 2007, then studied alligators in Louisiana for a year (Ethology Ecology & Evolution, 2013).",
+      "hashtagler": [
+        "#crocodile",
+        "#wildlife",
+        "#animalfacts",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Timsah burnunda neden dal taşıyor?",
+      "aciklama": "Timsah burnunun üstünde neden dal taşıyor? Vladimir Dinets bunu ilk kez 2007'de Hindistan'da gördü, sonra Louisiana'da bir yıl boyunca timsahları izledi (Ethology Ecology & Evolution, 2013).",
+      "hashtagler": [
+        "#timsah",
+        "#yırtıcıhayvanlar",
+        "#hayvanlar",
+        "#belgesel",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.sciencedaily.com/releases/2013/12/131204182433.htm",
+    "https://blogs.scientificamerican.com/tetrapod-zoology/tool-use-in-crocodylians-crocodiles-and-alligators-use-sticks-as-lures-to-attract-waterbirds/",
+    "https://www.nwf.org/Magazines/National-Wildlife/2014/AugSept/Animals/News-of-the-Wild-Crocodiles"
+  ],
+  "bolumler": [
+    {
+      "arama": "crocodile head closeup",
+      "cumleler": [
+        {
+          "tr": "Bir timsah, burnunun üstünde dal taşıyor.",
+          "en": "A crocodile is balancing a stick on its snout."
+        },
+        {
+          "tr": "Ve bir kuş, o dala doğru yaklaşıyor.",
+          "en": "And a bird is moving toward that stick."
+        }
+      ]
+    },
+    {
+      "arama": "crocodile water eyes",
+      "cumleler": [
+        {
+          "tr": "Kuş yuva yapıyor. Ona dal lazım.",
+          "en": "The bird is building a nest. It needs sticks."
+        },
+        {
+          "tr": "Timsah kıpırdamıyor.",
+          "en": "The crocodile doesn't move."
+        }
+      ]
+    },
+    {
+      "arama": "crocodile attack",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Kuş yaklaştığı an, timsah atılıyor.",
+          "en": "The moment the bird gets close, the crocodile lunges."
+        }
+      ]
+    },
+    {
+      "arama": "crocodile river",
+      "cumleler": [
+        {
+          "tr": "Vladimir Dinets bunu ilk kez 2007'de Hindistan'da gördü.",
+          "en": "Vladimir Dinets first saw this in India in 2007."
+        },
+        {
+          "tr": "Louisiana'da bir yıl süren gözlemde, dal taşıma yuva mevsiminde arttı.",
+          "en": "In a year-long Louisiana study, stick carrying rose in nesting season."
+        }
+      ]
+    },
+    {
+      "arama": "crocodile swimming",
+      "cumleler": [
+        {
+          "tr": "Ve sıradaki kuş, yine bir dal arıyor...",
+          "en": "And the next bird is looking for a stick again..."
+        }
+      ]
+    }
+  ]
+}
