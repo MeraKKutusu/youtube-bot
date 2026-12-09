@@ -59,7 +59,7 @@
       ]
     },
     {
-      "arama": "shark head",
+      "arama": "shark nose closeup",
       "cumleler": [
         {
           "tr": "Köpekbalığının burnunda, jöleyle dolu küçük delikler var.",
@@ -95,7 +95,7 @@
       ]
     },
     {
-      "arama": "shark swimming",
+      "arama": "shark reef",
       "cumleler": [
         {
           "tr": "Çünkü onlar için elektrik, gömülü bir balık demek...",
@@ -103,5 +103,9 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-338283",
+    "pixabay-v-32451"
   ]
 }

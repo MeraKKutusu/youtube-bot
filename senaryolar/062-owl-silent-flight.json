@@ -59,7 +59,7 @@
       ]
     },
     {
-      "arama": "owl flying",
+      "arama": "owl flight",
       "cumleler": [
         {
           "tr": "Kanadın ön kenarında, tarak gibi dişler var.",
@@ -107,5 +107,8 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-272801"
   ]
 }

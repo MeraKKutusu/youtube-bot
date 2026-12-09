@@ -45,7 +45,7 @@
   ],
   "bolumler": [
     {
-      "arama": "orca jumping",
+      "arama": "orca breaching",
       "cumleler": [
         {
           "tr": "Bir fok, buz parçasının üstünde dinleniyor.",
@@ -71,7 +71,7 @@
       ]
     },
     {
-      "arama": "orca splash",
+      "arama": "orca wild ocean",
       "gerilim": true,
       "cumleler": [
         {
@@ -102,5 +102,9 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-f-74081",
+    "pixabay-f-1062475"
   ]
 }
