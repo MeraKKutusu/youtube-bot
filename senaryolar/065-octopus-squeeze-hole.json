@@ -1,0 +1,102 @@
+{
+  "seri_no": 65,
+  "konu": "Octopus squeezes through holes narrower than its head (tuhaf yaşam; #63 köpekbalığının yedeği)",
+  "hayvan": "octopus",
+  "format": "tuhaf_yasam",
+  "mood": "mysterious",
+  "vurgu": {
+    "tr": "İMKANSIZ!",
+    "en": "IMPOSSIBLE!"
+  },
+  "kanca_yazisi": {
+    "tr": "Bu delikten sığar mı?",
+    "en": "Can it fit through?"
+  },
+  "sabit_yorum": {
+    "tr": "Bir ahtapot akvaryumundan kaçsa nereye giderdi? 👇",
+    "en": "If an octopus escaped its tank, where would it go? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "How an octopus squeezes through a tiny hole",
+      "aciklama": "Can an octopus fit through a hole narrower than its head? Wenci Xin, Michael Kuba and Tamar Gutnick filmed common octopuses doing it step by step (Journal of Experimental Biology, 2026).",
+      "hashtagler": [
+        "#octopus",
+        "#oceanlife",
+        "#animalfacts",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Ahtapot başından dar delikten nasıl geçer?",
+      "aciklama": "Ahtapot başından dar bir delikten geçebilir mi? Wenci Xin, Michael Kuba ve Tamar Gutnick, adi ahtapotların bunu nasıl yaptığını adım adım kaydetti (Journal of Experimental Biology, 2026).",
+      "hashtagler": [
+        "#ahtapot",
+        "#tuhafhayvanlar",
+        "#deniz",
+        "#bilgi",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://sciencenews.org/article/octopuses-squeeze-escape-steps-video",
+    "https://www.smithsonianmag.com/smart-news/octopuses-are-the-ultimate-escape-artists-now-scientists-know-how-the-creatures-contort-themselves-to-squeeze-through-tiny-holes-180989846/"
+  ],
+  "bolumler": [
+    {
+      "arama": "octopus closeup",
+      "cumleler": [
+        {
+          "tr": "Bir ahtapotun önünde, başından dar bir delik var.",
+          "en": "In front of an octopus is a hole narrower than its head."
+        },
+        {
+          "tr": "Ve o delikten geçmeye karar veriyor.",
+          "en": "And it decides to go through."
+        }
+      ]
+    },
+    {
+      "arama": "octopus tentacles",
+      "cumleler": [
+        {
+          "tr": "Önce bir kolunu sokuyor.",
+          "en": "First, it slips one arm in."
+        },
+        {
+          "tr": "Sonra diğer kolları peşinden gidiyor.",
+          "en": "Then the other arms follow."
+        }
+      ]
+    },
+    {
+      "arama": "octopus moving",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Kollar karşı taraftan itiyor. Baş ve gövde sıkışarak geçiyor.",
+          "en": "The arms push from the other side. Head and body squeeze through."
+        }
+      ]
+    },
+    {
+      "arama": "octopus reef",
+      "cumleler": [
+        {
+          "tr": "2026'daki bir deneyde delik, iki gözünün arasından bile dardı.",
+          "en": "In a 2026 experiment, the hole was narrower than the gap between its eyes."
+        }
+      ]
+    },
+    {
+      "arama": "octopus ocean floor",
+      "cumleler": [
+        {
+          "tr": "Bu bedende sert olan, yalnızca gagası ve beynini saran kıkırdak...",
+          "en": "The only hard parts of this body are its beak and the cartilage around its brain..."
+        }
+      ]
+    }
+  ]
+}

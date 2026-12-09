@@ -73,10 +73,10 @@
 - [x] (kara) Wolf howl can be heard about 10 km away (format: olcek; hayvan: wolf) -> senaryolar/059-wolf-howl-distance.json (ilk denemede çakal geldi, haric ile düzeldi)
 - [x] (kara) Crocodiles balance sticks on their snouts to lure nest-building birds (çatışma; hayvan: crocodile) -> senaryolar/060-crocodile-stick-bait.json (yedek)
 - [x] (kara) Owl's silent flight: comb-like feathers let it strike unheard (çatışma; hayvan: owl) -> senaryolar/062-owl-silent-flight.json
-- [x] (deniz) Sharks sense the electric field of hidden prey (çatışma; hayvan: shark) -> senaryolar/063-shark-electric-sense.json
+- [x] (deniz) Sharks sense the electric field of hidden prey (çatışma; hayvan: shark) -> senaryolar/063-shark-electric-sense.json (iki denemede akvaryumda başka balıklar ve karanlık kare geldi; onaylanmadı)
 - [x] (deniz) Orcas make waves to wash seals off ice floes (çatışma; hayvan: orca) -> senaryolar/061-orca-wave-wash-seal.json
 - [x] (deniz) Cuttlefish flash hypnotic color waves at prey (çatışma; hayvan: cuttlefish) -> senaryolar/064-cuttlefish-passing-stripes.json
-- [ ] (deniz) Octopus squeezes through any hole bigger than its beak (tuhaf yaşam; hayvan: octopus)
+- [x] (deniz) Octopus squeezes through any hole bigger than its beak (tuhaf yaşam; hayvan: octopus) -> senaryolar/065-octopus-squeeze-hole.json (#63'ün yedeği)
 - [ ] (deniz) Jellyfish have no brain, heart or blood (tuhaf yaşam; hayvan: jellyfish)
 - [ ] (deniz) Sea otters keep a favorite rock to smash shells (hayvan: otter)
 - [ ] (deniz) Tiger sharks wait off Hawaii for albatross chicks' first flight (çatışma; hayvan: shark)
