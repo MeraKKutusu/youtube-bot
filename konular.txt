@@ -76,7 +76,7 @@
 - [x] (deniz) Sharks sense the electric field of hidden prey (çatışma; hayvan: shark) -> senaryolar/063-shark-electric-sense.json (iki denemede akvaryumda başka balıklar ve karanlık kare geldi; onaylanmadı)
 - [x] (deniz) Orcas make waves to wash seals off ice floes (çatışma; hayvan: orca) -> senaryolar/061-orca-wave-wash-seal.json
 - [x] (deniz) Cuttlefish flash hypnotic color waves at prey (çatışma; hayvan: cuttlefish) -> senaryolar/064-cuttlefish-passing-stripes.json
-- [x] (deniz) Octopus squeezes through any hole bigger than its beak (tuhaf yaşam; hayvan: octopus) -> senaryolar/065-octopus-squeeze-hole.json (#63'ün yedeği)
+- [x] (deniz) Octopus squeezes through any hole bigger than its beak (tuhaf yaşam; hayvan: octopus) -> senaryolar/065-octopus-squeeze-hole.json (#63'ün yedeği) (iki denemede şelale, kurutulan ahtapot ve dijital kolaj geldi; onaylanmadı)
 - [ ] (deniz) Jellyfish have no brain, heart or blood (tuhaf yaşam; hayvan: jellyfish)
 - [ ] (deniz) Sea otters keep a favorite rock to smash shells (hayvan: otter)
 - [ ] (deniz) Tiger sharks wait off Hawaii for albatross chicks' first flight (çatışma; hayvan: shark)
