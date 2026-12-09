@@ -58,7 +58,7 @@
       ]
     },
     {
-      "arama": "octopus tentacles",
+      "arama": "octopus arms underwater",
       "cumleler": [
         {
           "tr": "Önce bir kolunu sokuyor.",
@@ -81,7 +81,7 @@
       ]
     },
     {
-      "arama": "octopus reef",
+      "arama": "octopus underwater",
       "cumleler": [
         {
           "tr": "2026'daki bir deneyde delik, iki gözünün arasından bile dardı.",
@@ -90,7 +90,7 @@
       ]
     },
     {
-      "arama": "octopus ocean floor",
+      "arama": "octopus seabed",
       "cumleler": [
         {
           "tr": "Bu bedende sert olan, yalnızca gagası ve beynini saran kıkırdak...",
@@ -98,5 +98,10 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-390473",
+    "pixabay-f-4454513",
+    "pixabay-f-3232758"
   ]
 }
