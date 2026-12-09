@@ -1,0 +1,103 @@
+{
+  "seri_no": 64,
+  "konu": "Cuttlefish flash hypnotic color waves at prey (çatışma)",
+  "hayvan": "cuttlefish",
+  "format": "karsilasma",
+  "mood": "mysterious",
+  "ok": "sol-ust",
+  "vurgu": {
+    "tr": "SİNSİ!",
+    "en": "SNEAKY!"
+  },
+  "kanca_yazisi": {
+    "tr": "Yengeç neden kaçmıyor?",
+    "en": "Why doesn't the crab run?"
+  },
+  "sabit_yorum": {
+    "tr": "Sen bu çizgileri görsen kaçar mıydın? 👇",
+    "en": "Would you run if you saw these stripes? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Cuttlefish use moving stripes to sneak up on crabs",
+      "aciklama": "What are these stripes on a hunting cuttlefish? A University of Bristol team filmed wild broadclub cuttlefish hunts and studied them from a crab's point of view (Science Advances, 2025).",
+      "hashtagler": [
+        "#cuttlefish",
+        "#oceanlife",
+        "#wildlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Mürekkep balığı yengeci nasıl kandırıyor?",
+      "aciklama": "Avlanan mürekkep balığının derisindeki bu çizgiler ne? Bristol Üniversitesi ekibi, geniş kollu mürekkep balıklarının avlarını vahşi doğada filme aldı ve yengeçlerin gözünden inceledi (Science Advances, 2025).",
+      "hashtagler": [
+        "#mürekkepbalığı",
+        "#denizcanlıları",
+        "#deniz",
+        "#vahşidoğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.bristol.ac.uk/biology/news/2025/cuttlefish-mesmerise-their-prey-with-a-moving-skin-pattern-study-finds.html",
+    "https://research-information.bris.ac.uk/en/publications/stealth-and-deception-adaptive-motion-camouflage-in-hunting-broad/"
+  ],
+  "bolumler": [
+    {
+      "arama": "cuttlefish closeup",
+      "cumleler": [
+        {
+          "tr": "Bir mürekkep balığı, bir yengece yaklaşıyor.",
+          "en": "A cuttlefish is closing in on a crab."
+        },
+        {
+          "tr": "Derisinde siyah çizgiler akmaya başlıyor.",
+          "en": "Dark stripes start flowing across its skin."
+        }
+      ]
+    },
+    {
+      "arama": "cuttlefish color",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Çizgiler başından kollarına doğru, durmadan aşağı kayıyor.",
+          "en": "The stripes keep sliding down from head to arms."
+        }
+      ]
+    },
+    {
+      "arama": "cuttlefish reef",
+      "cumleler": [
+        {
+          "tr": "Araştırmacılara göre yengeç, yaklaşan avcıyı fark etmekte zorlanıyor.",
+          "en": "Researchers think the crab struggles to notice the approaching hunter."
+        }
+      ]
+    },
+    {
+      "arama": "cuttlefish swimming",
+      "cumleler": [
+        {
+          "tr": "Bristol Üniversitesi ekibi, bu avları vahşi doğada filme aldı.",
+          "en": "A University of Bristol team filmed these hunts in the wild."
+        },
+        {
+          "tr": "Laboratuvarda yengeçler, yaklaşan tehlikeye daha az tepki verdi.",
+          "en": "In the lab, crabs reacted less to looming danger."
+        }
+      ]
+    },
+    {
+      "arama": "cuttlefish ocean",
+      "cumleler": [
+        {
+          "tr": "Ve sıradaki yengeç de, çizgilere bakıyor...",
+          "en": "And the next crab is watching the stripes, too..."
+        }
+      ]
+    }
+  ]
+}

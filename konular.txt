@@ -72,10 +72,20 @@
 - [x] (kara) Elephants flee from the buzz of angry bees; beehive fences in Kenya (çatışma; hayvan: elephant) -> senaryolar/058-elephants-flee-bees.json
 - [x] (kara) Wolf howl can be heard about 10 km away (format: olcek; hayvan: wolf) -> senaryolar/059-wolf-howl-distance.json (ilk denemede çakal geldi, haric ile düzeldi)
 - [x] (kara) Crocodiles balance sticks on their snouts to lure nest-building birds (çatışma; hayvan: crocodile) -> senaryolar/060-crocodile-stick-bait.json (yedek)
-- [ ] (kara) Owl's silent flight: comb-like feathers let it strike unheard (çatışma; hayvan: owl)
-- [ ] (deniz) Sharks sense the electric field of hidden prey (çatışma; hayvan: shark)
-- [ ] (deniz) Orcas make waves to wash seals off ice floes (çatışma; hayvan: orca)
-- [ ] (deniz) Cuttlefish flash hypnotic color waves at prey (çatışma; hayvan: cuttlefish)
+- [x] (kara) Owl's silent flight: comb-like feathers let it strike unheard (çatışma; hayvan: owl) -> senaryolar/062-owl-silent-flight.json
+- [x] (deniz) Sharks sense the electric field of hidden prey (çatışma; hayvan: shark) -> senaryolar/063-shark-electric-sense.json
+- [x] (deniz) Orcas make waves to wash seals off ice floes (çatışma; hayvan: orca) -> senaryolar/061-orca-wave-wash-seal.json
+- [x] (deniz) Cuttlefish flash hypnotic color waves at prey (çatışma; hayvan: cuttlefish) -> senaryolar/064-cuttlefish-passing-stripes.json
 - [ ] (deniz) Octopus squeezes through any hole bigger than its beak (tuhaf yaşam; hayvan: octopus)
 - [ ] (deniz) Jellyfish have no brain, heart or blood (tuhaf yaşam; hayvan: jellyfish)
 - [ ] (deniz) Sea otters keep a favorite rock to smash shells (hayvan: otter)
+- [ ] (deniz) Tiger sharks wait off Hawaii for albatross chicks' first flight (çatışma; hayvan: shark)
+- [ ] (deniz) Shark skin is covered in tiny tooth-like scales (tuhaf yaşam; hayvan: shark)
+- [ ] (deniz) Orcas off Spain and Portugal ram sailboat rudders (çatışma; hayvan: orca)
+- [ ] (deniz) Lion's mane jellyfish tentacles can be longer than a blue whale (format: olcek; hayvan: jellyfish)
+- [ ] (deniz) Decorator crabs wear living sponges and algae as disguise (tuhaf yaşam; hayvan: crab)
+- [ ] (deniz) Octopus skin can sense light without the eyes (tuhaf yaşam; hayvan: octopus)
+- [ ] (kara) Crows gather around dead crows to learn about danger (tuhaf yaşam; hayvan: crow)
+- [ ] (kara) Most lion hunts end in failure (çatışma; hayvan: lion)
+- [ ] (kara) Yellowstone wolves vs bison: the riskiest prey (çatışma; hayvan: wolf)
+- [ ] (kara) Crocodile death roll tears prey apart (çatışma; hayvan: crocodile)

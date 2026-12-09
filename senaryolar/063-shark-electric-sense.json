@@ -1,0 +1,107 @@
+{
+  "seri_no": 63,
+  "konu": "Sharks sense the electric field of hidden prey (çatışma)",
+  "hayvan": "shark",
+  "format": "tuhaf_yasam",
+  "mood": "tense",
+  "vurgu": {
+    "tr": "İMKANSIZ!",
+    "en": "IMPOSSIBLE!"
+  },
+  "kanca_yazisi": {
+    "tr": "Görmeden nasıl buluyor?",
+    "en": "How does it find it?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence köpekbalığının en güçlü duyusu hangisi? 👇",
+    "en": "Which do you think is a shark's strongest sense? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "How sharks find fish buried in the sand",
+      "aciklama": "How does a shark find a fish it cannot see? In 1971 Adrianus Kalmijn hid plaice under sand and in agar chambers, then buried electrodes (Journal of Experimental Biology).",
+      "hashtagler": [
+        "#shark",
+        "#oceanlife",
+        "#animalfacts",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Köpekbalığı gömülü balığı nasıl buluyor?",
+      "aciklama": "Köpekbalığı kumun altındaki balığı görmeden nasıl buluyor? Adrianus Kalmijn 1971'de balıkları kumun ve jöle bir bölmenin altına sakladı, sonra kuma elektrot gömdü (Journal of Experimental Biology).",
+      "hashtagler": [
+        "#köpekbalığı",
+        "#denizcanlıları",
+        "#okyanus",
+        "#bilgi",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://cob.silverchair.com/jeb/article/55/2/371/21660/The-Electric-Sense-of-Sharks-and-Rays",
+    "https://www.americanscientist.org/node/4935",
+    "https://utmsi.utexas.edu/science-and-the-sea/radio-program/ampullae-of-lorenzini/"
+  ],
+  "bolumler": [
+    {
+      "arama": "shark closeup",
+      "cumleler": [
+        {
+          "tr": "Bir balık, kumun altına gömülü.",
+          "en": "A fish is buried under the sand."
+        },
+        {
+          "tr": "Ama bir köpekbalığı onu görmeden buluyor.",
+          "en": "But a shark finds it without seeing it."
+        }
+      ]
+    },
+    {
+      "arama": "shark head",
+      "cumleler": [
+        {
+          "tr": "Köpekbalığının burnunda, jöleyle dolu küçük delikler var.",
+          "en": "A shark's snout has tiny jelly-filled pores."
+        },
+        {
+          "tr": "Bunlar, kasların ürettiği zayıf elektriği hissediyor.",
+          "en": "They sense the weak electricity made by muscles."
+        }
+      ]
+    },
+    {
+      "arama": "shark seabed",
+      "cumleler": [
+        {
+          "tr": "1971'de Adrianus Kalmijn, kumun altına elektrot gömdü.",
+          "en": "In 1971, Adrianus Kalmijn buried electrodes in the sand."
+        },
+        {
+          "tr": "Yanına da yem koydu.",
+          "en": "He put food next to them."
+        }
+      ]
+    },
+    {
+      "arama": "shark attack",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Köpekbalıkları, yemden çok elektroda saldırdı.",
+          "en": "The sharks went for the electrodes more than the food."
+        }
+      ]
+    },
+    {
+      "arama": "shark swimming",
+      "cumleler": [
+        {
+          "tr": "Çünkü onlar için elektrik, gömülü bir balık demek...",
+          "en": "Because to them, electricity means a buried fish..."
+        }
+      ]
+    }
+  ]
+}

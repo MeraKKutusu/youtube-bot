@@ -1,0 +1,106 @@
+{
+  "seri_no": 61,
+  "konu": "Orcas make waves to wash seals off ice floes (çatışma)",
+  "hayvan": "orca",
+  "format": "karsilasma",
+  "mood": "tense",
+  "vurgu": {
+    "tr": "ACIMASIZ!",
+    "en": "RUTHLESS!"
+  },
+  "kanca_yazisi": {
+    "tr": "Fok buzda güvende mi?",
+    "en": "Is the seal safe here?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence orkalar bu taktiği birbirine öğretiyor mu? 👇",
+    "en": "Do you think orcas teach this trick to each other? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Orcas make waves to knock seals off the ice",
+      "aciklama": "How do orcas reach a seal resting on floating ice? In January 2009, NOAA scientists Robert Pitman and John Durban watched 22 wave-wash attacks off the Antarctic Peninsula.",
+      "hashtagler": [
+        "#orca",
+        "#killerwhale",
+        "#wildlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Orka buzdaki foku nasıl düşürüyor?",
+      "aciklama": "Orka, buz parçasının üstündeki foka nasıl ulaşıyor? NOAA'dan Robert Pitman ve John Durban, Ocak 2009'da Antarktika Yarımadası açıklarında 22 dalga saldırısı izledi.",
+      "hashtagler": [
+        "#orka",
+        "#yırtıcıhayvanlar",
+        "#okyanus",
+        "#belgesel",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://digitalcommons.unl.edu/usdeptcommercepub/306",
+    "https://www.nationalgeographic.com/animals/article/animals-up-close-wave-washing-killer-whales"
+  ],
+  "bolumler": [
+    {
+      "arama": "orca jumping",
+      "cumleler": [
+        {
+          "tr": "Bir fok, buz parçasının üstünde dinleniyor.",
+          "en": "A seal is resting on a floating piece of ice."
+        },
+        {
+          "tr": "Ama suyun altında orkalar var.",
+          "en": "But there are orcas under the water."
+        }
+      ]
+    },
+    {
+      "arama": "orca group swimming",
+      "cumleler": [
+        {
+          "tr": "Orkalar yan yana diziliyor.",
+          "en": "The orcas line up side by side."
+        },
+        {
+          "tr": "Aynı anda dalıyor ve dev bir dalga yapıyorlar.",
+          "en": "They dive together and make a huge wave."
+        }
+      ]
+    },
+    {
+      "arama": "orca splash",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Dalga buzun üstünü süpürüyor. Fok suya düşüyor.",
+          "en": "The wave sweeps the ice. The seal falls in."
+        }
+      ]
+    },
+    {
+      "arama": "orca ocean",
+      "cumleler": [
+        {
+          "tr": "Araştırmacılar 2009'da Antarktika'da yirmi iki saldırı izledi.",
+          "en": "In 2009, researchers watched 22 attacks in Antarctica."
+        },
+        {
+          "tr": "Saldırılan Weddell foklarının dörtte üçü yakalandı.",
+          "en": "Three in four Weddell seals attacked were caught."
+        }
+      ]
+    },
+    {
+      "arama": "orca swimming sea",
+      "cumleler": [
+        {
+          "tr": "Ve sıradaki buz parçasında, bir fok daha dinleniyor...",
+          "en": "And on the next ice floe, another seal is resting..."
+        }
+      ]
+    }
+  ]
+}

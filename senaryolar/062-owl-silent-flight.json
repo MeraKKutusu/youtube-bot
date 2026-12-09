@@ -1,0 +1,111 @@
+{
+  "seri_no": 62,
+  "konu": "Owl's silent flight: comb-like feathers let it strike unheard (çatışma)",
+  "hayvan": "owl",
+  "format": "tek_bilgi",
+  "mood": "mysterious",
+  "ok": "sag-ust",
+  "vurgu": {
+    "tr": "SESSİZ!",
+    "en": "SILENT!"
+  },
+  "kanca_yazisi": {
+    "tr": "Kanadı neden ses çıkarmıyor?",
+    "en": "Why are its wings silent?"
+  },
+  "sabit_yorum": {
+    "tr": "Gece bir baykuşun geçtiğini hiç fark ettin mi? 👇",
+    "en": "Have you ever noticed an owl fly past at night? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Why owls fly without making a sound",
+      "aciklama": "How does an owl fly in near silence? Krista Le Piane at UC Riverside compared the wing combs of 70 owl species.",
+      "hashtagler": [
+        "#owl",
+        "#birdsofprey",
+        "#animalfacts",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Baykuş neden hiç ses çıkarmadan uçar?",
+      "aciklama": "Baykuş neden sessiz uçar, sır tüylerinde mi? UC Riverside'dan Krista Le Piane 70 baykuş türünün kanat taraklarını karşılaştırdı.",
+      "hashtagler": [
+        "#baykuş",
+        "#yırtıcıkuşlar",
+        "#hayvanlar",
+        "#doğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.audubon.org/magazine/silent-flight-of-owls-explained",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4774958"
+  ],
+  "bolumler": [
+    {
+      "arama": "owl eyes closeup",
+      "cumleler": [
+        {
+          "tr": "Bu baykuş uçarken neden hiç ses çıkmaz?",
+          "en": "Why does this owl make no sound when it flies?"
+        },
+        {
+          "tr": "Cevap, tüylerinde saklı.",
+          "en": "The answer is hidden in its feathers."
+        }
+      ]
+    },
+    {
+      "arama": "owl flying",
+      "cumleler": [
+        {
+          "tr": "Kanadın ön kenarında, tarak gibi dişler var.",
+          "en": "The front edge of the wing has comb-like teeth."
+        },
+        {
+          "tr": "Havayı küçük parçalara bölüyorlar.",
+          "en": "They split the air into small pieces."
+        }
+      ]
+    },
+    {
+      "arama": "owl wings spread",
+      "cumleler": [
+        {
+          "tr": "Arka kenarda yumuşak saçaklar, üstte kadife gibi bir yüzey var.",
+          "en": "Soft fringes line the back edge, with a velvety surface on top."
+        },
+        {
+          "tr": "Birlikte, kanat sesini yutuyorlar.",
+          "en": "Together, they swallow the wing noise."
+        }
+      ]
+    },
+    {
+      "arama": "owl hunting",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Krista Le Piane, yetmiş baykuş türünü inceledi.",
+          "en": "Krista Le Piane studied 70 owl species."
+        },
+        {
+          "tr": "Memeli avlayanların tarakları, böcek avlayanlardan genişti.",
+          "en": "Mammal hunters had wider combs than insect hunters."
+        }
+      ]
+    },
+    {
+      "arama": "owl night",
+      "cumleler": [
+        {
+          "tr": "Çünkü fare duyarsa, kaçar...",
+          "en": "Because if the mouse hears it, it runs..."
+        }
+      ]
+    }
+  ]
+}
