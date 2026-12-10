@@ -85,7 +85,7 @@
 - [ ] (deniz) Lion's mane jellyfish tentacles can be longer than a blue whale (format: olcek; hayvan: jellyfish)
 - [ ] (deniz) Decorator crabs wear living sponges and algae as disguise (tuhaf yaşam; hayvan: crab)
 - [ ] (deniz) Octopus skin can sense light without the eyes (tuhaf yaşam; hayvan: octopus)
-- [x] (kara) Crows gather around dead crows to learn about danger (tuhaf yaşam; hayvan: crow) -> senaryolar/071-crow-funeral-danger.json (#69'un yedeği)
+- [x] (kara) Crows gather around dead crows to learn about danger (tuhaf yaşam; hayvan: crow) -> senaryolar/071-crow-funeral-danger.json (#69'un yedeği) (iki denemede uzak/kırpık karga ve kargasız ağaç karesi geldi; onaylanmadı)
 - [ ] (kara) Most lion hunts end in failure (çatışma; hayvan: lion)
 - [ ] (kara) Yellowstone wolves vs bison: the riskiest prey (çatışma; hayvan: wolf)
 - [ ] (kara) Crocodile death roll tears prey apart (çatışma; hayvan: crocodile)
