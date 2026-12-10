@@ -95,7 +95,7 @@
       ]
     },
     {
-      "arama": "orca pod",
+      "arama": "orca wild ocean",
       "cumleler": [
         {
           "tr": "Bilim insanlarına göre gençler, bunu yetişkinlerden öğreniyor.",
@@ -107,5 +107,9 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-f-1062475",
+    "pixabay-f-74081"
   ]
 }

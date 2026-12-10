@@ -46,7 +46,7 @@
   ],
   "bolumler": [
     {
-      "arama": "crow closeup",
+      "arama": "crow head closeup",
       "cumleler": [
         {
           "tr": "Yerde ölü bir karga yatıyor.",
@@ -59,7 +59,7 @@
       ]
     },
     {
-      "arama": "crow flying",
+      "arama": "crow bird flying",
       "gerilim": true,
       "cumleler": [
         {
@@ -107,5 +107,9 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-158590",
+    "pixabay-v-157861"
   ]
 }
