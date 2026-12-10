@@ -96,7 +96,7 @@
       ]
     },
     {
-      "arama": "tiger shark swimming",
+      "arama": "shark underwater",
       "cumleler": [
         {
           "tr": "Kuşlar gidince geri dönüyorlar.",
@@ -108,5 +108,9 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-f-417869",
+    "pixabay-v-244006"
   ]
 }

@@ -46,7 +46,7 @@
   ],
   "bolumler": [
     {
-      "arama": "sea otter closeup",
+      "arama": "sea otter floating closeup",
       "cumleler": [
         {
           "tr": "Bu deniz samuru, koltuğunun altında ne taşıyor?",
@@ -68,7 +68,7 @@
       ]
     },
     {
-      "arama": "sea otter floating",
+      "arama": "sea otter ocean",
       "gerilim": true,
       "cumleler": [
         {
@@ -91,7 +91,7 @@
       ]
     },
     {
-      "arama": "sea otter swimming",
+      "arama": "sea otter floating",
       "cumleler": [
         {
           "tr": "Sonraki dalışta, taş yine cebe giriyor...",
@@ -99,5 +99,10 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-251835",
+    "pixabay-v-306490",
+    "pixabay-f-8350064"
   ]
 }

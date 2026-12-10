@@ -4,7 +4,6 @@
   "hayvan": "shark",
   "format": "tuhaf_yasam",
   "mood": "epic",
-  "ok": "sol-alt",
   "vurgu": {
     "tr": "TUHAF!",
     "en": "WEIRD!"
@@ -79,7 +78,7 @@
       ]
     },
     {
-      "arama": "shark reef",
+      "arama": "shark underwater",
       "cumleler": [
         {
           "tr": "Deneyde kopya deri, pürüzsüz yüzeye göre yüzde altıdan fazla hızlı yüzdü.",
@@ -88,7 +87,7 @@
       ]
     },
     {
-      "arama": "shark ocean",
+      "arama": "shark fin",
       "cumleler": [
         {
           "tr": "Yani bu avcının dişleri, yalnızca ağzında değil...",
@@ -96,5 +95,9 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-166115",
+    "pixabay-v-338283"
   ]
 }

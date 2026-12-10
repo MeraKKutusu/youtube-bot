@@ -85,7 +85,7 @@
       ]
     },
     {
-      "arama": "jellyfish swimming",
+      "arama": "jellyfish glowing",
       "cumleler": [
         {
           "tr": "Oksijen ise hücrelerinden doğrudan içeri sızıyor.",
@@ -94,7 +94,7 @@
       ]
     },
     {
-      "arama": "jellyfish dark",
+      "arama": "jellyfish sea",
       "cumleler": [
         {
           "tr": "Ataları en az beş yüz milyon yıl önce yaşadı.",
@@ -106,5 +106,9 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-16126",
+    "pixabay-v-137572"
   ]
 }
