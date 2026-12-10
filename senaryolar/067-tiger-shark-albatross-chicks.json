@@ -1,0 +1,112 @@
+{
+  "seri_no": 67,
+  "konu": "Tiger sharks wait off Hawaii for albatross chicks' first flight (çatışma)",
+  "hayvan": "tiger shark",
+  "format": "karsilasma",
+  "mood": "tense",
+  "ok": "sag-ust",
+  "vurgu": {
+    "tr": "ÖLÜMCÜL!",
+    "en": "DEADLY!"
+  },
+  "kanca_yazisi": {
+    "tr": "Yavru ilk uçuşta ne bekliyor?",
+    "en": "What awaits its first flight?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence yavru kuşların kaçma şansı var mı? 👇",
+    "en": "Do the chicks stand a chance? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Tiger sharks wait for albatross chicks' first flight",
+      "aciklama": "Why do tiger sharks gather around tiny Hawaiian islands every summer? A University of Hawaii team tracked 128 sharks for two years at French Frigate Shoals (Ecosphere, 2025).",
+      "hashtagler": [
+        "#tigershark",
+        "#shark",
+        "#wildlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Kaplan köpekbalığı albatros yavrularını neden bekliyor?",
+      "aciklama": "Kaplan köpekbalıkları her yaz neden küçük Hawaii adacıklarının çevresine toplanıyor? Hawaii Üniversitesi ekibi French Frigate Shoals atolünde 128 köpekbalığını iki yıl boyunca izledi (Ecosphere, 2025).",
+      "hashtagler": [
+        "#köpekbalığı",
+        "#yırtıcıhayvanlar",
+        "#okyanus",
+        "#vahşidoğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.hawaii.edu/news/2025/12/17/turf-wars-sharks-seabirds/",
+    "https://www.discoverwildlife.com/animal-facts/marine-animals/tiger-sharks-hunting-seabirds-french-frigate-shoals-hawaii",
+    "https://earthsky.org/earth/fledgling-seabirds-in-hawaii-are-easy-prey-for-tiger-sharks/"
+  ],
+  "bolumler": [
+    {
+      "arama": "tiger shark closeup",
+      "cumleler": [
+        {
+          "tr": "Bir albatros yavrusu, uçmayı yeni öğreniyor.",
+          "en": "An albatross chick is just learning to fly."
+        },
+        {
+          "tr": "Aşağıda bir kaplan köpekbalığı bekliyor.",
+          "en": "Below, a tiger shark is waiting."
+        }
+      ]
+    },
+    {
+      "arama": "shark open mouth",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Köpekbalığı sudan fırlıyor ve yavruyu kapıyor.",
+          "en": "The shark lunges out of the water and grabs the chick."
+        }
+      ]
+    },
+    {
+      "arama": "tiger shark ocean",
+      "cumleler": [
+        {
+          "tr": "Yer, Hawaii'de bir mercan atolü.",
+          "en": "The place: a coral atoll in Hawaii."
+        },
+        {
+          "tr": "Kaplan köpekbalıkları her yaz buraya toplanıyor.",
+          "en": "Every summer, tiger sharks gather here."
+        }
+      ]
+    },
+    {
+      "arama": "shark reef",
+      "cumleler": [
+        {
+          "tr": "Üstelik bölgedeki gri resif köpekbalıkları ortadan kayboluyor.",
+          "en": "Meanwhile, the local gray reef sharks vanish."
+        },
+        {
+          "tr": "Daha iri avcıdan kaçıyorlar.",
+          "en": "They avoid the bigger hunter."
+        }
+      ]
+    },
+    {
+      "arama": "tiger shark swimming",
+      "cumleler": [
+        {
+          "tr": "Kuşlar gidince geri dönüyorlar.",
+          "en": "When the birds leave, they return."
+        },
+        {
+          "tr": "Ta ki gelecek yaz, ilk yavru havalanana kadar...",
+          "en": "Until next summer, when the first chick takes off..."
+        }
+      ]
+    }
+  ]
+}

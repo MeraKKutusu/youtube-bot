@@ -1,0 +1,100 @@
+{
+  "seri_no": 69,
+  "konu": "Shark skin is covered in tiny tooth-like scales (tuhaf yaşam)",
+  "hayvan": "shark",
+  "format": "tuhaf_yasam",
+  "mood": "epic",
+  "ok": "sol-alt",
+  "vurgu": {
+    "tr": "TUHAF!",
+    "en": "WEIRD!"
+  },
+  "kanca_yazisi": {
+    "tr": "Bu derinin içinde ne var?",
+    "en": "What's hiding in this skin?"
+  },
+  "sabit_yorum": {
+    "tr": "Bir köpekbalığına dokunmak ister miydin? 👇",
+    "en": "Would you ever touch a shark? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Shark skin is covered in tiny tooth-like scales",
+      "aciklama": "What is shark skin really made of? Harvard researchers 3D-printed mako shark skin and found it swam over 6% faster than a smooth surface (Journal of Experimental Biology, 2014).",
+      "hashtagler": [
+        "#shark",
+        "#oceanlife",
+        "#animalfacts",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Köpekbalığı derisi neden diş gibi pullarla kaplı?",
+      "aciklama": "Köpekbalığı derisi aslında neyle kaplı? Harvard'daki araştırmacılar mako köpekbalığı derisini üç boyutlu yazıcıyla kopyaladı ve deneyde pürüzsüz yüzeyden yüzde 6'dan fazla hızlı yüzdüğünü gördü (2014).",
+      "hashtagler": [
+        "#köpekbalığı",
+        "#tuhafhayvanlar",
+        "#okyanus",
+        "#belgesel",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://dlnr.hawaii.gov/sharks/about-sharks/anatomy/",
+    "https://wyss.harvard.edu/news/researchers-3d-print-biomimetic-shark-skin",
+    "https://www.cam.ac.uk/research/news/ancient-fish-scales-and-vertebrate-teeth-share-an-embryonic-origin"
+  ],
+  "bolumler": [
+    {
+      "arama": "shark closeup",
+      "cumleler": [
+        {
+          "tr": "Bir köpekbalığının derisi, diş gibi minik pullarla kaplı.",
+          "en": "A shark's skin is covered in tiny tooth-like scales."
+        }
+      ]
+    },
+    {
+      "arama": "shark teeth",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Yapıları gerçekten dişe benziyor.",
+          "en": "Their structure really resembles teeth."
+        },
+        {
+          "tr": "Ve tıpkı dişler gibi, ömür boyu dökülüp yenileniyor.",
+          "en": "And like teeth, they're shed and replaced for life."
+        }
+      ]
+    },
+    {
+      "arama": "shark swimming",
+      "cumleler": [
+        {
+          "tr": "Harvard'daki araştırmacılar bu deriyi, üç boyutlu yazıcıyla kopyaladı.",
+          "en": "Harvard researchers copied this skin with a 3D printer."
+        }
+      ]
+    },
+    {
+      "arama": "shark reef",
+      "cumleler": [
+        {
+          "tr": "Deneyde kopya deri, pürüzsüz yüzeye göre yüzde altıdan fazla hızlı yüzdü.",
+          "en": "In tests, the copy swam over 6 percent faster than a smooth surface."
+        }
+      ]
+    },
+    {
+      "arama": "shark ocean",
+      "cumleler": [
+        {
+          "tr": "Yani bu avcının dişleri, yalnızca ağzında değil...",
+          "en": "So this hunter's teeth aren't only in its mouth..."
+        }
+      ]
+    }
+  ]
+}

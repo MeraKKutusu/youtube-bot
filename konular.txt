@@ -77,10 +77,10 @@
 - [x] (deniz) Orcas make waves to wash seals off ice floes (çatışma; hayvan: orca) -> senaryolar/061-orca-wave-wash-seal.json
 - [x] (deniz) Cuttlefish flash hypnotic color waves at prey (çatışma; hayvan: cuttlefish) -> senaryolar/064-cuttlefish-passing-stripes.json
 - [x] (deniz) Octopus squeezes through any hole bigger than its beak (tuhaf yaşam; hayvan: octopus) -> senaryolar/065-octopus-squeeze-hole.json (#63'ün yedeği) (iki denemede şelale, kurutulan ahtapot ve dijital kolaj geldi; onaylanmadı)
-- [ ] (deniz) Jellyfish have no brain, heart or blood (tuhaf yaşam; hayvan: jellyfish)
-- [ ] (deniz) Sea otters keep a favorite rock to smash shells (hayvan: otter)
-- [ ] (deniz) Tiger sharks wait off Hawaii for albatross chicks' first flight (çatışma; hayvan: shark)
-- [ ] (deniz) Shark skin is covered in tiny tooth-like scales (tuhaf yaşam; hayvan: shark)
+- [x] (deniz) Jellyfish have no brain, heart or blood (tuhaf yaşam; hayvan: jellyfish) -> senaryolar/066-jellyfish-no-brain.json
+- [x] (deniz) Sea otters keep a favorite rock to smash shells (hayvan: otter) -> senaryolar/068-sea-otter-favorite-rock.json
+- [x] (deniz) Tiger sharks wait off Hawaii for albatross chicks' first flight (çatışma; hayvan: shark) -> senaryolar/067-tiger-shark-albatross-chicks.json
+- [x] (deniz) Shark skin is covered in tiny tooth-like scales (tuhaf yaşam; hayvan: shark) -> senaryolar/069-shark-skin-denticles.json
 - [ ] (deniz) Orcas off Spain and Portugal ram sailboat rudders (çatışma; hayvan: orca)
 - [ ] (deniz) Lion's mane jellyfish tentacles can be longer than a blue whale (format: olcek; hayvan: jellyfish)
 - [ ] (deniz) Decorator crabs wear living sponges and algae as disguise (tuhaf yaşam; hayvan: crab)
@@ -89,3 +89,13 @@
 - [ ] (kara) Most lion hunts end in failure (çatışma; hayvan: lion)
 - [ ] (kara) Yellowstone wolves vs bison: the riskiest prey (çatışma; hayvan: wolf)
 - [ ] (kara) Crocodile death roll tears prey apart (çatışma; hayvan: crocodile)
+- [ ] (deniz) Starfish pushes its stomach out to digest prey outside its body (tuhaf yaşam; çatışma; hayvan: starfish)
+- [ ] (deniz) Manta rays have the largest brain of any fish (format: olcek; hayvan: ray)
+- [ ] (deniz) Groupers signal moray eels to hunt together (çatışma; hayvan: eel)
+- [ ] (deniz) Shark Bay dolphins wear sea sponges on their beaks to forage (tuhaf yaşam; hayvan: dolphin)
+- [ ] (deniz) Elephant seal bulls fight bloody battles on the beach (çatışma; hayvan: seal)
+- [ ] (deniz) Walruses haul themselves onto ice with their tusks (hayvan: walrus)
+- [ ] (kara) Bald eagles steal fish from ospreys in mid-air (çatışma; hayvan: eagle)
+- [ ] (kara) Giraffes fight by swinging their necks like hammers (çatışma; hayvan: giraffe)
+- [ ] (kara) Hibernating bears recycle their urine into protein (tuhaf yaşam; hayvan: bear)
+- [ ] (kara) Zebra stripes confuse biting flies (tuhaf yaşam; hayvan: zebra)

@@ -1,0 +1,103 @@
+{
+  "seri_no": 68,
+  "konu": "Sea otters keep a favorite rock to smash shells",
+  "hayvan": "sea otter",
+  "format": "tek_bilgi",
+  "mood": "fun",
+  "vurgu": {
+    "tr": "ZEKİ!",
+    "en": "CLEVER!"
+  },
+  "kanca_yazisi": {
+    "tr": "Koltuğunun altında ne saklıyor?",
+    "en": "What's hidden under its arm?"
+  },
+  "sabit_yorum": {
+    "tr": "Senin de hep yanında taşıdığın bir uğurlu eşyan var mı? 👇",
+    "en": "Do you carry a lucky item everywhere too? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "What does a sea otter hide under its arm?",
+      "aciklama": "What does a sea otter keep in the skin pouch under its forearm? NOAA says it stashes food and favorite rocks there; a study of 196 California otters found tool users had less tooth damage.",
+      "hashtagler": [
+        "#seaotter",
+        "#oceanlife",
+        "#animalfacts",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Deniz samuru koltuğunun altında ne saklıyor?",
+      "aciklama": "Deniz samuru ön kolunun altındaki deri cebinde ne saklıyor? Kaliforniya'da 196 deniz samurunu izleyen araştırmaya göre taş kullananların dişleri daha az hasar görüyor (Science, 2024).",
+      "hashtagler": [
+        "#denizsamuru",
+        "#denizcanlıları",
+        "#deniz",
+        "#doğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://oceantoday.noaa.gov/seaotteranatomy",
+    "https://www.nps.gov/places/sea-otter.htm",
+    "https://www.npr.org/2024/05/20/1252214990/sea-otters-tool-use-favorite-foods-disappearing"
+  ],
+  "bolumler": [
+    {
+      "arama": "sea otter closeup",
+      "cumleler": [
+        {
+          "tr": "Bu deniz samuru, koltuğunun altında ne taşıyor?",
+          "en": "What is this sea otter carrying under its arm?"
+        },
+        {
+          "tr": "Ön kolunun altında, bol bir deri cebi var.",
+          "en": "Under its forearm is a baggy pocket of skin."
+        }
+      ]
+    },
+    {
+      "arama": "sea otter eating",
+      "cumleler": [
+        {
+          "tr": "İçinde en sevdiği taş duruyor.",
+          "en": "Its favorite rock sits inside."
+        }
+      ]
+    },
+    {
+      "arama": "sea otter floating",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Yüzeye çıkınca, taşı göğsüne koyuyor.",
+          "en": "At the surface, it sets the rock on its chest."
+        },
+        {
+          "tr": "Ve kabuklu avını taşa vurup kırıyor.",
+          "en": "And smashes its shellfish against it."
+        }
+      ]
+    },
+    {
+      "arama": "sea otter water",
+      "cumleler": [
+        {
+          "tr": "Kaliforniya'daki bir araştırmaya göre, taş kullanan samurların dişleri daha az hasar görüyor.",
+          "en": "A California study found tool-using otters have less tooth damage."
+        }
+      ]
+    },
+    {
+      "arama": "sea otter swimming",
+      "cumleler": [
+        {
+          "tr": "Sonraki dalışta, taş yine cebe giriyor...",
+          "en": "On the next dive, the rock goes back in the pocket..."
+        }
+      ]
+    }
+  ]
+}

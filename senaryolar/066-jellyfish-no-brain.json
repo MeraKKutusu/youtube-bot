@@ -1,0 +1,110 @@
+{
+  "seri_no": 66,
+  "konu": "Jellyfish have no brain, heart or blood (tuhaf yaşam)",
+  "hayvan": "jellyfish",
+  "format": "tuhaf_yasam",
+  "mood": "mysterious",
+  "vurgu": {
+    "tr": "BEYİNSİZ!",
+    "en": "BRAINLESS!"
+  },
+  "kanca_yazisi": {
+    "tr": "Beyni yok, peki nasıl yaşıyor?",
+    "en": "No brain, so how?"
+  },
+  "sabit_yorum": {
+    "tr": "Beyni olmayan bir canlı sence ne hissedebilir? 👇",
+    "en": "What can a brainless animal feel? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "How does a jellyfish live without a brain or heart?",
+      "aciklama": "How does a jellyfish survive with no brain, heart or blood? NOAA and the Smithsonian say a simple nerve net senses light and smell, and oxygen passes straight through its cells.",
+      "hashtagler": [
+        "#jellyfish",
+        "#oceanlife",
+        "#animalfacts",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Denizanası beyni olmadan nasıl yaşıyor?",
+      "aciklama": "Denizanası beyni, kalbi ve kanı olmadan nasıl yaşıyor? NOAA'ya göre vücudu yaklaşık yüzde 95 su; Smithsonian'a göre basit bir sinir ağıyla çevresini algılıyor.",
+      "hashtagler": [
+        "#denizanası",
+        "#tuhafhayvanlar",
+        "#deniz",
+        "#bilgi",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://oceanservice.noaa.gov/facts/jellyfish.html",
+    "https://ocean.si.edu/node/109805"
+  ],
+  "bolumler": [
+    {
+      "arama": "jellyfish closeup",
+      "cumleler": [
+        {
+          "tr": "Bu denizanasının beyni yok.",
+          "en": "This jellyfish has no brain."
+        },
+        {
+          "tr": "Kalbi de yok, kanı da.",
+          "en": "No heart, no blood either."
+        }
+      ]
+    },
+    {
+      "arama": "jellyfish ocean",
+      "cumleler": [
+        {
+          "tr": "Vücudunun yaklaşık yüzde doksan beşi su.",
+          "en": "Its body is about 95 percent water."
+        }
+      ]
+    },
+    {
+      "arama": "jellyfish tentacles",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Peki nasıl hissediyor?",
+          "en": "So how does it sense anything?"
+        },
+        {
+          "tr": "Vücudunda basit bir sinir ağı var.",
+          "en": "Its body has a simple nerve net."
+        },
+        {
+          "tr": "Bu ağ, ışığı ve kokuyu algılıyor.",
+          "en": "That net detects light and smell."
+        }
+      ]
+    },
+    {
+      "arama": "jellyfish swimming",
+      "cumleler": [
+        {
+          "tr": "Oksijen ise hücrelerinden doğrudan içeri sızıyor.",
+          "en": "Oxygen simply slips in through its cells."
+        }
+      ]
+    },
+    {
+      "arama": "jellyfish dark",
+      "cumleler": [
+        {
+          "tr": "Ataları en az beş yüz milyon yıl önce yaşadı.",
+          "en": "Its ancestors lived at least 500 million years ago."
+        },
+        {
+          "tr": "Ve o günden beri, hâlâ beyni yok...",
+          "en": "And ever since, still no brain..."
+        }
+      ]
+    }
+  ]
+}
