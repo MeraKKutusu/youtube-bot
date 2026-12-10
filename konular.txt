@@ -79,13 +79,13 @@
 - [x] (deniz) Octopus squeezes through any hole bigger than its beak (tuhaf yaşam; hayvan: octopus) -> senaryolar/065-octopus-squeeze-hole.json (#63'ün yedeği) (iki denemede şelale, kurutulan ahtapot ve dijital kolaj geldi; onaylanmadı)
 - [x] (deniz) Jellyfish have no brain, heart or blood (tuhaf yaşam; hayvan: jellyfish) -> senaryolar/066-jellyfish-no-brain.json
 - [x] (deniz) Sea otters keep a favorite rock to smash shells (hayvan: otter) -> senaryolar/068-sea-otter-favorite-rock.json
-- [x] (deniz) Tiger sharks wait off Hawaii for albatross chicks' first flight (çatışma; hayvan: shark) -> senaryolar/067-tiger-shark-albatross-chicks.json
-- [x] (deniz) Shark skin is covered in tiny tooth-like scales (tuhaf yaşam; hayvan: shark) -> senaryolar/069-shark-skin-denticles.json
-- [ ] (deniz) Orcas off Spain and Portugal ram sailboat rudders (çatışma; hayvan: orca)
+- [x] (deniz) Tiger sharks wait off Hawaii for albatross chicks' first flight (çatışma; hayvan: shark) -> senaryolar/067-tiger-shark-albatross-chicks.json (iki denemede çocuklu köpekbalığı panosu, köpekbalığı maketi ve yelkenli kompoziti geldi; onaylanmadı)
+- [x] (deniz) Shark skin is covered in tiny tooth-like scales (tuhaf yaşam; hayvan: shark) -> senaryolar/069-shark-skin-denticles.json (iki denemede akvaryum balıkları, karanlık kare ve şnorkelci geldi; onaylanmadı)
+- [x] (deniz) Orcas off Spain and Portugal ram sailboat rudders (çatışma; hayvan: orca) -> senaryolar/070-orca-rudder-ramming.json (#67'nin yedeği)
 - [ ] (deniz) Lion's mane jellyfish tentacles can be longer than a blue whale (format: olcek; hayvan: jellyfish)
 - [ ] (deniz) Decorator crabs wear living sponges and algae as disguise (tuhaf yaşam; hayvan: crab)
 - [ ] (deniz) Octopus skin can sense light without the eyes (tuhaf yaşam; hayvan: octopus)
-- [ ] (kara) Crows gather around dead crows to learn about danger (tuhaf yaşam; hayvan: crow)
+- [x] (kara) Crows gather around dead crows to learn about danger (tuhaf yaşam; hayvan: crow) -> senaryolar/071-crow-funeral-danger.json (#69'un yedeği)
 - [ ] (kara) Most lion hunts end in failure (çatışma; hayvan: lion)
 - [ ] (kara) Yellowstone wolves vs bison: the riskiest prey (çatışma; hayvan: wolf)
 - [ ] (kara) Crocodile death roll tears prey apart (çatışma; hayvan: crocodile)

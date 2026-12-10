@@ -1,0 +1,111 @@
+{
+  "seri_no": 70,
+  "konu": "Orcas off Spain and Portugal ram sailboat rudders (çatışma; #67 köpekbalığının yedeği)",
+  "hayvan": "orca",
+  "format": "karsilasma",
+  "mood": "tense",
+  "ok": "sag-ust",
+  "vurgu": {
+    "tr": "AMANSIZ!",
+    "en": "RELENTLESS!"
+  },
+  "kanca_yazisi": {
+    "tr": "Dümene ne çarptı?",
+    "en": "What hit the rudder?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence orkalar bunu oyun için mi yapıyor? 👇",
+    "en": "Do you think the orcas are just playing? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Why orcas keep ramming sailboat rudders off Spain",
+      "aciklama": "Why do orcas off Spain and Portugal target sailboat rudders? More than 700 orca-boat interactions have been logged since 2020, and the IUCN lists this small group as critically endangered.",
+      "hashtagler": [
+        "#orca",
+        "#killerwhale",
+        "#oceanlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Orkalar yelkenlilerin dümenine neden çarpıyor?",
+      "aciklama": "Orkalar İspanya ve Portekiz açıklarında yelkenlilerin dümenine neden çarpıyor? 2020'den bu yana 700'den fazla orka-tekne karşılaşması kaydedildi; IUCN bu küçük grubu kritik tehlike altında sayıyor.",
+      "hashtagler": [
+        "#orka",
+        "#yırtıcıhayvanlar",
+        "#okyanus",
+        "#belgesel",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.livescience.com/animals/orcas/killer-whales-sink-another-boat-off-the-coast-of-spain-why-are-they-still-doing-this-after-6-years",
+    "https://www.npr.org/2023/06/13/1181693759/orcas-killer-whales-boat-attacks"
+  ],
+  "bolumler": [
+    {
+      "arama": "orca jumping",
+      "cumleler": [
+        {
+          "tr": "Bir yelkenli, İspanya açıklarında süzülüyor.",
+          "en": "A sailboat glides off the coast of Spain."
+        },
+        {
+          "tr": "Birden bir orka, dümene çarpıyor.",
+          "en": "Suddenly, an orca slams into the rudder."
+        }
+      ]
+    },
+    {
+      "arama": "orca attack",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Dümen parçalanıyor, tekne yönünü kaybediyor.",
+          "en": "The rudder breaks, and the boat can't steer."
+        }
+      ]
+    },
+    {
+      "arama": "orca swimming",
+      "cumleler": [
+        {
+          "tr": "Bu olaylar, iki bin yirmide başladı.",
+          "en": "These encounters began in 2020."
+        },
+        {
+          "tr": "O günden beri yüzlerce tekneyle karşılaştılar.",
+          "en": "Since then, they've met hundreds of boats."
+        }
+      ]
+    },
+    {
+      "arama": "orca ocean",
+      "cumleler": [
+        {
+          "tr": "Bazı tekneler battı.",
+          "en": "Some boats sank."
+        },
+        {
+          "tr": "Üstelik bu grupta elliden az orka var.",
+          "en": "And this group has fewer than fifty orcas."
+        }
+      ]
+    },
+    {
+      "arama": "orca pod",
+      "cumleler": [
+        {
+          "tr": "Bilim insanlarına göre gençler, bunu yetişkinlerden öğreniyor.",
+          "en": "Scientists think the young learn it from adults."
+        },
+        {
+          "tr": "Ufukta ise yeni bir yelken beliriyor...",
+          "en": "And on the horizon, a new sail appears..."
+        }
+      ]
+    }
+  ]
+}

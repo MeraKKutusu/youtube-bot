@@ -1,0 +1,111 @@
+{
+  "seri_no": 71,
+  "konu": "Crows gather around dead crows to learn about danger (tuhaf yaşam; #69 köpekbalığının yedeği)",
+  "hayvan": "crow",
+  "format": "tuhaf_yasam",
+  "mood": "mysterious",
+  "vurgu": {
+    "tr": "ÜRPERTİCİ!",
+    "en": "EERIE!"
+  },
+  "kanca_yazisi": {
+    "tr": "Ölü kargaya neden toplanıyorlar?",
+    "en": "Why do crows gather?"
+  },
+  "sabit_yorum": {
+    "tr": "Hiç bir karga sürüsünün bağrıştığını gördün mü? 👇",
+    "en": "Have you ever seen crows mob together? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Why crows gather around a dead crow",
+      "aciklama": "Why do crows crowd around a dead crow? Kaeli Swift at the University of Washington tested it with a mask and a taxidermied crow (Animal Behaviour, 2015).",
+      "hashtagler": [
+        "#crow",
+        "#birds",
+        "#animalfacts",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Kargalar ölü kargaya neden toplanır?",
+      "aciklama": "Kargalar ölü bir karganın etrafına neden toplanıyor? Washington Üniversitesi'nden Kaeli Swift, maske ve doldurulmuş bir kargayla yaptığı deneyi 2015'te Animal Behaviour dergisinde yayımladı.",
+      "hashtagler": [
+        "#karga",
+        "#tuhafhayvanlar",
+        "#hayvanlar",
+        "#vahşidoğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.kqed.org/science/1923458/youve-heard-of-a-murder-of-crows-how-about-a-crow-funeral",
+    "https://www.nationalgeographic.com/animals/article/151003-animals-science-crows-birds-culture-brains",
+    "https://digital.lib.washington.edu/researchworks/handle/1773/33178"
+  ],
+  "bolumler": [
+    {
+      "arama": "crow closeup",
+      "cumleler": [
+        {
+          "tr": "Yerde ölü bir karga yatıyor.",
+          "en": "A dead crow lies on the ground."
+        },
+        {
+          "tr": "Saniyeler içinde, yirmiden fazla karga bağırmaya başlıyor.",
+          "en": "Within seconds, more than twenty crows start calling."
+        }
+      ]
+    },
+    {
+      "arama": "crow flying",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Ama bu bir veda değil.",
+          "en": "But this isn't a farewell."
+        },
+        {
+          "tr": "Bir alarm.",
+          "en": "It's an alarm."
+        }
+      ]
+    },
+    {
+      "arama": "crow tree",
+      "cumleler": [
+        {
+          "tr": "Washington Üniversitesi'nden Kaeli Swift, bunu maskeyle test etti.",
+          "en": "Kaeli Swift of the University of Washington tested this with a mask."
+        },
+        {
+          "tr": "Elinde doldurulmuş bir karga taşıdı.",
+          "en": "She carried a taxidermied crow."
+        }
+      ]
+    },
+    {
+      "arama": "crow bird",
+      "cumleler": [
+        {
+          "tr": "Kargalar, maskeli kişiyi haftalarca hatırladı.",
+          "en": "The crows remembered the masked person for weeks."
+        },
+        {
+          "tr": "Olayı hiç görmeyenler bile ondan uzak durdu.",
+          "en": "Even crows that never saw it kept away."
+        }
+      ]
+    },
+    {
+      "arama": "crow black",
+      "cumleler": [
+        {
+          "tr": "Çünkü bir karga ölünce, bütün sürü öğreniyor...",
+          "en": "Because when one crow dies, the whole flock learns..."
+        }
+      ]
+    }
+  ]
+}
