@@ -1,0 +1,111 @@
+{
+  "seri_no": 74,
+  "konu": "Octopus skin can sense light without the eyes (tuhaf yaşam)",
+  "hayvan": "octopus",
+  "format": "tuhaf_yasam",
+  "mood": "mysterious",
+  "vurgu": {
+    "tr": "İNANILMAZ!",
+    "en": "INCREDIBLE!"
+  },
+  "kanca_yazisi": {
+    "tr": "Bu derinin sırrı ne?",
+    "en": "What is this skin hiding?"
+  },
+  "sabit_yorum": {
+    "tr": "Ahtapotun en şaşırtıcı yeteneği sence hangisi? 👇",
+    "en": "What's the octopus's most amazing ability? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Octopus skin can sense light without the eyes",
+      "aciklama": "How does an octopus sense light without its eyes? In 2015, UC Santa Barbara researchers found that isolated skin of the California two-spot octopus changes colour when light hits it.",
+      "hashtagler": [
+        "#octopus",
+        "#oceanlife",
+        "#animalfacts",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Ahtapot derisiyle ışığı nasıl hissediyor?",
+      "aciklama": "Ahtapot gözleri olmadan ışığı nasıl hissediyor? 2015'te Kaliforniya Üniversitesi Santa Barbara'daki araştırmacılar, Kaliforniya iki benekli ahtapotunun derisini inceledi.",
+      "hashtagler": [
+        "#ahtapot",
+        "#tuhafhayvanlar",
+        "#deniz",
+        "#bilgi",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://msi.ucsb.edu/news/seeing-without-eyes",
+    "https://www.nationalgeographic.com/science/article/octopuses-and-maybe-squid-can-sense-light-with-their-skin",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4448664"
+  ],
+  "bolumler": [
+    {
+      "arama": "octopus closeup eye",
+      "cumleler": [
+        {
+          "tr": "Bu ahtapotun derisi, ışığı hissedebiliyor.",
+          "en": "This octopus's skin can sense light."
+        },
+        {
+          "tr": "Hem de gözlerine hiç ihtiyaç duymadan.",
+          "en": "Without needing its eyes at all."
+        }
+      ]
+    },
+    {
+      "arama": "octopus color change",
+      "cumleler": [
+        {
+          "tr": "Kaliforniya'da bilim insanları, derisinden bir parça ayırdı.",
+          "en": "In California, scientists isolated a patch of its skin."
+        },
+        {
+          "tr": "Ne beyin vardı, ne de göz.",
+          "en": "No brain, no eyes."
+        }
+      ]
+    },
+    {
+      "arama": "octopus skin texture",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Sonra parçaya ışık tuttular.",
+          "en": "Then they shone light on it."
+        },
+        {
+          "tr": "Deri, kendi kendine renk değiştirdi.",
+          "en": "The skin changed colour on its own."
+        }
+      ]
+    },
+    {
+      "arama": "octopus underwater",
+      "cumleler": [
+        {
+          "tr": "En hızlı tepkiyi mavi ışığa verdi.",
+          "en": "It reacted fastest to blue light."
+        },
+        {
+          "tr": "Sırrı, gözdeki ışık proteininin deride de bulunması.",
+          "en": "The eye's light protein is in the skin too."
+        }
+      ]
+    },
+    {
+      "arama": "octopus reef",
+      "cumleler": [
+        {
+          "tr": "Kısacası ahtapot, gözünü kapatsa bile...",
+          "en": "So even with its eyes closed, an octopus..."
+        }
+      ]
+    }
+  ]
+}

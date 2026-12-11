@@ -1,0 +1,111 @@
+{
+  "seri_no": 72,
+  "konu": "Lion's mane jellyfish tentacles can be longer than a blue whale",
+  "hayvan": "jellyfish",
+  "format": "olcek",
+  "mood": "mysterious",
+  "ok": "sag-ust",
+  "vurgu": {
+    "tr": "DEV!",
+    "en": "GIANT!"
+  },
+  "kanca_yazisi": {
+    "tr": "Mavi balinadan da uzun mu?",
+    "en": "Longer than a blue whale?"
+  },
+  "sabit_yorum": {
+    "tr": "Denizde buna rastlasan ne yapardın? 👇",
+    "en": "What would you do if you met one at sea? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Lion's mane jellyfish: longer than a blue whale?",
+      "aciklama": "Can a lion's mane jellyfish be longer than a blue whale? The record specimen, washed up in Massachusetts Bay in 1870, had tentacles about 36.5 metres long.",
+      "hashtagler": [
+        "#jellyfish",
+        "#oceanlife",
+        "#sealife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Aslan yelesi denizanası mavi balinadan uzun mu?",
+      "aciklama": "Aslan yelesi denizanası mavi balinadan uzun olabilir mi? 1870'te Massachusetts Körfezi'nde karaya vuran rekor örneğin dokunaçları yaklaşık 36,5 metre ölçüldü.",
+      "hashtagler": [
+        "#denizanası",
+        "#denizcanlıları",
+        "#okyanus",
+        "#belgesel",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.guinnessworldrecords.com/world-records/70599-largest-jellyfish",
+    "https://www.britannica.com/animal/lions-mane-jellyfish"
+  ],
+  "bolumler": [
+    {
+      "arama": "jellyfish red tentacles",
+      "cumleler": [
+        {
+          "tr": "Bu, aslan yelesi denizanası.",
+          "en": "This is a lion's mane jellyfish."
+        },
+        {
+          "tr": "Dokunaçları, bir mavi balinadan uzun olabilir.",
+          "en": "Its tentacles can be longer than a blue whale."
+        }
+      ]
+    },
+    {
+      "arama": "jellyfish tentacles closeup",
+      "cumleler": [
+        {
+          "tr": "Kaydedilen en büyüğü, bin sekiz yüz yetmişte Massachusetts kıyısına vurdu.",
+          "en": "The largest on record washed up in Massachusetts in 1870."
+        }
+      ]
+    },
+    {
+      "arama": "jellyfish orange ocean",
+      "cumleler": [
+        {
+          "tr": "Gövdesi iki metreyi aşıyordu.",
+          "en": "Its bell was over two metres wide."
+        },
+        {
+          "tr": "Dokunaçları ise otuz altı metreydi.",
+          "en": "Its tentacles reached thirty-six metres."
+        }
+      ]
+    },
+    {
+      "arama": "jellyfish swimming",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Yani uç uca üç otobüs kadar.",
+          "en": "That's three buses end to end."
+        },
+        {
+          "tr": "Ve her dokunaç, iğneli zehir hücreleriyle dolu.",
+          "en": "And every tentacle is packed with stinging cells."
+        }
+      ]
+    },
+    {
+      "arama": "jellyfish dark water",
+      "cumleler": [
+        {
+          "tr": "Değen küçük canlılar felç oluyor.",
+          "en": "Small animals that touch them are paralysed."
+        },
+        {
+          "tr": "Ve bu canlı tuzağın adı...",
+          "en": "And this living trap is called..."
+        }
+      ]
+    }
+  ]
+}

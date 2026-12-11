@@ -1,0 +1,112 @@
+{
+  "seri_no": 75,
+  "konu": "Yellowstone wolves vs bison: the riskiest prey (çatışma)",
+  "hayvan": "wolf",
+  "format": "karsilasma",
+  "mood": "epic",
+  "ok": "sol-ust",
+  "vurgu": {
+    "tr": "TEHLİKELİ!",
+    "en": "DANGEROUS!"
+  },
+  "kanca_yazisi": {
+    "tr": "Kaç kurt gerekiyor?",
+    "en": "How many wolves needed?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence bu kavgayı kim kazanır? 👇",
+    "en": "Who do you think wins this fight? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Why wolves need a huge pack to take down a bison",
+      "aciklama": "How many wolves does it take to kill a bison? Yellowstone research published in 2014 found a single wolf has practically no chance against an adult bison.",
+      "hashtagler": [
+        "#wolf",
+        "#wildlife",
+        "#yellowstone",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Kurt sürüsü bizonu nasıl alt ediyor?",
+      "aciklama": "Bir bizonu yenmek için kaç kurt gerekiyor? Yellowstone'da yürütülen ve 2014'te yayımlanan araştırmaya göre tek bir kurdun yetişkin bizonu öldürme şansı neredeyse yok.",
+      "hashtagler": [
+        "#kurt",
+        "#yırtıcıhayvanlar",
+        "#hayvanlar",
+        "#doğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.usu.edu/today/story/more-the-merrier-larger-group-aids-wolves-bison-hunting",
+    "https://www.nps.gov/yell/learn/ys-24-1-understanding-the-limits-to-wolf-hunting-ability.htm"
+  ],
+  "bolumler": [
+    {
+      "arama": "wolf pack running snow",
+      "cumleler": [
+        {
+          "tr": "Bir kurt sürüsü, karda bir bizona yaklaşıyor.",
+          "en": "A wolf pack closes in on a bison in the snow."
+        },
+        {
+          "tr": "Erkek bir bizon, yaklaşık bir ton.",
+          "en": "A bull bison weighs about a ton."
+        }
+      ]
+    },
+    {
+      "arama": "wolf snarling teeth",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Tek bir kurdun, onu öldürme şansı neredeyse yok.",
+          "en": "A lone wolf has almost no chance of killing it."
+        }
+      ]
+    },
+    {
+      "arama": "wolf attack",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Bizon tekme atıyor, boynuz geçiriyor.",
+          "en": "The bison kicks and gores."
+        },
+        {
+          "tr": "Bazı kurtlar, bu kavgada ezilerek ölüyor.",
+          "en": "Some wolves are stomped to death."
+        }
+      ]
+    },
+    {
+      "arama": "wolf pack snow",
+      "cumleler": [
+        {
+          "tr": "Yellowstone'da bu, yıllarca izlendi.",
+          "en": "In Yellowstone, this was watched for years."
+        },
+        {
+          "tr": "Başarı, sürü büyüdükçe artıyor.",
+          "en": "Success grows as the pack grows."
+        },
+        {
+          "tr": "Ta ki on üç kurda kadar.",
+          "en": "Up to thirteen wolves."
+        }
+      ]
+    },
+    {
+      "arama": "wolf pack winter",
+      "cumleler": [
+        {
+          "tr": "Bu yüzden sürü, yeniden karda toplanıyor...",
+          "en": "So the pack gathers in the snow once more..."
+        }
+      ]
+    }
+  ]
+}

@@ -82,12 +82,12 @@
 - [x] (deniz) Tiger sharks wait off Hawaii for albatross chicks' first flight (çatışma; hayvan: shark) -> senaryolar/067-tiger-shark-albatross-chicks.json (iki denemede çocuklu köpekbalığı panosu, köpekbalığı maketi ve yelkenli kompoziti geldi; onaylanmadı)
 - [x] (deniz) Shark skin is covered in tiny tooth-like scales (tuhaf yaşam; hayvan: shark) -> senaryolar/069-shark-skin-denticles.json (iki denemede akvaryum balıkları, karanlık kare ve şnorkelci geldi; onaylanmadı)
 - [x] (deniz) Orcas off Spain and Portugal ram sailboat rudders (çatışma; hayvan: orca) -> senaryolar/070-orca-rudder-ramming.json (#67'nin yedeği)
-- [ ] (deniz) Lion's mane jellyfish tentacles can be longer than a blue whale (format: olcek; hayvan: jellyfish)
-- [ ] (deniz) Decorator crabs wear living sponges and algae as disguise (tuhaf yaşam; hayvan: crab)
-- [ ] (deniz) Octopus skin can sense light without the eyes (tuhaf yaşam; hayvan: octopus)
+- [x] (deniz) Lion's mane jellyfish tentacles can be longer than a blue whale (format: olcek; hayvan: jellyfish) -> senaryolar/072-lions-mane-jellyfish-length.json
+- [ ] (deniz) Decorator crabs wear living sponges and algae as disguise (tuhaf yaşam; hayvan: crab) (stok yok: denenmedi; süslenmiş yengeç stokta çok nadir, 'crab' etiketi kılıksız başka yengeçler getirir)
+- [x] (deniz) Octopus skin can sense light without the eyes (tuhaf yaşam; hayvan: octopus) -> senaryolar/074-octopus-skin-senses-light.json
 - [x] (kara) Crows gather around dead crows to learn about danger (tuhaf yaşam; hayvan: crow) -> senaryolar/071-crow-funeral-danger.json (#69'un yedeği) (iki denemede uzak/kırpık karga ve kargasız ağaç karesi geldi; onaylanmadı)
-- [ ] (kara) Most lion hunts end in failure (çatışma; hayvan: lion)
-- [ ] (kara) Yellowstone wolves vs bison: the riskiest prey (çatışma; hayvan: wolf)
+- [x] (kara) Most lion hunts end in failure (çatışma; hayvan: lion) -> senaryolar/073-lion-hunts-fail.json
+- [x] (kara) Yellowstone wolves vs bison: the riskiest prey (çatışma; hayvan: wolf) -> senaryolar/075-wolves-vs-bison.json
 - [ ] (kara) Crocodile death roll tears prey apart (çatışma; hayvan: crocodile)
 - [ ] (deniz) Starfish pushes its stomach out to digest prey outside its body (tuhaf yaşam; çatışma; hayvan: starfish)
 - [ ] (deniz) Manta rays have the largest brain of any fish (format: olcek; hayvan: ray)

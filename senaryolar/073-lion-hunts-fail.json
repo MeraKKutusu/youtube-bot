@@ -1,0 +1,106 @@
+{
+  "seri_no": 73,
+  "konu": "Most lion hunts end in failure (çatışma)",
+  "hayvan": "lion",
+  "format": "karsilasma",
+  "mood": "tense",
+  "vurgu": {
+    "tr": "BAŞARISIZ!",
+    "en": "FAILED!"
+  },
+  "kanca_yazisi": {
+    "tr": "Kral neden aç kalıyor?",
+    "en": "Why is the king hungry?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence en iyi avcı hangi hayvan? 👇",
+    "en": "Which animal do you think is the best hunter? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Why most lion hunts end in failure",
+      "aciklama": "Why do lions fail most of their hunts? In the Serengeti only about one hunt in four succeeds, and lions hunting alone do even worse.",
+      "hashtagler": [
+        "#lion",
+        "#wildlife",
+        "#predator",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Aslan avlarının çoğu neden başarısız oluyor?",
+      "aciklama": "Aslan avlarının çoğu neden başarısız oluyor? Serengeti'de aslanların avlarının yalnızca yaklaşık dörtte biri başarılı; tek başına avlanan aslan daha da zorlanıyor.",
+      "hashtagler": [
+        "#aslan",
+        "#yırtıcıhayvanlar",
+        "#hayvanlar",
+        "#vahşidoğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://ielc.libguides.com/sdzg/factsheets/lions/diet",
+    "https://www.discoverwildlife.com/animals/hunting-success-rates-how-predators-compare"
+  ],
+  "bolumler": [
+    {
+      "arama": "lion stalking grass",
+      "cumleler": [
+        {
+          "tr": "Bir dişi aslan, otların arasında sürünüyor.",
+          "en": "A lioness creeps through the grass."
+        },
+        {
+          "tr": "Hedefi, otlayan bir sürü.",
+          "en": "Her target is a grazing herd."
+        }
+      ]
+    },
+    {
+      "arama": "lion running",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Birden fırlıyor.",
+          "en": "Suddenly, she charges."
+        },
+        {
+          "tr": "Ama sürü dağılıyor ve av kaçıyor.",
+          "en": "But the herd scatters and the prey escapes."
+        }
+      ]
+    },
+    {
+      "arama": "lion face closeup",
+      "cumleler": [
+        {
+          "tr": "Serengeti'de aslan avlarının yalnızca yaklaşık dörtte biri başarılı.",
+          "en": "In the Serengeti, only about one lion hunt in four succeeds."
+        }
+      ]
+    },
+    {
+      "arama": "lion pride",
+      "cumleler": [
+        {
+          "tr": "Tek başına avlanan aslan daha da zorlanıyor.",
+          "en": "A lion hunting alone does even worse."
+        },
+        {
+          "tr": "Bu yüzden dişiler, birlikte pusu kuruyor.",
+          "en": "So the lionesses set ambushes together."
+        }
+      ]
+    },
+    {
+      "arama": "lion walking savanna",
+      "cumleler": [
+        {
+          "tr": "Ve aç kalan dişi, yeniden otlara sürünüyor...",
+          "en": "And the hungry lioness creeps back into the grass..."
+        }
+      ]
+    }
+  ]
+}
