@@ -46,7 +46,7 @@
   ],
   "bolumler": [
     {
-      "arama": "jellyfish red tentacles",
+      "arama": "jellyfish orange tentacles",
       "cumleler": [
         {
           "tr": "Bu, aslan yelesi denizanası.",
@@ -107,5 +107,8 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-242125"
   ]
 }

@@ -59,7 +59,7 @@
       ]
     },
     {
-      "arama": "octopus color change",
+      "arama": "octopus camouflage",
       "cumleler": [
         {
           "tr": "Kaliforniya'da bilim insanları, derisinden bir parça ayırdı.",
@@ -107,5 +107,10 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-390473",
+    "pixabay-f-3232758",
+    "pixabay-f-4454513"
   ]
 }
