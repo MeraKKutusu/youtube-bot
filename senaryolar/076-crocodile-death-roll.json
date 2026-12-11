@@ -1,0 +1,111 @@
+{
+  "seri_no": 76,
+  "konu": "Crocodile death roll tears prey apart (çatışma; #74 ahtapotun yedeği)",
+  "hayvan": "crocodile",
+  "format": "tek_bilgi",
+  "mood": "tense",
+  "vurgu": {
+    "tr": "VAHŞİ!",
+    "en": "SAVAGE!"
+  },
+  "kanca_yazisi": {
+    "tr": "Timsah neden dönüyor?",
+    "en": "Why does it spin?"
+  },
+  "sabit_yorum": {
+    "tr": "Timsahla göz göze gelsen ne yapardın? 👇",
+    "en": "What would you do face to face with a crocodile? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Why crocodiles spin when they grab their prey",
+      "aciklama": "Why does a crocodile spin after it bites? A 2019 study tested all 25 living crocodilian species and found the death roll in 24 of them.",
+      "hashtagler": [
+        "#crocodile",
+        "#predator",
+        "#wildlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Timsah avını neden dönerek parçalıyor?",
+      "aciklama": "Timsah avını yakalayınca neden kendi etrafında dönüyor? 2019'da yayımlanan bir araştırma, yaşayan 25 timsahgil türünün hepsini bu ölüm dönüşü için test etti.",
+      "hashtagler": [
+        "#timsah",
+        "#yırtıcıhayvanlar",
+        "#hayvanlar",
+        "#belgesel",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://eeps.utk.edu/?p=9157",
+    "https://sciencedaily.com/releases/2007/03/070326132754.htm"
+  ],
+  "bolumler": [
+    {
+      "arama": "crocodile open mouth",
+      "cumleler": [
+        {
+          "tr": "Bu timsah, avını yakaladığında neden dönüyor?",
+          "en": "Why does this crocodile spin when it catches prey?"
+        }
+      ]
+    },
+    {
+      "arama": "crocodile attack",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Çünkü timsah, çiğneyemez.",
+          "en": "Because a crocodile can't chew."
+        },
+        {
+          "tr": "Dişleri kesmek için değil, tutmak için.",
+          "en": "Its teeth grip, they don't slice."
+        }
+      ]
+    },
+    {
+      "arama": "crocodile water",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Bu yüzden avı ısırıyor ve tüm gövdesiyle dönüyor.",
+          "en": "So it bites and spins its whole body."
+        },
+        {
+          "tr": "Bu dönüş, eti parça parça koparıyor.",
+          "en": "The spin tears the meat into pieces."
+        }
+      ]
+    },
+    {
+      "arama": "crocodile teeth closeup",
+      "cumleler": [
+        {
+          "tr": "Yaşayan yirmi beş türün,",
+          "en": "Of the twenty-five living species,"
+        },
+        {
+          "tr": "yirmi dördü bu ölüm dönüşünü yapıyor.",
+          "en": "twenty-four perform this death roll."
+        }
+      ]
+    },
+    {
+      "arama": "crocodile swimming",
+      "cumleler": [
+        {
+          "tr": "Hiç öğretilmemiş yavrular bile, hemen dönmeye başlıyor.",
+          "en": "Even untaught hatchlings start rolling right away."
+        },
+        {
+          "tr": "Ve ilk lokmayı tuttukları an...",
+          "en": "And the moment they grab their first bite..."
+        }
+      ]
+    }
+  ]
+}
