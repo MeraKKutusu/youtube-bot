@@ -68,7 +68,7 @@
       ]
     },
     {
-      "arama": "crocodile water",
+      "arama": "crocodile river",
       "gerilim": true,
       "cumleler": [
         {
@@ -107,5 +107,9 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-136331",
+    "pixabay-v-10796"
   ]
 }
