@@ -59,7 +59,7 @@
       ]
     },
     {
-      "arama": "shark open mouth",
+      "arama": "shark mouth teeth",
       "gerilim": true,
       "cumleler": [
         {
@@ -73,7 +73,7 @@
       ]
     },
     {
-      "arama": "shark jaw",
+      "arama": "shark ocean underwater",
       "gerilim": true,
       "cumleler": [
         {
@@ -99,5 +99,9 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-156152",
+    "pixabay-v-338283"
   ]
 }

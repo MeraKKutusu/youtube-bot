@@ -58,7 +58,7 @@
       ]
     },
     {
-      "arama": "owl hunting",
+      "arama": "owl closeup",
       "cumleler": [
         {
           "tr": "Fare, kemikleriyle birlikte midesine iniyor.",
@@ -100,5 +100,8 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-272801"
   ]
 }
