@@ -1,3 +1,4 @@
 # Görsel kontrolden geçmiş, henüz Buffer'a onaylanmamış videolar (en eski en üstte). Bkz. CLAUDE.md → Kesintisiz yayın ve aylık stok.
 video-127-1-075-wolves-vs-bison
+video-135-1-079-ocean-geniuses-countdown
 video-133-1-078-grouper-moray-hunting-team

@@ -1,0 +1,103 @@
+{
+  "seri_no": 81,
+  "konu": "A shark can shed and regrow thousands of teeth in its lifetime (tuhaf yaşam; hayvan: shark; #77 denizyıldızının yedeği)",
+  "hayvan": "shark",
+  "format": "tuhaf_yasam",
+  "mood": "tense",
+  "vurgu": {
+    "tr": "SONSUZ!",
+    "en": "ENDLESS!"
+  },
+  "ok": "sag-ust",
+  "kanca_yazisi": {
+    "tr": "Dişleri hiç bitmiyor mu?",
+    "en": "Teeth that never end?"
+  },
+  "sabit_yorum": {
+    "tr": "Senin dişlerin de böyle yenilenseydi ne yapardın? 👇",
+    "en": "What if your teeth grew back like this? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Why a shark never runs out of teeth",
+      "aciklama": "Why do sharks never run out of teeth? London's Natural History Museum says some species go through 30,000 teeth in a lifetime.",
+      "hashtagler": [
+        "#shark",
+        "#weirdanimals",
+        "#ocean",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Köpekbalığının dişleri neden hiç bitmiyor?",
+      "aciklama": "Köpekbalığının dişleri düşünce ne oluyor? Londra Doğa Tarihi Müzesi'ne göre bazı türler ömrü boyunca 30.000 diş harcıyor.",
+      "hashtagler": [
+        "#köpekbalığı",
+        "#tuhafhayvanlar",
+        "#okyanus",
+        "#bilgi",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.nhm.ac.uk/discover/what-can-shark-teeth-tell-us.html",
+    "https://www.floridamuseum.ufl.edu/sharks/blog/a-sharks-infinite-regeneration-of-teeth/"
+  ],
+  "bolumler": [
+    {
+      "arama": "shark teeth closeup",
+      "cumleler": [
+        {
+          "tr": "Bu köpekbalığının dişleri hiç tükenmiyor.",
+          "en": "This shark's teeth never run out."
+        },
+        {
+          "tr": "Biri düşünce, arkadaki yerine geçiyor.",
+          "en": "When one falls, the one behind takes its place."
+        }
+      ]
+    },
+    {
+      "arama": "shark open mouth",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "On sıraya kadar diş dizisi var.",
+          "en": "Up to ten rows of teeth line its jaws."
+        },
+        {
+          "tr": "Sıralar, bir yürüyen bant gibi öne kayıyor.",
+          "en": "The rows slide forward like a conveyor belt."
+        }
+      ]
+    },
+    {
+      "arama": "shark jaw",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Yeni diş bazen bir günde yerine geliyor.",
+          "en": "A new tooth can arrive within a day."
+        },
+        {
+          "tr": "Bazı türler, ömrü boyunca otuz bin diş harcıyor.",
+          "en": "Some species go through thirty thousand teeth in a lifetime."
+        }
+      ]
+    },
+    {
+      "arama": "shark swimming",
+      "cumleler": [
+        {
+          "tr": "Bu yüzden en yaygın omurgalı fosili, köpekbalığı dişi.",
+          "en": "That's why the most common vertebrate fossil is a shark tooth."
+        },
+        {
+          "tr": "Ve şu an ağzındakiler de, yakında...",
+          "en": "And the ones in its mouth right now, soon..."
+        }
+      ]
+    }
+  ]
+}

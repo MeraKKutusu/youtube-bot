@@ -89,17 +89,17 @@
 - [x] (kara) Most lion hunts end in failure (çatışma; hayvan: lion) -> senaryolar/073-lion-hunts-fail.json
 - [x] (kara) Yellowstone wolves vs bison: the riskiest prey (çatışma; hayvan: wolf) -> senaryolar/075-wolves-vs-bison.json
 - [x] (kara) Crocodile death roll tears prey apart (çatışma; hayvan: crocodile) -> senaryolar/076-crocodile-death-roll.json (#74'ün yedeği)
-- [x] (deniz) Starfish pushes its stomach out to digest prey outside its body (tuhaf yaşam; çatışma; hayvan: starfish) -> senaryolar/077-starfish-stomach-outside.json
+- [x] (deniz) Starfish pushes its stomach out to digest prey outside its body (tuhaf yaşam; çatışma; hayvan: starfish) -> senaryolar/077-starfish-stomach-outside.json (iki denemede kumsalda minik denizyıldızı, orman manzarası ve sepette süs denizyıldızı geldi; onaylanmadı, yedeği #81)
 - [x] (deniz) Manta rays have the largest brain of any fish (format: olcek; hayvan: ray) -> senaryolar/079-ocean-geniuses-countdown.json (geri sayımın 1 numarası)
 - [x] (deniz) Groupers signal moray eels to hunt together (çatışma; hayvan: eel) -> senaryolar/078-grouper-moray-hunting-team.json
 - [x] (deniz) Shark Bay dolphins wear sea sponges on their beaks to forage (tuhaf yaşam; hayvan: dolphin) -> senaryolar/079-ocean-geniuses-countdown.json (geri sayımın 3 numarası)
-- [x] (deniz) Elephant seal bulls fight bloody battles on the beach (çatışma; hayvan: seal) -> senaryolar/080-elephant-seal-heavier-than-car.json
+- [x] (deniz) Elephant seal bulls fight bloody battles on the beach (çatışma; hayvan: seal) -> senaryolar/080-elephant-seal-heavier-than-car.json (iki denemede liman foku, deniz aslanı ve uzak koloni manzarası geldi; onaylanmadı, yedeği #82)
 - [ ] (deniz) Walruses haul themselves onto ice with their tusks (hayvan: walrus)
 - [ ] (kara) Bald eagles steal fish from ospreys in mid-air (çatışma; hayvan: eagle)
 - [ ] (kara) Giraffes fight by swinging their necks like hammers (çatışma; hayvan: giraffe)
 - [ ] (kara) Hibernating bears recycle their urine into protein (tuhaf yaşam; hayvan: bear)
 - [ ] (kara) Zebra stripes confuse biting flies (tuhaf yaşam; hayvan: zebra)
-- [ ] (deniz) A shark can shed and regrow thousands of teeth in its lifetime (tuhaf yaşam; hayvan: shark)
+- [x] (deniz) A shark can shed and regrow thousands of teeth in its lifetime (tuhaf yaşam; hayvan: shark) -> senaryolar/081-shark-endless-teeth.json (#77'nin yedeği)
 - [ ] (deniz) Orca mother Tahlequah carried her dead calf for 17 days in 2018 (tuhaf yaşam; hayvan: orca)
 - [ ] (deniz) All clownfish are born male; the dominant one becomes female (tuhaf yaşam; hayvan: clownfish)
 - [ ] (deniz) Tiger sharks crack sea turtle shells; turtles turn their shell to block the bite (çatışma; hayvan: turtle)
@@ -107,5 +107,5 @@
 - [ ] (deniz) Humpback whales carry hundreds of kilos of barnacles (parazit; tuhaf yaşam; hayvan: whale)
 - [ ] (kara) Hippo jaws open about 150 degrees (format: olcek; çatışma; hayvan: hippo)
 - [ ] (kara) Yellowstone wolves infected with Toxoplasma become bold pack leaders (parazit; çatışma; hayvan: wolf)
-- [ ] (kara) Owls swallow prey whole and cough up bone pellets (tuhaf yaşam; hayvan: owl)
+- [x] (kara) Owls swallow prey whole and cough up bone pellets (tuhaf yaşam; hayvan: owl) -> senaryolar/082-owl-pellet-bones.json (#80'in yedeği)
 - [ ] (kara) Grizzly bears fight for the best fishing spot at salmon waterfalls (çatışma; hayvan: bear)

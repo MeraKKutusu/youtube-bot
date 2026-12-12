@@ -1,0 +1,104 @@
+{
+  "seri_no": 82,
+  "konu": "Owls swallow prey whole and cough up bone pellets (tuhaf yaşam; hayvan: owl; #80 fil fokunun yedeği)",
+  "hayvan": "owl",
+  "format": "tek_bilgi",
+  "mood": "mysterious",
+  "vurgu": {
+    "tr": "TUHAF!",
+    "en": "BIZARRE!"
+  },
+  "kanca_yazisi": {
+    "tr": "Baykuş neden kusuyor?",
+    "en": "Why does it throw up?"
+  },
+  "sabit_yorum": {
+    "tr": "Okulda baykuş peleti açtın mı? 👇",
+    "en": "Did you ever dissect an owl pellet at school? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Why owls swallow prey whole and cough up the bones",
+      "aciklama": "Why does an owl cough up a ball of fur and bone? The Cornell Lab says owls typically cast one pellet a day, often from the same roost.",
+      "hashtagler": [
+        "#owl",
+        "#birds",
+        "#wildlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Baykuş avını neden bütün yutup kusuyor?",
+      "aciklama": "Baykuş neden kemik ve tüy dolu bir yumak kusuyor? Cornell Kuş Laboratuvarı'na göre baykuşlar genelde günde bir pelet çıkarıyor, çoğu zaman aynı tünekten.",
+      "hashtagler": [
+        "#baykuş",
+        "#tuhafhayvanlar",
+        "#hayvanlar",
+        "#doğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.audubon.org/magazine/what-owl-pellet",
+    "https://www.allaboutbirds.org/news/?p=15587"
+  ],
+  "bolumler": [
+    {
+      "arama": "owl eyes closeup",
+      "cumleler": [
+        {
+          "tr": "Bu baykuş, küçük avını neden bütün yutuyor?",
+          "en": "Why does this owl swallow small prey whole?"
+        },
+        {
+          "tr": "Çiğneyecek dişi yok.",
+          "en": "It has no teeth to chew."
+        }
+      ]
+    },
+    {
+      "arama": "owl hunting",
+      "cumleler": [
+        {
+          "tr": "Fare, kemikleriyle birlikte midesine iniyor.",
+          "en": "The mouse goes down, bones and all."
+        },
+        {
+          "tr": "Ama kemik, tüy ve dişleri sindiremiyor.",
+          "en": "But it can't digest bones, fur or teeth."
+        }
+      ]
+    },
+    {
+      "arama": "owl perched",
+      "cumleler": [
+        {
+          "tr": "İkinci mide, bunları sıkıştırıp bir yumak yapıyor.",
+          "en": "A second stomach packs them into a ball."
+        },
+        {
+          "tr": "Saatler sonra o yumağı ağzından çıkarıyor.",
+          "en": "Hours later, it coughs the ball up."
+        },
+        {
+          "tr": "Genelde günde bir tane.",
+          "en": "Usually one a day."
+        }
+      ]
+    },
+    {
+      "arama": "owl flying",
+      "cumleler": [
+        {
+          "tr": "İçinde avın kafatası bile sağlam duruyor.",
+          "en": "Inside, even the prey's skull stays intact."
+        },
+        {
+          "tr": "Sonra yeni bir av, yine tek lokmada...",
+          "en": "Then a new prey, again in one gulp..."
+        }
+      ]
+    }
+  ]
+}
