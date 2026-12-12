@@ -1,4 +1,3 @@
 # Görsel kontrolden geçmiş, henüz Buffer'a onaylanmamış videolar (en eski en üstte). Bkz. CLAUDE.md → Kesintisiz yayın ve aylık stok.
-video-127-1-073-lion-hunts-fail
-video-132-1-076-crocodile-death-roll
 video-127-1-075-wolves-vs-bison
+video-133-1-078-grouper-moray-hunting-team

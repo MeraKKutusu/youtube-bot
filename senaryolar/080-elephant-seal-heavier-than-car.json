@@ -48,7 +48,7 @@
   ],
   "bolumler": [
     {
-      "arama": "elephant seal closeup",
+      "arama": "elephant seal male",
       "cumleler": [
         {
           "tr": "En iri fil fokları, bir otomobilden ağır.",
@@ -61,7 +61,7 @@
       ]
     },
     {
-      "arama": "elephant seal fight",
+      "arama": "elephant seal fighting",
       "gerilim": true,
       "cumleler": [
         {
@@ -92,7 +92,7 @@
       ]
     },
     {
-      "arama": "elephant seal sand",
+      "arama": "elephant seal colony",
       "cumleler": [
         {
           "tr": "Üç aya kadar aç kalıyorlar.",
@@ -108,5 +108,10 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-171604",
+    "pixabay-v-205259",
+    "pixabay-v-231737"
   ]
 }

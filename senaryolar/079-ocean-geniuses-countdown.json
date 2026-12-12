@@ -48,7 +48,7 @@
   "bolumler": [
     {
       "hayvan": "dolphin",
-      "arama": "dolphin underwater",
+      "arama": "dolphin ocean wild",
       "cumleler": [
         {
           "tr": "Okyanusun üç dahisi.",
@@ -109,5 +109,8 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-30968"
   ]
 }

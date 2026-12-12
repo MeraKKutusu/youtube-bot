@@ -46,7 +46,7 @@
   ],
   "bolumler": [
     {
-      "arama": "starfish closeup",
+      "arama": "starfish underwater closeup",
       "cumleler": [
         {
           "tr": "Bu denizyıldızı, midesini ağzından dışarı çıkarıyor.",
@@ -59,7 +59,7 @@
       ]
     },
     {
-      "arama": "starfish mussel",
+      "arama": "starfish reef",
       "gerilim": true,
       "cumleler": [
         {
@@ -91,7 +91,7 @@
       ]
     },
     {
-      "arama": "starfish underwater",
+      "arama": "starfish seabed",
       "cumleler": [
         {
           "tr": "Kaliforniya'daki bir denizyıldızı, yılda seksene kadar midye yiyebiliyor.",
@@ -103,5 +103,10 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-234714",
+    "pixabay-v-234721",
+    "pixabay-v-297857"
   ]
 }
