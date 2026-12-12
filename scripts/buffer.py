@@ -3,7 +3,7 @@
 
 Komutlar:
   sirala   : kalite kontrolünden geçen videoyu ertesi günün boş slotuna
-             (gün bazlı saatler, bkz. GUN_SLOTLARI; Europe/Istanbul) iki kanala da planlar
+             (her gün 12:30 ve 21:30 Europe/Istanbul; Buffer'ın kayan 24 saat sınırına uyar) iki kanala da planlar
   kanallar : bağlı Buffer kanallarını listeler (kurulum kontrolü için)
 
 Ortam değişkenleri:
@@ -12,6 +12,7 @@ Ortam değişkenleri:
   BUFFER_YOUTUBE_KANAL    (isteğe bağlı; birden çok YouTube kanalı varsa adı)
   BUFFER_TIKTOK_KANAL     (isteğe bağlı; birden çok TikTok kanalı varsa adı)
   BUFFER_INSTAGRAM_KANAL  (isteğe bağlı; Instagram bağlıysa Reels olarak da paylaşılır)
+  BUFFER_GUNLUK_LIMIT     ("2" varsayılan = ücretsiz plan; kayan 24 saatteki en fazla gönderi)
   AI_ETIKETI              ("true" varsayılan; YouTube ve TikTok'ta "AI ile üretildi" işareti)
   YOUTUBE_KATEGORI        ("15" varsayılan = Pets & Animals)
 
@@ -29,20 +30,24 @@ from zoneinfo import ZoneInfo
 
 API = "https://api.buffer.com"
 SAAT_DILIMI = ZoneInfo("Europe/Istanbul")
-# Gün bazlı paylaşım saatleri (İstanbul). Kaynak: Buffer 2026 (1,8 M YouTube, 7,1 M TikTok
-# gönderisi: akşam 18-23 güçlü, Cuma 16-19 Shorts zirvesi, hafta sonu sabahı), PostEverywhere
-# 2026 Shorts çalışması (Pzt 10-13, Paz 8-11, Cuma 16-19 güçlü; 18-21 kalabalık) ve Türkiye'de
-# geç akşam telefon kullanımı. 2-3 hafta sonra kanalın kendi verisiyle gözden geçirilmeli.
-# weekday(): 0=Pazartesi ... 6=Pazar
-GUN_SLOTLARI = {
-    0: ((12, 30), (21, 30)),
-    1: ((12, 30), (21, 30)),
-    2: ((12, 30), (21, 30)),
-    3: ((12, 30), (21, 30)),
-    4: ((17, 30), (21, 30)),   # Cuma: Shorts'un en güçlü öğleden sonrası
-    5: ((11, 30), (21, 30)),   # Cumartesi: hafta sonu öğlesi
-    6: ((10, 30), (21, 30)),   # Pazar: hafta sonu sabahı
-}
+# Gün bazlı paylaşım saatleri (İstanbul). weekday(): 0=Pazartesi ... 6=Pazar
+#
+# ÖNEMLİ (12 Aralık 2026): Buffer ücretsiz planda YouTube kanalına **kayan 24 saatte en fazla 2**
+# gönderi izin veriyor (takvim günü değil). Eskiden Cuma 17:30/21:30 + Cumartesi 11:30 vardı;
+# Cumartesi 11:30'daki gönderi 24 saat içindeki 3. gönderi olduğu için YouTube'da düştü (#64).
+# Günde 2 gönderiyle bu sınıra hiç takılmamanın tek yolu her gün AYNI saatler: bir saat bir gün
+# öncekinden erken olursa o 24 saatte 3 gönderi olur. Bu yüzden her gün 12:30 ve 21:30.
+# slot_sec() ayrıca her adayı 24 saat penceresiyle denetler (bkz. limit_uygun); saatler ileride
+# değiştirilse bile sınırı aşan slot seçilmez.
+GUNLUK_SAATLER = ((12, 30), (21, 30))
+GUN_SLOTLARI = {g: GUNLUK_SAATLER for g in range(7)}
+PENCERE = timedelta(hours=24)
+# Kayan 24 saatteki en fazla gönderi. Ücretsiz plan: 2. Ücretli plana geçilirse GitHub'da
+# Variables → BUFFER_GUNLUK_LIMIT = 100 yapılır.
+try:
+    GUNLUK_LIMIT = max(1, int(os.environ.get("BUFFER_GUNLUK_LIMIT", "2")))
+except ValueError:
+    GUNLUK_LIMIT = 2
 SLOTLAR = GUN_SLOTLARI[0]  # geriye dönük uyumluluk
 EN_AZ_ONCE = timedelta(hours=2)   # slot en az bu kadar ileride olmalı
 
@@ -153,17 +158,42 @@ def kayit_ekle(yol, kayit):
         f.write(json.dumps(kayit, ensure_ascii=False) + "\n")
 
 
+def _zaman(iso):
+    try:
+        return datetime.fromisoformat(str(iso).replace("Z", "+00:00"))
+    except ValueError:
+        return None
+
+
+def limit_uygun(zamanlar, aday, limit=None, pencere=PENCERE):
+    """aday eklendiğinde, adayı içeren hiçbir 24 saatlik pencerede `limit`ten fazla gönderi olmamalı.
+
+    Pencere uçları dahil sayılmaz; tam 24 saat arayla gönderi serbesttir (her gün aynı saat).
+    Yalnızca adayı içeren pencereler denetlenir; geçmişteki bir sorun yeni slotları kilitlemez.
+    """
+    limit = limit or GUNLUK_LIMIT
+    ts = sorted(t for t in zamanlar if abs(t - aday) < pencere)
+    ts.append(aday)
+    ts.sort()
+    i = ts.index(aday)
+    # adayı içeren her (limit+1)'lik ardışık grup 24 saatten kısa sürede sığıyorsa sınır aşılır
+    for bas in range(max(0, i - limit), i + 1):
+        son = bas + limit
+        if son < len(ts) and ts[son] - ts[bas] < pencere:
+            return False
+    return True
+
+
 def slot_sec(kayitlar, simdi=None):
-    """Bugünden başlayarak o günün GUN_SLOTLARI saatlerinden ilk boş olanı (UTC) döndürür."""
+    """Bugünden başlayarak GUN_SLOTLARI saatlerinden, Buffer'ın kayan 24 saat sınırını aşmayan
+    ilk boş olanı (UTC) döndürür."""
     simdi = simdi or datetime.now(timezone.utc)
     dolu = {k.get("due_at") for k in kayitlar if k.get("durum") in ("planlandi", "kismi")}
-    gunluk = {}   # yerel tarih -> o gün planlı gönderi sayısı (saatler değişse de günde en fazla 2)
-    for iso in dolu:
-        try:
-            t = datetime.fromisoformat(str(iso).replace("Z", "+00:00")).astimezone(SAAT_DILIMI).date()
-        except ValueError:
-            continue
-        gunluk[t] = gunluk.get(t, 0) + 1
+    zamanlar = [t for t in (_zaman(i) for i in dolu) if t]
+    gunluk = {}   # yerel tarih -> o gün planlı gönderi sayısı
+    for t in zamanlar:
+        d = t.astimezone(SAAT_DILIMI).date()
+        gunluk[d] = gunluk.get(d, 0) + 1
     bugun = simdi.astimezone(SAAT_DILIMI).date()
     for gun in range(0, 31):   # bugün de olur (en az EN_AZ_ONCE ileride ise)
         tarih = bugun + timedelta(days=gun)
@@ -173,9 +203,12 @@ def slot_sec(kayitlar, simdi=None):
             yerel = datetime(tarih.year, tarih.month, tarih.day, saat, dakika, tzinfo=SAAT_DILIMI)
             utc = yerel.astimezone(timezone.utc)
             iso = utc.strftime("%Y-%m-%dT%H:%M:%S.000Z")
-            if iso not in dolu and utc - simdi >= EN_AZ_ONCE:
-                return iso, yerel
-    raise BufferHatasi("30 gün içinde boş slot bulunamadı")
+            if iso in dolu or utc - simdi < EN_AZ_ONCE:
+                continue
+            if not limit_uygun(zamanlar, utc):
+                continue
+            return iso, yerel
+    raise BufferHatasi("30 gün içinde Buffer'ın günlük sınırına uyan boş slot bulunamadı")
 
 
 def url_kontrol(url, deneme=6):

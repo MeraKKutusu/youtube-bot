@@ -13,8 +13,8 @@ Her gün 2 video: deniz ve vahşi doğa hayvanları hakkında az bilinen, şaş�
        kanca yazısı, ilk karede dev vurgu kelimesi + sarı ok, Pixabay görüntüleri, mood'a göre müzik ve efektler, -14 LUFS
   ↓    Kalite kontrolü: süre 24-45 sn, ses seviyesi, siyah kare, altyazı
   ↓    Geçerse: Release + kare özeti (kareler.jpg); Claude kareleri gözle kontrol eder,
-       uygunsa "Videoyu Onayla" ile Buffer'da sıradaki boş saate konur (Pzt-Per 12:30/21:30, Cuma 17:30/21:30,
-       Cmt 11:30/21:30, Paz 10:30/21:30)
+       uygunsa "Videoyu Onayla" ile Buffer'da sıradaki boş saate konur (her gün 12:30 ve 21:30; Buffer ücretsiz
+       planı YouTube'da kayan 24 saatte en fazla 2 gönderiye izin verdiği için saatler her gün aynı)
        Geçmezse: paylaşılmaz, sana GitHub Issue açılır
 Pazar  Haftalık özet Issue'su ("Bu hafta viral olanlar" bölümüyle)
 Pzt    Trend avcısı: YouTube'da son 30 günün en çok izlenen hayvan Shorts'larını tarar,
@@ -69,6 +69,7 @@ Ayarlar GitHub mobil uygulamasında yok; **tarayıcıdan github.com**'u kullan
 | `AI_ETIKETI` | `true` ya da `false` | YouTube/TikTok "AI ile üretildi" işareti (varsayılan `true`) |
 | `BUFFER_YOUTUBE_KANAL` | Buffer'daki kanal adı | Birden çok YouTube kanalın varsa |
 | `BUFFER_TIKTOK_KANAL` | Buffer'daki kanal adı | Birden çok TikTok kanalın varsa |
+| `BUFFER_GUNLUK_LIMIT` | `100` | Yalnızca Buffer'da ücretli plana geçersen (ücretsiz planda boş bırak = 2) |
 
 ### 4. Zamanlanmış görev
 Her sabah senaryoları yazan Claude görevi **claude.ai/code** → **Scheduled** bölümündedir.

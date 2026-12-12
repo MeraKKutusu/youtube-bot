@@ -71,7 +71,8 @@ olmadı. Kullanıcı aralıksız yayın ve **aylık planlama** istiyor. Buffer �
    `hazir.txt`'nin başına geri koy ve o gün başka onay deneme.
 7. **Bildirim:** Bütün denemelere rağmen Buffer sırası 2'nin altında kalırsa kullanıcıya bildir
    (hangi gün boş kalacak, neden). Stok 60'a ilk kez ulaşınca bir kez haber ver.
-8. Kullanıcı Buffer'da ücretli plana geçtiğini söylerse Buffer sırası hedefini 60'a çıkar,
+8. Kullanıcı Buffer'da ücretli plana geçtiğini söylerse GitHub Variables'a `BUFFER_GUNLUK_LIMIT=100`
+   eklemesini söyle, Buffer sırası hedefini 60'a çıkar,
    `hazir.txt`'yi kullanmayı bırak (her video doğrudan onaylanır).
 
 **Stokta bulunamayan hayvanlar (denendi, konu seçme):** sümük balığı (hagfish, #31), koni
@@ -180,6 +181,12 @@ milyonlarca Y saldı" hikâyeleri ise çoğunlukla tutmamış (1-20 B izlenme). 
   akrabasının) stokta bulunabilir olmasına dikkat et. #17 bombardıman böceğinde iki
   denemede de gerçek böcek gelmedi. Etiketinde `insect` geçen görseller sistemce
   reddedilir; `arama`ya `insect` yazma.
+- **Buffer'ın YouTube sınırı (12 Aralık 2026):** ücretsiz planda kanal başına **kayan 24 saatte en fazla 2**
+  gönderi. Eski hafta sonu saatleri (Cuma 17:30 → Cmt 11:30) 24 saatte 3 gönderi yaptı ve #64 YouTube'da
+  düştü. Bu yüzden saatler **her gün aynı** (12:30, 21:30): bir slot bir gün öncekinden erken olursa sınır
+  aşılır. `slot_sec` her adayı `limit_uygun` ile denetler. Saat değiştirirken yalnızca **ileriye** kaydır
+  ve her gün için aynı yap; Buffer'a elle gönderi ekleme (24 saat sayımına girer). "daily posting limit"
+  hatası gelirse videoyu YouTube'a elle yüklemesini kullanıcıya söyle (elle yükleme sayıma girmez).
 - Paylaşım saatlerini (`scripts/buffer.py` → `GUN_SLOTLARI`) 2-3 haftalık veri birikmeden
   değiştirme; ilk veri gece 00-01 aktifliği gösteriyor ama örnek çok küçük.
 

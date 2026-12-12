@@ -30,6 +30,7 @@ jobs:
       BUFFER_YOUTUBE_KANAL: ${{ vars.BUFFER_YOUTUBE_KANAL }}
       BUFFER_TIKTOK_KANAL: ${{ vars.BUFFER_TIKTOK_KANAL }}
       BUFFER_INSTAGRAM_KANAL: ${{ vars.BUFFER_INSTAGRAM_KANAL }}
+      BUFFER_GUNLUK_LIMIT: ${{ vars.BUFFER_GUNLUK_LIMIT }}
       AI_ETIKETI: ${{ vars.AI_ETIKETI }}
     steps:
       - uses: actions/checkout@v4
