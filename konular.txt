@@ -99,7 +99,7 @@
 - [ ] (kara) Giraffes fight by swinging their necks like hammers (çatışma; hayvan: giraffe)
 - [ ] (kara) Hibernating bears recycle their urine into protein (tuhaf yaşam; hayvan: bear)
 - [ ] (kara) Zebra stripes confuse biting flies (tuhaf yaşam; hayvan: zebra)
-- [x] (deniz) A shark can shed and regrow thousands of teeth in its lifetime (tuhaf yaşam; hayvan: shark) -> senaryolar/081-shark-endless-teeth.json (#77'nin yedeği)
+- [x] (deniz) A shark can shed and regrow thousands of teeth in its lifetime (tuhaf yaşam; hayvan: shark) -> senaryolar/081-shark-endless-teeth.json (#77'nin yedeği) (iki denemede akvaryumda vatoz, karanlık boş su ve şnorkelle yüzen insan geldi; onaylanmadı)
 - [ ] (deniz) Orca mother Tahlequah carried her dead calf for 17 days in 2018 (tuhaf yaşam; hayvan: orca)
 - [ ] (deniz) All clownfish are born male; the dominant one becomes female (tuhaf yaşam; hayvan: clownfish)
 - [ ] (deniz) Tiger sharks crack sea turtle shells; turtles turn their shell to block the bite (çatışma; hayvan: turtle)
