@@ -1,0 +1,107 @@
+{
+  "seri_no": 77,
+  "konu": "Starfish pushes its stomach out to digest prey outside its body (tuhaf yaşam; çatışma; hayvan: starfish)",
+  "hayvan": "starfish",
+  "format": "tuhaf_yasam",
+  "mood": "mysterious",
+  "vurgu": {
+    "tr": "KABUS!",
+    "en": "NIGHTMARE!"
+  },
+  "kanca_yazisi": {
+    "tr": "Midesini dışarı kusuyor!",
+    "en": "It throws up its stomach!"
+  },
+  "sabit_yorum": {
+    "tr": "Midye olsan nasıl kaçardın? 👇",
+    "en": "If you were a mussel, how would you escape? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Why a starfish pushes its stomach out of its body",
+      "aciklama": "How does a starfish eat a mussel it can't fit in its mouth? An adult ochre star off California can eat up to 80 mussels a year.",
+      "hashtagler": [
+        "#starfish",
+        "#weirdanimals",
+        "#ocean",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Denizyıldızı midesini neden dışarı çıkarıyor?",
+      "aciklama": "Denizyıldızı ağzına sığmayan midyeyi nasıl yiyor? Kaliforniya kıyılarında yetişkin bir denizyıldızı yılda 80'e kadar midye yiyebiliyor.",
+      "hashtagler": [
+        "#denizyıldızı",
+        "#tuhafhayvanlar",
+        "#deniz",
+        "#belgesel",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://utmsi.utexas.edu/science-and-the-sea/radio-program/liquid-lunch/",
+    "https://askdruniverse.wsu.edu/2022/12/01/how-do-starfish-eat/",
+    "https://www.smithsonianmag.com/smart-news/watch-from-inside-a-mussel-as-it-gets-eaten-by-a-distended-sea-star-stomach-54915597/"
+  ],
+  "bolumler": [
+    {
+      "arama": "starfish closeup",
+      "cumleler": [
+        {
+          "tr": "Bu denizyıldızı, midesini ağzından dışarı çıkarıyor.",
+          "en": "This starfish pushes its stomach out of its mouth."
+        },
+        {
+          "tr": "Hem de avının içine.",
+          "en": "Right into its prey."
+        }
+      ]
+    },
+    {
+      "arama": "starfish mussel",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Önce midyeye sarılıyor.",
+          "en": "First, it wraps around a mussel."
+        },
+        {
+          "tr": "Binlerce minik vantuz ayakla kabuğu çekiyor.",
+          "en": "Thousands of tiny suction feet pull the shell."
+        }
+      ]
+    },
+    {
+      "arama": "starfish rock",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Açılan aralık, bir kol için bile dar.",
+          "en": "The gap is too narrow even for an arm."
+        },
+        {
+          "tr": "Ama midesi sığıyor.",
+          "en": "But its stomach fits."
+        },
+        {
+          "tr": "Midye, kendi kabuğunun içinde eriyor.",
+          "en": "The mussel melts inside its own shell."
+        }
+      ]
+    },
+    {
+      "arama": "starfish underwater",
+      "cumleler": [
+        {
+          "tr": "Kaliforniya'daki bir denizyıldızı, yılda seksene kadar midye yiyebiliyor.",
+          "en": "One starfish in California can eat up to eighty mussels a year."
+        },
+        {
+          "tr": "Ve kabuk boşalınca, midesini geri yutuyor...",
+          "en": "And once the shell is empty, it swallows its stomach back..."
+        }
+      ]
+    }
+  ]
+}

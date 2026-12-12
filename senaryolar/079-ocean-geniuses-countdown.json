@@ -1,0 +1,113 @@
+{
+  "seri_no": 79,
+  "konu": "Top 3 ocean geniuses: sponge-wearing dolphins, coconut octopus, manta ray's big brain (format: geri_sayim)",
+  "hayvan": "manta ray",
+  "format": "geri_sayim",
+  "mood": "mysterious",
+  "vurgu": {
+    "tr": "DAHİ!",
+    "en": "GENIUS!"
+  },
+  "kanca_yazisi": {
+    "tr": "Bir numara bir balık mı?",
+    "en": "Is number one a fish?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence listeye hangi hayvan girmeliydi? 👇",
+    "en": "Which animal should have made the list? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "3 ocean geniuses: number one is a fish",
+      "aciklama": "Which ocean animals use tools and big brains? In Shark Bay, Australia, some dolphins forage with sea sponges on their beaks.",
+      "hashtagler": [
+        "#mantaray",
+        "#dolphin",
+        "#octopus",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Manta vatozu ve okyanusun 3 dahisi",
+      "aciklama": "Manta vatozu, yunus ve ahtapot: okyanusun dahileri neler yapıyor? Avustralya'nın Shark Bay körfezinde bazı yunuslar gagalarında sünger taşıyarak avlanıyor.",
+      "hashtagler": [
+        "#mantavatozu",
+        "#denizcanlıları",
+        "#okyanus",
+        "#bilgi",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.nationalgeographic.com/science/article/sponging-dolphins-keep-it-in-the-family",
+    "https://www.nationalgeographic.com/science/article/octopus-carries-around-coconut-shells-as-suits-of-armour",
+    "https://www.mantapacific.org/manta-brains",
+    "https://en.wikipedia.org/wiki/Manta_ray"
+  ],
+  "bolumler": [
+    {
+      "hayvan": "dolphin",
+      "arama": "dolphin underwater",
+      "cumleler": [
+        {
+          "tr": "Okyanusun üç dahisi.",
+          "en": "The ocean's three geniuses."
+        },
+        {
+          "tr": "Üç. Yunus.",
+          "en": "Three. The dolphin."
+        },
+        {
+          "tr": "Avustralya'da bazı yunuslar, gagalarında sünger taşıyarak avlanıyor.",
+          "en": "In Australia, some dolphins hunt carrying sponges on their beaks."
+        },
+        {
+          "tr": "Yavrular bunu annelerinden öğreniyor.",
+          "en": "Calves learn it from their mothers."
+        }
+      ]
+    },
+    {
+      "hayvan": "octopus",
+      "arama": "octopus closeup",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "İki. Ahtapot.",
+          "en": "Two. The octopus."
+        },
+        {
+          "tr": "Endonezya'da hindistan cevizi kabuklarını taşıyor.",
+          "en": "In Indonesia, it carries coconut shells around."
+        },
+        {
+          "tr": "Tehlikede içine girip kapanıyor.",
+          "en": "In danger, it hides inside and closes up."
+        }
+      ]
+    },
+    {
+      "hayvan": "manta ray",
+      "arama": "manta ray swimming",
+      "cumleler": [
+        {
+          "tr": "Ve bir numara... bir balık.",
+          "en": "And number one... is a fish."
+        },
+        {
+          "tr": "Manta vatozu.",
+          "en": "The manta ray."
+        },
+        {
+          "tr": "İncelenen tüm balıklar arasında en büyük beyin onda.",
+          "en": "Of all fish studied, it has the largest brain."
+        },
+        {
+          "tr": "Yani bu listeye bir balık da giriyor...",
+          "en": "So even a fish makes the list..."
+        }
+      ]
+    }
+  ]
+}

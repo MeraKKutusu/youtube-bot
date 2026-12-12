@@ -1,0 +1,106 @@
+{
+  "seri_no": 78,
+  "konu": "Groupers signal moray eels to hunt together (çatışma; hayvan: eel)",
+  "hayvan": "moray eel",
+  "format": "karsilasma",
+  "mood": "tense",
+  "vurgu": {
+    "tr": "KURNAZ!",
+    "en": "CUNNING!"
+  },
+  "ok": "sag-ust",
+  "kanca_yazisi": {
+    "tr": "Balık mürene ne dedi?",
+    "en": "What did the fish say?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence hangisi daha kurnaz, lahos mu müren mi? 👇",
+    "en": "Who is smarter, the grouper or the moray? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "A grouper shakes its head and a moray eel joins the hunt",
+      "aciklama": "Why does a grouper shake its head at a moray eel? In the Red Sea, groupers caught about five times more prey per hour with a moray partner.",
+      "hashtagler": [
+        "#morayeel",
+        "#predators",
+        "#ocean",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Müren ve lahos birlikte nasıl avlanıyor?",
+      "aciklama": "Lahos balığı mürene başını sallayınca ne oluyor? Kızıldeniz'deki gözlemlerde lahoslar, müren ortağıyla saatte yaklaşık beş kat fazla av yakaladı.",
+      "hashtagler": [
+        "#müren",
+        "#yırtıcıhayvanlar",
+        "#okyanus",
+        "#doğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1750927",
+    "https://www.nationalgeographic.com/science/article/groupers-use-gestures-to-recruit-morays-for-hunting-team-ups"
+  ],
+  "bolumler": [
+    {
+      "arama": "moray eel open mouth",
+      "cumleler": [
+        {
+          "tr": "Bir lahos, mağaradaki müren balığına yüzdü.",
+          "en": "A grouper swam up to a moray in its cave."
+        },
+        {
+          "tr": "Ve başını sallamaya başladı.",
+          "en": "And started shaking its head."
+        }
+      ]
+    },
+    {
+      "arama": "moray eel reef",
+      "cumleler": [
+        {
+          "tr": "Bu bir davetti.",
+          "en": "It was an invitation."
+        },
+        {
+          "tr": "Müren deliğinden çıktı.",
+          "en": "The moray left its hole."
+        },
+        {
+          "tr": "Birlikte ava başladılar.",
+          "en": "They started hunting together."
+        }
+      ]
+    },
+    {
+      "arama": "moray eel coral",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Av kayalara kaçınca, müren peşinden içeri dalıyor.",
+          "en": "When prey flees into the rocks, the moray goes in after it."
+        },
+        {
+          "tr": "Açıkta kalanı lahos kapıyor.",
+          "en": "Whatever bolts into the open, the grouper grabs."
+        }
+      ]
+    },
+    {
+      "arama": "moray eel closeup",
+      "cumleler": [
+        {
+          "tr": "Kızıldeniz'deki gözlemlerde lahos, mürenle beş kat fazla av yakaladı.",
+          "en": "In the Red Sea, groupers caught five times more prey with a moray."
+        },
+        {
+          "tr": "Bu yüzden av saklanınca, yine mürenin kapısına gidiyor...",
+          "en": "So when prey hides, it goes back to the moray's door..."
+        }
+      ]
+    }
+  ]
+}

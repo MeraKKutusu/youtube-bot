@@ -1,0 +1,112 @@
+{
+  "seri_no": 80,
+  "konu": "Elephant seal bulls fight bloody battles on the beach (çatışma; format: olcek; hayvan: seal)",
+  "hayvan": "elephant seal",
+  "format": "olcek",
+  "mood": "epic",
+  "vurgu": {
+    "tr": "CANAVAR!",
+    "en": "MONSTER!"
+  },
+  "ok": "sol-ust",
+  "kanca_yazisi": {
+    "tr": "Bir arabadan ağır mı?",
+    "en": "Heavier than a car?"
+  },
+  "sabit_yorum": {
+    "tr": "Üç ay aç kalabilir miydin? 👇",
+    "en": "Could you go three months without food? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Elephant seal bulls can outweigh a car and fight bloody battles",
+      "aciklama": "How heavy is a bull elephant seal? NOAA says fully grown males can weigh nearly 2,000 kg and fast through the breeding season.",
+      "hashtagler": [
+        "#elephantseal",
+        "#wildlife",
+        "#ocean",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Fil foku bir otomobilden ağır mı?",
+      "aciklama": "Fil foku ne kadar ağır, kumsalda neden kanlı kavgalar ediyor? NOAA'ya göre tam büyümüş erkekler yaklaşık 2 tona ulaşabiliyor.",
+      "hashtagler": [
+        "#filfoku",
+        "#denizcanlıları",
+        "#deniz",
+        "#belgesel",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.fisheries.noaa.gov/species/northern-elephant-seal",
+    "https://www.nps.gov/subjects/islandofthebluedolphins/elephant-seal.htm",
+    "https://parks.ca.gov/?page_id=1115",
+    "https://www.pbs.org/wnet/nature/blog/elephant-seal-fact-sheet"
+  ],
+  "bolumler": [
+    {
+      "arama": "elephant seal closeup",
+      "cumleler": [
+        {
+          "tr": "En iri fil fokları, bir otomobilden ağır.",
+          "en": "The biggest elephant seals outweigh a car."
+        },
+        {
+          "tr": "Yaklaşık iki ton.",
+          "en": "About two tons."
+        }
+      ]
+    },
+    {
+      "arama": "elephant seal fight",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Kışın kumsallarda savaş başlıyor.",
+          "en": "In winter, war breaks out on the beaches."
+        },
+        {
+          "tr": "Erkekler göğüs göğüse çarpışıyor.",
+          "en": "Males slam chest to chest."
+        },
+        {
+          "tr": "Pek çok kavga kanla bitiyor.",
+          "en": "Many fights end in blood."
+        }
+      ]
+    },
+    {
+      "arama": "elephant seal beach",
+      "cumleler": [
+        {
+          "tr": "Boyunlarındaki kalın, nasırlı deri bir kalkan.",
+          "en": "Thick, calloused skin on the neck is a shield."
+        },
+        {
+          "tr": "Üstelik bu sürede hiç yemek yemiyorlar.",
+          "en": "And during all this, they don't eat."
+        }
+      ]
+    },
+    {
+      "arama": "elephant seal sand",
+      "cumleler": [
+        {
+          "tr": "Üç aya kadar aç kalıyorlar.",
+          "en": "They fast for up to three months."
+        },
+        {
+          "tr": "Ağırlıklarının üçte birinden fazlasını kaybedebiliyorlar.",
+          "en": "They can lose over a third of their weight."
+        },
+        {
+          "tr": "Sonra denizde yine şişmanlayıp dönüyorlar...",
+          "en": "Then they fatten up at sea and come back..."
+        }
+      ]
+    }
+  ]
+}
