@@ -94,7 +94,7 @@
       ]
     },
     {
-      "arama": "giraffe male savanna",
+      "arama": "giraffe male walking",
       "cumleler": [
         {
           "tr": "En uzun boyunlu erkek her zaman kazanmıyor.",
@@ -106,5 +106,8 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-81466"
   ]
 }
