@@ -46,7 +46,7 @@
   ],
   "bolumler": [
     {
-      "arama": "bear face closeup",
+      "arama": "brown bear head",
       "cumleler": [
         {
           "tr": "Bu ayı, aylarca hiç idrar yapmayacak.",
@@ -109,5 +109,8 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-43109"
   ]
 }
