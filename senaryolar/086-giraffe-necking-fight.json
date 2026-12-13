@@ -1,0 +1,110 @@
+{
+  "seri_no": 86,
+  "konu": "Giraffes fight by swinging their necks like hammers (çatışma; hayvan: giraffe)",
+  "hayvan": "giraffe",
+  "format": "karsilasma",
+  "mood": "epic",
+  "vurgu": {
+    "tr": "ŞİDDETLİ!",
+    "en": "BRUTAL!"
+  },
+  "ok": "sol-ust",
+  "kanca_yazisi": {
+    "tr": "Neden boyunla dövüşüyor?",
+    "en": "Why fight with necks?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence bu düelloyu kim kazanır, uzun boyunlu mu? 👇",
+    "en": "Who wins — the longest neck? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Giraffes fight by swinging their necks like sledgehammers",
+      "aciklama": "How do male giraffes fight? They brace their legs and swing necks weighing about 272 kg, striking with their ossicones.",
+      "hashtagler": [
+        "#giraffe",
+        "#animalfights",
+        "#wildlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Zürafa kavgası: boyunlar balyoz gibi",
+      "aciklama": "Zürafa kavgası nasıl olur, erkekler neden boyunlarını savurur? San Diego Hayvanat Bahçesi'ne göre bir zürafa boynu yaklaşık 272 kilo.",
+      "hashtagler": [
+        "#zürafa",
+        "#hayvankavgası",
+        "#hayvanlar",
+        "#belgesel",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.nationalgeographic.com/science/article/giraffe-necks-not-for-sex",
+    "https://animals.sandiegozoo.org/node/66"
+  ],
+  "bolumler": [
+    {
+      "arama": "giraffe fighting",
+      "cumleler": [
+        {
+          "tr": "İki erkek zürafa karşı karşıya.",
+          "en": "Two male giraffes face off."
+        },
+        {
+          "tr": "Silahları, boyunları.",
+          "en": "Their weapons: their necks."
+        }
+      ]
+    },
+    {
+      "arama": "giraffe fight neck",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Bacaklarını sabitliyorlar.",
+          "en": "They brace their legs."
+        },
+        {
+          "tr": "Ve boyunlarını balyoz gibi savuruyorlar.",
+          "en": "And swing their necks like sledgehammers."
+        },
+        {
+          "tr": "Darbeyi kafadaki boynuzlar indiriyor.",
+          "en": "The horns on their heads deliver the blow."
+        }
+      ]
+    },
+    {
+      "arama": "giraffe head closeup",
+      "cumleler": [
+        {
+          "tr": "Bir zürafa boynu yaklaşık iki yüz yetmiş kilo.",
+          "en": "A giraffe's neck weighs about 270 kilos."
+        },
+        {
+          "tr": "Yaşlandıkça kafataslarında kalsiyum birikiyor.",
+          "en": "As males age, calcium builds up on their skulls."
+        },
+        {
+          "tr": "Bu bir kask gibi koruyor.",
+          "en": "It protects like a helmet."
+        }
+      ]
+    },
+    {
+      "arama": "giraffe male savanna",
+      "cumleler": [
+        {
+          "tr": "En uzun boyunlu erkek her zaman kazanmıyor.",
+          "en": "The longest neck doesn't always win."
+        },
+        {
+          "tr": "Bu yüzden her yeni rakiple, yine...",
+          "en": "So with every new rival, again..."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "seri_no": 84,
+  "konu": "Bald eagles steal fish from ospreys in mid-air (çatışma; hayvan: eagle)",
+  "hayvan": "bald eagle",
+  "format": "karsilasma",
+  "mood": "tense",
+  "vurgu": {
+    "tr": "HAYDUT!",
+    "en": "BANDIT!"
+  },
+  "kanca_yazisi": {
+    "tr": "Balığı kim kaptı?",
+    "en": "Who stole the fish?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence hırsızlık da bir av taktiği mi? 👇",
+    "en": "Is stealing just another hunting tactic? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Bald eagles steal fish from ospreys in mid-air",
+      "aciklama": "Why does a bald eagle chase an osprey? Cornell Lab notes bald eagles divebomb ospreys carrying fish, and Benjamin Franklin complained about it in 1784.",
+      "hashtagler": [
+        "#baldeagle",
+        "#birdsofprey",
+        "#wildlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Ak başlı kartal balığı kimden çalıyor?",
+      "aciklama": "Ak başlı kartal neden balık kartalını kovalıyor? Benjamin Franklin 26 Ocak 1784'te kızına yazdığı mektupta bu huyu anlattı.",
+      "hashtagler": [
+        "#akbaşlıkartal",
+        "#yırtıcıhayvanlar",
+        "#hayvanlar",
+        "#vahşidoğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.allaboutbirds.org/news/?p=12456",
+    "https://annotation.blogs.archives.gov/2020/11/25/talking-turkey",
+    "https://www.pbs.org/wnet/nature/blog/a-nation-of-eagles-and-turkeys"
+  ],
+  "bolumler": [
+    {
+      "arama": "bald eagle closeup",
+      "cumleler": [
+        {
+          "tr": "Bir balık kartalı, sudan avını kaptı.",
+          "en": "An osprey snatched a fish from the water."
+        },
+        {
+          "tr": "Ama yukarıda bir ak başlı kartal bekliyordu.",
+          "en": "But a bald eagle was waiting above."
+        }
+      ]
+    },
+    {
+      "arama": "bald eagle flying attack",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Kartal pike yapıyor.",
+          "en": "The eagle dives."
+        },
+        {
+          "tr": "Havada kovalıyor, sıkıştırıyor.",
+          "en": "It chases and harasses in mid-air."
+        },
+        {
+          "tr": "Balık kartalı sonunda avı bırakıyor.",
+          "en": "The osprey finally drops its catch."
+        }
+      ]
+    },
+    {
+      "arama": "bald eagle fish",
+      "cumleler": [
+        {
+          "tr": "Ve ganimet artık onun.",
+          "en": "And the prize is now the eagle's."
+        }
+      ]
+    },
+    {
+      "arama": "bald eagle portrait",
+      "cumleler": [
+        {
+          "tr": "1784'te Benjamin Franklin bu huyu yazdı.",
+          "en": "In 1784, Benjamin Franklin wrote about this habit."
+        },
+        {
+          "tr": "Kartalı kötü ahlaklı bir kuş saydı.",
+          "en": "He called it a bird of bad moral character."
+        },
+        {
+          "tr": "Ve bir sonraki balık kartalı da...",
+          "en": "And the next osprey, too..."
+        }
+      ]
+    }
+  ]
+}

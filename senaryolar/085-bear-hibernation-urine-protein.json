@@ -1,0 +1,113 @@
+{
+  "seri_no": 85,
+  "konu": "Hibernating bears recycle their urine into protein (tuhaf yaşam; hayvan: bear)",
+  "hayvan": "bear",
+  "format": "tek_bilgi",
+  "mood": "mysterious",
+  "vurgu": {
+    "tr": "GİZEMLİ!",
+    "en": "MYSTERIOUS!"
+  },
+  "kanca_yazisi": {
+    "tr": "Aylarca tuvalet yok mu?",
+    "en": "No bathroom for months?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence kış uykusunun en zor kısmı ne? 👇",
+    "en": "What's the hardest part of hibernation? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Hibernating bears turn their urine back into protein",
+      "aciklama": "Where does a hibernating bear's urine go? Researchers found bears break down urea and use it to build amino acids.",
+      "hashtagler": [
+        "#bear",
+        "#hibernation",
+        "#wildlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Ayı kış uykusunda neden idrar yapmaz?",
+      "aciklama": "Ayı kış uykusunda aylarca idrar yapmadan nasıl yaşıyor? Katmai Ulusal Parkı'na göre uykudaki ayının kalbi dakikada yalnızca 8-10 kez atıyor.",
+      "hashtagler": [
+        "#ayı",
+        "#tuhafhayvanlar",
+        "#hayvanlar",
+        "#doğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.nps.gov/katm/blogs/Hibernation-in-Bears.htm",
+    "https://www.gi.alaska.edu/alaska-science-forum/bothering-sleeping-bear",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3767665"
+  ],
+  "bolumler": [
+    {
+      "arama": "bear face closeup",
+      "cumleler": [
+        {
+          "tr": "Bu ayı, aylarca hiç idrar yapmayacak.",
+          "en": "This bear won't urinate for months."
+        },
+        {
+          "tr": "Kış uykusu beş altı ay sürebiliyor.",
+          "en": "Hibernation can last five to six months."
+        }
+      ]
+    },
+    {
+      "arama": "bear snow",
+      "cumleler": [
+        {
+          "tr": "Ne yemek var, ne su.",
+          "en": "No food, no water."
+        },
+        {
+          "tr": "Kalbi dakikada sekiz on kez atıyor.",
+          "en": "Its heart beats eight to ten times a minute."
+        }
+      ]
+    },
+    {
+      "arama": "bear forest",
+      "cumleler": [
+        {
+          "tr": "Peki idrar nereye gidiyor?",
+          "en": "So where does the urine go?"
+        },
+        {
+          "tr": "Mesane onu geri emiyor.",
+          "en": "The bladder absorbs it back."
+        },
+        {
+          "tr": "İçindeki üre parçalanıyor.",
+          "en": "The urea inside is broken down."
+        },
+        {
+          "tr": "Ve yeniden proteine dönüşüyor.",
+          "en": "And turned back into protein."
+        }
+      ]
+    },
+    {
+      "arama": "bear walking",
+      "cumleler": [
+        {
+          "tr": "Kasları erimiyor, kemikleri zayıflamıyor.",
+          "en": "Its muscles don't waste, its bones don't weaken."
+        },
+        {
+          "tr": "Yalnızca yağ yakıyor.",
+          "en": "It burns only fat."
+        },
+        {
+          "tr": "Ve kış gelince yine...",
+          "en": "And when winter comes again..."
+        }
+      ]
+    }
+  ]
+}

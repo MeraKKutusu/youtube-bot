@@ -1,0 +1,112 @@
+{
+  "seri_no": 83,
+  "konu": "Walruses haul themselves onto ice with their tusks (hayvan: walrus)",
+  "hayvan": "walrus",
+  "format": "tuhaf_yasam",
+  "mood": "epic",
+  "vurgu": {
+    "tr": "DEV!",
+    "en": "GIANT!"
+  },
+  "ok": "sag-ust",
+  "kanca_yazisi": {
+    "tr": "Dişleriyle mi yürüyor?",
+    "en": "Walking on its teeth?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence bu dişler en çok ne işe yarıyor? 👇",
+    "en": "What do you think these tusks are best for? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Walruses haul onto ice with their tusks",
+      "aciklama": "Why is the walrus called the tooth-walker? AMNH says walruses hook their tusks into ice floes to haul themselves out of the water.",
+      "hashtagler": [
+        "#walrus",
+        "#arcticanimals",
+        "#ocean",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Mors neden dişleriyle yürüyor?",
+      "aciklama": "Mors dişleriyle nasıl yürüyor, buzun üstüne nasıl çıkıyor? Amerikan Doğa Tarihi Müzesi'ne göre bilimsel adı Odobenus, \"dişle yürüyen\" anlamına geliyor.",
+      "hashtagler": [
+        "#mors",
+        "#tuhafhayvanlar",
+        "#deniz",
+        "#belgesel",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://amnh.org/exhibitions/permanent/ocean-life/walrus",
+    "https://www.adfg.alaska.gov/index.cfm?adfg=walrus.main",
+    "https://www.pbs.org/wnet/nature/blog/walrus-fact-sheet",
+    "https://www.nationalgeographic.com/animals/mammals/facts/walrus"
+  ],
+  "bolumler": [
+    {
+      "arama": "walrus tusks closeup",
+      "cumleler": [
+        {
+          "tr": "Bu mors, dişleriyle yürüyor.",
+          "en": "This walrus walks on its teeth."
+        },
+        {
+          "tr": "Bilimsel adı bile bunu söylüyor: dişle yürüyen.",
+          "en": "Even its scientific name says it: tooth-walker."
+        }
+      ]
+    },
+    {
+      "arama": "walrus ice",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Peki buzun üstüne nasıl çıkıyor?",
+          "en": "So how does it climb onto the ice?"
+        },
+        {
+          "tr": "Dişlerini buza kanca gibi geçiriyor.",
+          "en": "It hooks its tusks into the ice."
+        },
+        {
+          "tr": "Sonra iki tona varan gövdesini sudan çekiyor.",
+          "en": "Then hauls a body of up to two tons out of the water."
+        }
+      ]
+    },
+    {
+      "arama": "walrus male tusks",
+      "cumleler": [
+        {
+          "tr": "Bu dişler aslında köpek dişi.",
+          "en": "These tusks are actually canine teeth."
+        },
+        {
+          "tr": "Neredeyse bir metreye kadar uzuyor.",
+          "en": "They can grow almost a meter long."
+        },
+        {
+          "tr": "Erkekler onlarla düello da yapıyor.",
+          "en": "Males also duel with them."
+        }
+      ]
+    },
+    {
+      "arama": "walrus herd",
+      "cumleler": [
+        {
+          "tr": "Üstelik dişleri ömür boyu uzuyor.",
+          "en": "And the tusks keep growing for life."
+        },
+        {
+          "tr": "Yani bu dev, gerçekten...",
+          "en": "So this giant really..."
+        }
+      ]
+    }
+  ]
+}
