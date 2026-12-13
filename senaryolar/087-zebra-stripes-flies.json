@@ -85,7 +85,7 @@
       ]
     },
     {
-      "arama": "zebra herd",
+      "arama": "zebra grazing",
       "cumleler": [
         {
           "tr": "2019'da İngiltere'de bir çiftlikte denendi.",
@@ -105,5 +105,8 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-81467"
   ]
 }
