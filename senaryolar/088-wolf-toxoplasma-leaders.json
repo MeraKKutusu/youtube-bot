@@ -1,0 +1,103 @@
+{
+  "seri_no": 88,
+  "konu": "Yellowstone wolves infected with Toxoplasma become bold pack leaders (parazit; çatışma; hayvan: wolf) (#85 ayının yedeği)",
+  "hayvan": "wolf",
+  "format": "tuhaf_yasam",
+  "mood": "tense",
+  "vurgu": {
+    "tr": "CESUR!",
+    "en": "FEARLESS!"
+  },
+  "ok": "sag-ust",
+  "kanca_yazisi": {
+    "tr": "Kurdu parazit mi yönetiyor?",
+    "en": "Is a parasite in charge?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence lideri parazit mi seçiyor? 👇",
+    "en": "Is the parasite choosing the leader? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "A parasite may push Yellowstone wolves to become pack leaders",
+      "aciklama": "Can a parasite change a wolf? In Yellowstone, wolves infected with Toxoplasma were 46 times more likely to become pack leaders.",
+      "hashtagler": [
+        "#wolf",
+        "#parasite",
+        "#yellowstone",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Kurt ve parazit: Yellowstone'un cesur liderleri",
+      "aciklama": "Kurdun beynindeki parazit onu lider yapabilir mi? Yellowstone'da Toxoplasma taşıyan kurtların sürüden ayrılma ihtimali 11 kat daha yüksek çıktı.",
+      "hashtagler": [
+        "#kurt",
+        "#parazit",
+        "#hayvanlar",
+        "#vahşidoğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.umt.edu/news/2022/12/120222wolf.php",
+    "https://www.scientificamerican.com/article/mind-control-parasite-makes-wolves-effective-pack-leaders/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9691632"
+  ],
+  "bolumler": [
+    {
+      "arama": "wolf eyes closeup",
+      "cumleler": [
+        {
+          "tr": "Bu kurdun beyninde bir parazit var.",
+          "en": "There's a parasite in this wolf's brain."
+        },
+        {
+          "tr": "Ve onu daha cesur yapıyor olabilir.",
+          "en": "And it may be making it bolder."
+        }
+      ]
+    },
+    {
+      "arama": "wolf running",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Yellowstone'da kurtlar yaklaşık 27 yıl izlendi.",
+          "en": "Yellowstone's wolves were tracked for about 27 years."
+        },
+        {
+          "tr": "Parazit taşıyanlar sürüden on bir kat daha sık ayrıldı.",
+          "en": "Infected wolves were 11 times likelier to leave the pack."
+        }
+      ]
+    },
+    {
+      "arama": "wolf pack",
+      "cumleler": [
+        {
+          "tr": "Sürü lideri olma ihtimalleri ise kırk altı kat.",
+          "en": "And 46 times likelier to become pack leaders."
+        }
+      ]
+    },
+    {
+      "arama": "wolf snow",
+      "cumleler": [
+        {
+          "tr": "Parazitin adı Toxoplasma.",
+          "en": "The parasite is called Toxoplasma."
+        },
+        {
+          "tr": "Kurtlara büyük ihtimalle pumalardan geçiyor.",
+          "en": "Wolves most likely catch it from cougars."
+        },
+        {
+          "tr": "Ve her yeni lider, belki de...",
+          "en": "And every new leader, perhaps..."
+        }
+      ]
+    }
+  ]
+}

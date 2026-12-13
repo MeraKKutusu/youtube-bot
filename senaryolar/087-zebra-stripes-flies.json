@@ -1,0 +1,109 @@
+{
+  "seri_no": 87,
+  "konu": "Zebra stripes confuse biting flies (tuhaf yaşam; hayvan: zebra) (#83 morsun yedeği)",
+  "hayvan": "zebra",
+  "format": "tek_bilgi",
+  "mood": "fun",
+  "vurgu": {
+    "tr": "ŞAŞIRTICI!",
+    "en": "SURPRISING!"
+  },
+  "kanca_yazisi": {
+    "tr": "Çizgiler kimi kandırıyor?",
+    "en": "Who do the stripes fool?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence çizgilerin başka bir işi var mı? 👇",
+    "en": "Do the stripes do anything else? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Why do zebras have stripes? Biting flies can't land",
+      "aciklama": "Why are zebras striped? In a 2019 PLOS ONE study, hardly any horseflies landed on horses wearing striped coats.",
+      "hashtagler": [
+        "#zebra",
+        "#animalfacts",
+        "#wildlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Zebra neden çizgili? Cevap küçük bir düşman",
+      "aciklama": "Zebra neden çizgili, çizgiler kimi kandırıyor? 2019'da İngiltere'de bir çiftlikte Tim Caro ve Martin How bunu at sinekleriyle denedi.",
+      "hashtagler": [
+        "#zebralar",
+        "#tuhafhayvanlar",
+        "#hayvanlar",
+        "#bilgi",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.ucdavis.edu/news/how-zebra-stripes-disrupt-flies-flight-patterns",
+    "https://www.pbs.org/wgbh/nova/article/zebra-stripes-keep-flies-at-bay/?amp=1",
+    "https://www.axios.com/2019/02/21/zebra-stripes-confuse-biting-flies"
+  ],
+  "bolumler": [
+    {
+      "arama": "zebra head closeup",
+      "cumleler": [
+        {
+          "tr": "Zebra neden çizgili?",
+          "en": "Why do zebras have stripes?"
+        },
+        {
+          "tr": "Bilim insanlarına göre cevap, küçük bir düşman.",
+          "en": "Scientists say the answer is a tiny enemy."
+        }
+      ]
+    },
+    {
+      "arama": "zebra running",
+      "cumleler": [
+        {
+          "tr": "Kan emen at sinekleri.",
+          "en": "Blood-sucking horseflies."
+        },
+        {
+          "tr": "Zebraya yaklaşıyorlar ama konamıyorlar.",
+          "en": "They approach the zebra but can't land."
+        }
+      ]
+    },
+    {
+      "arama": "zebra stripes",
+      "cumleler": [
+        {
+          "tr": "Çizgiler onları şaşırtıyor.",
+          "en": "The stripes confuse them."
+        },
+        {
+          "tr": "Sinekler ya yanından geçiyor ya da çarpıyor.",
+          "en": "Flies either fly past or bump into it."
+        }
+      ]
+    },
+    {
+      "arama": "zebra herd",
+      "cumleler": [
+        {
+          "tr": "2019'da İngiltere'de bir çiftlikte denendi.",
+          "en": "It was tested on a farm in Britain in 2019."
+        },
+        {
+          "tr": "Atlara çizgili örtü giydirildi.",
+          "en": "Horses were dressed in striped coats."
+        },
+        {
+          "tr": "Sinekler bu atlara da neredeyse hiç konamadı.",
+          "en": "Flies could hardly land on them either."
+        },
+        {
+          "tr": "Peki şimdi söyle...",
+          "en": "So now, tell me..."
+        }
+      ]
+    }
+  ]
+}
