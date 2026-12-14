@@ -47,7 +47,7 @@
   ],
   "bolumler": [
     {
-      "arama": "clownfish anemone closeup",
+      "arama": "clownfish closeup",
       "cumleler": [
         {
           "tr": "Palyaço balıkları erkek olarak doğar.",
@@ -111,5 +111,8 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-225004"
   ]
 }

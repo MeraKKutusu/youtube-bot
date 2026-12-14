@@ -46,7 +46,7 @@
   ],
   "bolumler": [
     {
-      "arama": "orca jumping",
+      "arama": "orca breaching",
       "cumleler": [
         {
           "tr": "Bu anne orka, yavrusunu bırakmadı.",
@@ -59,7 +59,7 @@
       ]
     },
     {
-      "arama": "orca swimming",
+      "arama": "orca wild ocean",
       "cumleler": [
         {
           "tr": "Yıl 2018, Kuzeybatı Pasifik.",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "arama": "orca ocean",
+      "arama": "orca swimming sea",
       "cumleler": [
         {
           "tr": "Ölü yavruyu tam on yedi gün taşıdı.",
@@ -85,7 +85,7 @@
       ]
     },
     {
-      "arama": "orca group swimming",
+      "arama": "orca tail ocean",
       "cumleler": [
         {
           "tr": "Pek çok bilim insanı bunu yas olarak yorumladı.",
@@ -98,7 +98,7 @@
       ]
     },
     {
-      "arama": "orca wild ocean",
+      "arama": "orca ocean",
       "cumleler": [
         {
           "tr": "2024'te bir yavrusu daha öldü.",
@@ -113,6 +113,10 @@
   ],
   "haric": [
     "pixabay-f-1062475",
-    "pixabay-f-74081"
+    "pixabay-f-2434064",
+    "pixabay-f-74081",
+    "pixabay-v-110312",
+    "pixabay-v-110314",
+    "pixabay-v-244904"
   ]
 }
