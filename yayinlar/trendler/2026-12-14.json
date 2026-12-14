@@ -1,0 +1,269 @@
+{
+  "tarih": "2026-12-14",
+  "kota": 808,
+  "toplanan": 389,
+  "incelenen": 106,
+  "hayvanli": 24,
+  "konular": [
+    {
+      "hayvan": "Tiger",
+      "tur": "kara",
+      "izlenme": 13965181,
+      "video": 2,
+      "kanal": 2,
+      "durum": "kullanildi"
+    },
+    {
+      "hayvan": "Elephant",
+      "tur": "kara",
+      "izlenme": 6331023,
+      "video": 3,
+      "kanal": 3,
+      "durum": "kullanildi"
+    },
+    {
+      "hayvan": "Octopus",
+      "tur": "deniz",
+      "izlenme": 2743923,
+      "video": 2,
+      "kanal": 2,
+      "durum": "kullanildi"
+    },
+    {
+      "hayvan": "Shark",
+      "tur": "deniz",
+      "izlenme": 1192608,
+      "video": 3,
+      "kanal": 3,
+      "durum": "kullanildi"
+    },
+    {
+      "hayvan": "Whale",
+      "tur": "deniz",
+      "izlenme": 387304,
+      "video": 4,
+      "kanal": 4,
+      "durum": "kullanildi"
+    }
+  ],
+  "kaliplar": [
+    {
+      "kalip": "soru",
+      "ad": "Soruyla açılış",
+      "sablon": "Bu hayvan neden ...? / Sence ... ne yapar?",
+      "oran": 0.58,
+      "kat": 1.34,
+      "video": 14
+    },
+    {
+      "kalip": "unlem",
+      "ad": "Ünlem / büyük harf vurgusu",
+      "sablon": "Kısa ve tek kelimelik vurgu",
+      "oran": 0.21,
+      "kat": 1.12,
+      "video": 5
+    },
+    {
+      "kalip": "sayi",
+      "ad": "Sayıyla somutluk",
+      "sablon": "3 kalp, 1 ton, 400 yıl gibi tek ve net bir sayı",
+      "oran": 0.12,
+      "kat": 0.23,
+      "video": 3
+    }
+  ],
+  "en_cok": [
+    {
+      "baslik": "How Do Tigers Take a Bath? 🐅😱",
+      "kanal": "FACT S",
+      "izlenme": 12948396,
+      "tarih": "2026-12-06",
+      "hayvan": "Tiger",
+      "dil": "en"
+    },
+    {
+      "baslik": "How Elephants Drink Water! 🐘💦#shorts #facts",
+      "kanal": "Xara Shorts",
+      "izlenme": 4220389,
+      "tarih": "2026-12-07",
+      "hayvan": "Elephant",
+      "dil": "en"
+    },
+    {
+      "baslik": "This is how wolves protect their entire pack. #wolves #wolvespack #wildlife #animalfacts #shorts",
+      "kanal": "Mindset  Mastery",
+      "izlenme": 3690163,
+      "tarih": "2026-11-28",
+      "hayvan": "Wolf",
+      "dil": "en"
+    },
+    {
+      "baslik": "Spy octopus saves his coconut octopus friend from sharks 🐙 #shorts #octopus",
+      "kanal": "That Good News Girl",
+      "izlenme": 2529816,
+      "tarih": "2026-11-16",
+      "hayvan": "Octopus",
+      "dil": "en"
+    },
+    {
+      "baslik": "Saved a Jellyfish... She Returned with a Deep Sea Treasure!#usa #shorts",
+      "kanal": "Wonder Wild",
+      "izlenme": 2022749,
+      "tarih": "2026-11-20",
+      "hayvan": "Jellyfish",
+      "dil": "en"
+    },
+    {
+      "baslik": "How Honey Badgers Survive Venom Strong Enough To Drop Elephants #shorts",
+      "kanal": "UltraMinds",
+      "izlenme": 1126203,
+      "tarih": "2026-11-24",
+      "hayvan": "Elephant",
+      "dil": "en"
+    },
+    {
+      "baslik": "Tiger Suddenly Comes Towards You! 🐅😱 #shorts #youtubeshorts #facts",
+      "kanal": "DearFact 1M",
+      "izlenme": 1016785,
+      "tarih": "2026-12-11",
+      "hayvan": "Tiger",
+      "dil": "en"
+    },
+    {
+      "baslik": "How An Elephant Trunk Works 🤔#shorts #elephant #animalfacts #sciencefacts #wildlife #tamilfacts",
+      "kanal": "Ps Interesting Facts",
+      "izlenme": 984431,
+      "tarih": "2026-12-08",
+      "hayvan": "Elephant",
+      "dil": "en"
+    },
+    {
+      "baslik": "Whale sharks drink so much water 😱🐋 #shorts",
+      "kanal": "Facts Create ",
+      "izlenme": 854793,
+      "tarih": "2026-12-09",
+      "hayvan": "Shark",
+      "dil": "en"
+    },
+    {
+      "baslik": "30 Haathi Jitna Bhaari? Blue Whale Ke Facts 🐋 #Shorts",
+      "kanal": "GyanLab 2D",
+      "izlenme": 599346,
+      "tarih": "2026-11-23",
+      "hayvan": "Blue whale",
+      "dil": "en"
+    },
+    {
+      "baslik": "Shark apna bachha kaise paida karti hai? 🦈🤯 #shorts  #facts  #ocean",
+      "kanal": "crazyunifacts ",
+      "izlenme": 314335,
+      "tarih": "2026-11-20",
+      "hayvan": "Shark",
+      "dil": "en"
+    },
+    {
+      "baslik": "How Male Seahorses Give Birth to 1,500 Babies",
+      "kanal": "Mowzo Guy",
+      "izlenme": 276300,
+      "tarih": "2026-12-07",
+      "hayvan": "Seahorse",
+      "dil": "en"
+    },
+    {
+      "baslik": "Octopus Never Forget His Friend ♥️ #shorts",
+      "kanal": "ShreeRam-facts",
+      "izlenme": 214107,
+      "tarih": "2026-12-09",
+      "hayvan": "Octopus",
+      "dil": "en"
+    },
+    {
+      "baslik": "How Do Whales Feed Their Babies Underwater 😱  #facts #education #shorts",
+      "kanal": "FactGle",
+      "izlenme": 202589,
+      "tarih": "2026-11-30",
+      "hayvan": "Whale",
+      "dil": "en"
+    },
+    {
+      "baslik": "Sea otters sleep tethered… to a forest 🦦",
+      "kanal": "Rygy",
+      "izlenme": 108309,
+      "tarih": "2026-11-30",
+      "hayvan": "Sea otter",
+      "dil": "en"
+    },
+    {
+      "baslik": "Don’t Touch Whale Barnacles! ⚠️",
+      "kanal": "Fact7x",
+      "izlenme": 89097,
+      "tarih": "2026-12-11",
+      "hayvan": "Whale",
+      "dil": "en"
+    },
+    {
+      "baslik": "Why Do Male Seahorses Give Birth? 🐴🌊 #shorts",
+      "kanal": "Goldfish3D",
+      "izlenme": 72503,
+      "tarih": "2026-12-06",
+      "hayvan": "Seahorse",
+      "dil": "en"
+    },
+    {
+      "baslik": "How to Survive Being Swallowed by a Whale 🐋 #shorts",
+      "kanal": "Survive This",
+      "izlenme": 59238,
+      "tarih": "2026-12-07",
+      "hayvan": "Whale",
+      "dil": "en"
+    },
+    {
+      "baslik": "Bilim İnsanları Neden Okyanusa Timsah Attı? 🧪 #ilginç #bilim #shorts",
+      "kanal": "VAY CANINA!",
+      "izlenme": 47787,
+      "tarih": "2026-11-25",
+      "hayvan": "Crocodile",
+      "dil": "tr"
+    },
+    {
+      "baslik": "Jaguar vs Leopar: Kim Kazanır? 🐆 #shorts",
+      "kanal": "Halil Ergin",
+      "izlenme": 45606,
+      "tarih": "2026-11-18",
+      "hayvan": "Leopard",
+      "dil": "tr"
+    },
+    {
+      "baslik": "🔥👹el gran maja vs bloop-unidentified deep sea-ningen-worm-blue whale#shorts#viral#music#monster#the",
+      "kanal": "ADEB Apple DXP",
+      "izlenme": 42448,
+      "tarih": "2026-12-09",
+      "hayvan": "Blue whale",
+      "dil": "en"
+    },
+    {
+      "baslik": "Balina Ölünce Ne Olur? Deniz Canlıları Belgeseli",
+      "kanal": "Bilgi Ağacı",
+      "izlenme": 36380,
+      "tarih": "2026-12-02",
+      "hayvan": "Whale",
+      "dil": "tr"
+    },
+    {
+      "baslik": "This Fish Lives Inside a Sea Cucumber's BUTT 😳 #shorts",
+      "kanal": "Bugaga Facts",
+      "izlenme": 26233,
+      "tarih": "2026-12-12",
+      "hayvan": "Sea cucumber",
+      "dil": "en"
+    },
+    {
+      "baslik": "This Shark Had Dozens of Babies. Only 2 Came Out. 🦈",
+      "kanal": "Feral Frame",
+      "izlenme": 23480,
+      "tarih": "2026-12-04",
+      "hayvan": "Shark",
+      "dil": "en"
+    }
+  ]
+}
