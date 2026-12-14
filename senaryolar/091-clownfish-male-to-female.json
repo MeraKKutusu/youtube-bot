@@ -1,0 +1,115 @@
+{
+  "seri_no": 91,
+  "konu": "All clownfish are born male; the dominant one becomes female (tuhaf yaşam; hayvan: clownfish)",
+  "hayvan": "clownfish",
+  "format": "tuhaf_yasam",
+  "mood": "mysterious",
+  "vurgu": {
+    "tr": "İNANILMAZ!",
+    "en": "INCREDIBLE!"
+  },
+  "kanca_yazisi": {
+    "tr": "Baba neden anneye dönüşüyor?",
+    "en": "Why does dad become mom?"
+  },
+  "sabit_yorum": {
+    "tr": "Bunu biliyor muydun? 👇",
+    "en": "Did you know this? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Clownfish are all born male. Then one changes",
+      "aciklama": "Why does a male clownfish turn female? In Red Sea clownfish, researchers saw the change begin in the brain.",
+      "hashtagler": [
+        "#clownfish",
+        "#weirdanimals",
+        "#ocean",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Palyaço balığı neden erkekken dişi olur?",
+      "aciklama": "Palyaço balığı neden erkekken dişiye dönüşür? Kızıldeniz palyaço balığı üzerinde yapılan bir araştırma, değişimin nerede başladığını gösterdi.",
+      "hashtagler": [
+        "#palyaçobalığı",
+        "#tuhafhayvanlar",
+        "#deniz",
+        "#bilgi",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/clown-anemonefish/",
+    "https://evolution.berkeley.edu/evolibrary/article/fishtree_07",
+    "https://utmsi.utexas.edu/science-and-the-sea/print-article/when-changing-sex-improves-survival/",
+    "https://www.nature.com/articles/srep35461"
+  ],
+  "bolumler": [
+    {
+      "arama": "clownfish anemone closeup",
+      "cumleler": [
+        {
+          "tr": "Palyaço balıkları erkek olarak doğar.",
+          "en": "Clownfish are born male."
+        },
+        {
+          "tr": "Hepsi.",
+          "en": "All of them."
+        }
+      ]
+    },
+    {
+      "arama": "clownfish anemone",
+      "cumleler": [
+        {
+          "tr": "Bir anemonda en büyük balık dişidir.",
+          "en": "In an anemone, the biggest fish is female."
+        },
+        {
+          "tr": "Onun eşi ise ikinci büyük erkek.",
+          "en": "Her mate is the second-largest male."
+        }
+      ]
+    },
+    {
+      "arama": "clownfish swimming",
+      "cumleler": [
+        {
+          "tr": "Ama dişi ölürse ne olur?",
+          "en": "But what if she dies?"
+        },
+        {
+          "tr": "Eşi, dişiye dönüşür.",
+          "en": "Her mate turns female."
+        }
+      ]
+    },
+    {
+      "arama": "clownfish reef",
+      "cumleler": [
+        {
+          "tr": "Sıradaki erkek de büyüyüp yeni eş olur.",
+          "en": "The next male grows into the new mate."
+        },
+        {
+          "tr": "Kızıldeniz'deki bir araştırmada şaşırtıcı bir şey görüldü.",
+          "en": "A Red Sea study found something surprising."
+        }
+      ]
+    },
+    {
+      "arama": "clownfish closeup",
+      "cumleler": [
+        {
+          "tr": "Dönüşüm önce beyinde başladı.",
+          "en": "The change started in the brain."
+        },
+        {
+          "tr": "Yaklaşık iki haftada, üreme organlarından önce.",
+          "en": "In about two weeks, before the sex organs."
+        }
+      ]
+    }
+  ]
+}

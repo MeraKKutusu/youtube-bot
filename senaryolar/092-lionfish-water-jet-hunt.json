@@ -1,0 +1,113 @@
+{
+  "seri_no": 92,
+  "konu": "Lionfish venomous spines and their invasion of the Atlantic (çatışma; hayvan: lionfish)",
+  "hayvan": "lionfish",
+  "format": "karsilasma",
+  "mood": "tense",
+  "vurgu": {
+    "tr": "ZEHİRLİ!",
+    "en": "VENOMOUS!"
+  },
+  "ok": "sol-ust",
+  "kanca_yazisi": {
+    "tr": "Avına ne püskürtüyor?",
+    "en": "What is it spraying?"
+  },
+  "sabit_yorum": {
+    "tr": "Denizde bununla karşılaşsan ne yapardın? 👇",
+    "en": "What would you do if you met one? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Lionfish spray jets of water at their prey",
+      "aciklama": "What does a lionfish spray at its prey? Researchers in the Bahamas filmed lionfish blowing jets of water at small fish.",
+      "hashtagler": [
+        "#lionfish",
+        "#venomous",
+        "#ocean",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Aslan balığı avına ne püskürtüyor?",
+      "aciklama": "Aslan balığı avını nasıl tuzağa düşürüyor? Bahamalar'da araştırmacılar onun küçük balıklara su püskürttüğünü gözledi.",
+      "hashtagler": [
+        "#aslanbalığı",
+        "#zehirlihayvanlar",
+        "#deniz",
+        "#belgesel",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://int-res.com/abstracts/meps/v448/p1-5",
+    "https://www.smithsonianmag.com/science-nature/invasion-of-the-lionfish-131647135/",
+    "https://oceanservice.noaa.gov/facts/lionfish-facts.html"
+  ],
+  "bolumler": [
+    {
+      "arama": "lionfish closeup",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Aslan balığı küçük bir balığa yaklaşıyor.",
+          "en": "A lionfish creeps up on a small fish."
+        },
+        {
+          "tr": "Sonra ona su püskürtüyor.",
+          "en": "Then it sprays it with water."
+        }
+      ]
+    },
+    {
+      "arama": "lionfish hunting",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Av şaşırıp ona doğru dönüyor.",
+          "en": "The confused prey turns to face it."
+        },
+        {
+          "tr": "Ve tek hamlede, kafadan yutuluyor.",
+          "en": "And it's swallowed head-first in one strike."
+        }
+      ]
+    },
+    {
+      "arama": "lionfish reef",
+      "cumleler": [
+        {
+          "tr": "Bu taktik Bahamalar'da gözlendi.",
+          "en": "This trick was observed in the Bahamas."
+        },
+        {
+          "tr": "Balık avlarken su püskürttüğü bilinen ilk balık.",
+          "en": "The first fish known to jet water at fish prey."
+        }
+      ]
+    },
+    {
+      "arama": "lionfish spines",
+      "cumleler": [
+        {
+          "tr": "Üstelik sırtındaki dikenler zehirli.",
+          "en": "And its spines are venomous."
+        },
+        {
+          "tr": "Atlantik'te bilinen bir düşmanı da yok.",
+          "en": "It has no known predators in the Atlantic."
+        }
+      ]
+    },
+    {
+      "arama": "lionfish swimming",
+      "cumleler": [
+        {
+          "tr": "Ve bir dişi, yılda yaklaşık iki milyon yumurta bırakıyor...",
+          "en": "And one female releases about two million eggs a year..."
+        }
+      ]
+    }
+  ]
+}

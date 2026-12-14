@@ -1,0 +1,114 @@
+{
+  "seri_no": 90,
+  "konu": "Tiger sharks crack sea turtle shells; turtles turn their shell to block the bite (çatışma; hayvan: turtle)",
+  "hayvan": "sea turtle",
+  "format": "karsilasma",
+  "mood": "tense",
+  "vurgu": {
+    "tr": "GÖZÜPEK!",
+    "en": "BOLD!"
+  },
+  "ok": "sag-ust",
+  "kanca_yazisi": {
+    "tr": "Köpekbalığına ne yaptı?",
+    "en": "What did it do next?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence kaplumbağa mı daha cesur, köpekbalığı mı? 👇",
+    "en": "Who's braver, turtle or shark? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "A sea turtle's camera filmed a tiger shark attack",
+      "aciklama": "What does a sea turtle do when a tiger shark attacks? A camera tag on a flatback turtle in Roebuck Bay, Western Australia, caught the answer.",
+      "hashtagler": [
+        "#seaturtle",
+        "#tigershark",
+        "#ocean",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Deniz kaplumbağası kaplan köpekbalığına karşı",
+      "aciklama": "Deniz kaplumbağası, kaplan köpekbalığı saldırınca ne yapar? Batı Avustralya'daki Roebuck Körfezi'nde kaplumbağanın sırtındaki kamera o anı kaydetti.",
+      "hashtagler": [
+        "#denizkaplumbağası",
+        "#köpekbalığı",
+        "#deniz",
+        "#vahşidoğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.murdoch.edu.au/news/articles/flatback-turtle-fights-back-to-shark-attack",
+    "https://www.iflscience.com/plants-and-animals/worldfirst-footage-shows-how-a-flatback-turtle-handles-a-shark-attack/",
+    "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/tiger-shark/"
+  ],
+  "bolumler": [
+    {
+      "arama": "sea turtle closeup",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Bir kaplan köpekbalığı, bir deniz kaplumbağasına daldı.",
+          "en": "A tiger shark lunged at a sea turtle."
+        },
+        {
+          "tr": "Ama kaplumbağa kaçmadı.",
+          "en": "But the turtle didn't flee."
+        }
+      ]
+    },
+    {
+      "hayvan": "shark",
+      "arama": "tiger shark",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Döndü ve köpekbalığını ısırmaya çalıştı.",
+          "en": "It turned and lunged to bite the shark."
+        }
+      ]
+    },
+    {
+      "arama": "sea turtle swimming ocean",
+      "cumleler": [
+        {
+          "tr": "Bu anı kaplumbağanın sırtındaki kamera çekti.",
+          "en": "A camera on the turtle's back filmed it."
+        },
+        {
+          "tr": "Batı Avustralya, Roebuck Körfezi.",
+          "en": "Roebuck Bay, Western Australia."
+        }
+      ]
+    },
+    {
+      "arama": "sea turtle underwater",
+      "cumleler": [
+        {
+          "tr": "Deniz kaplumbağaları kabuğuna tamamen saklanamaz.",
+          "en": "Sea turtles can't fully hide in their shells."
+        },
+        {
+          "tr": "Kaplan köpekbalığının dişleri ise testere gibi tırtıklı.",
+          "en": "And tiger shark teeth are serrated like saws."
+        }
+      ]
+    },
+    {
+      "arama": "sea turtle swimming",
+      "cumleler": [
+        {
+          "tr": "Sonunda pes eden köpekbalığı oldu.",
+          "en": "In the end, the shark gave up."
+        },
+        {
+          "tr": "Kaplumbağa ise hızla uzaklaştı.",
+          "en": "And the turtle sped away."
+        }
+      ]
+    }
+  ]
+}

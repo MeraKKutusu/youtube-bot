@@ -1,6 +1,4 @@
 # Görsel kontrolden geçmiş, henüz Buffer'a onaylanmamış videolar (en eski en üstte). Bkz. CLAUDE.md → Kesintisiz yayın ve aylık stok.
-video-133-1-078-grouper-moray-hunting-team
-video-139-1-082-owl-pellet-bones
 video-140-1-084-bald-eagle-steals-osprey-fish
 video-143-1-086-giraffe-necking-fight
 video-144-1-088-wolf-toxoplasma-leaders

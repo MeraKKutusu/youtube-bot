@@ -1,0 +1,118 @@
+{
+  "seri_no": 89,
+  "konu": "Orca mother Tahlequah carried her dead calf for 17 days in 2018 (tuhaf yaşam; hayvan: orca)",
+  "hayvan": "orca",
+  "format": "tek_bilgi",
+  "mood": "mysterious",
+  "vurgu": {
+    "tr": "HÜZÜNLÜ!",
+    "en": "GRIEVING!"
+  },
+  "kanca_yazisi": {
+    "tr": "Bu anne neden bırakmadı?",
+    "en": "Why won't she let go?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence hayvanlar da yas tutar mı? 👇",
+    "en": "Do you think animals grieve? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Why did this orca mother refuse to let go of her calf?",
+      "aciklama": "Why wouldn't orca mother Tahlequah let go? In 2018 she carried her dead calf for 17 days across about 1,000 miles of the Pacific Northwest.",
+      "hashtagler": [
+        "#orca",
+        "#killerwhale",
+        "#ocean",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Orka anne yavrusunu neden bırakmadı?",
+      "aciklama": "Anne orka Tahlequah ölü yavrusunu neden bırakmadı? 2018'de Kuzeybatı Pasifik'te 17 gün boyunca yaklaşık 1.600 kilometre onu taşıdı.",
+      "hashtagler": [
+        "#orka",
+        "#denizcanlıları",
+        "#okyanus",
+        "#belgesel",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.nationalgeographic.com/animals/article/orca-mom-carries-calf-tahlequah",
+    "https://www.cbsnews.com/news/orca-carrying-dead-calf-tahlequah-killer-whale",
+    "https://www.nationalgeographic.com/animals/article/orca-mourning-calf-killer-whale-northwest-news"
+  ],
+  "bolumler": [
+    {
+      "arama": "orca jumping",
+      "cumleler": [
+        {
+          "tr": "Bu anne orka, yavrusunu bırakmadı.",
+          "en": "This orca mother wouldn't let go of her calf."
+        },
+        {
+          "tr": "Yavru, doğduktan kısa süre sonra ölmüştü.",
+          "en": "The calf had died soon after birth."
+        }
+      ]
+    },
+    {
+      "arama": "orca swimming",
+      "cumleler": [
+        {
+          "tr": "Yıl 2018, Kuzeybatı Pasifik.",
+          "en": "2018, the Pacific Northwest."
+        },
+        {
+          "tr": "Annenin adı Tahlequah.",
+          "en": "The mother's name: Tahlequah."
+        }
+      ]
+    },
+    {
+      "arama": "orca ocean",
+      "cumleler": [
+        {
+          "tr": "Ölü yavruyu tam on yedi gün taşıdı.",
+          "en": "She carried the dead calf for 17 days."
+        },
+        {
+          "tr": "Yaklaşık bin altı yüz kilometre boyunca.",
+          "en": "Across about 1,600 kilometers."
+        }
+      ]
+    },
+    {
+      "arama": "orca group swimming",
+      "cumleler": [
+        {
+          "tr": "Pek çok bilim insanı bunu yas olarak yorumladı.",
+          "en": "Many scientists saw it as grief."
+        },
+        {
+          "tr": "Ama hikâye bitmedi.",
+          "en": "But the story didn't end there."
+        }
+      ]
+    },
+    {
+      "arama": "orca wild ocean",
+      "cumleler": [
+        {
+          "tr": "2024'te bir yavrusu daha öldü.",
+          "en": "In 2024, another calf died."
+        },
+        {
+          "tr": "Ve Tahlequah onu da bırakmadı...",
+          "en": "And Tahlequah wouldn't let go again..."
+        }
+      ]
+    }
+  ],
+  "haric": [
+    "pixabay-f-1062475",
+    "pixabay-f-74081"
+  ]
+}
