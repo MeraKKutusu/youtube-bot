@@ -1,0 +1,68 @@
+name: YouTube Takvim Düzelt
+
+# Buffer ücretsiz planı YouTube'a kayan 24 saatte yalnızca 1 gönderi kabul ediyor.
+# Bu iş, kuralı bozan planlı YouTube gönderilerini (ör. eski 21:30'lar) Buffer'dan siler;
+# video TikTok'ta aynen yayınlanır. Push edilince bir kez, sonra her sabah 09:07'de (İstanbul)
+# 12:30 paylaşımından önce çalışır. Elle: Actions → YouTube Takvim Düzelt → Run workflow.
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/youtube-duzelt.yml
+  schedule:
+    - cron: "7 6 * * *"   # 06:07 UTC = 09:07 İstanbul
+  workflow_dispatch:
+    inputs:
+      uygula:
+        description: "Gönderileri gerçekten sil (kapalıysa yalnızca rapor)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: buffer-sira   # Videoyu Onayla ile aynı anda kayıt yazılmasın
+  cancel-in-progress: false
+
+jobs:
+  duzelt:
+    runs-on: ubuntu-latest
+    env:
+      BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+      BUFFER_ORG_ID: ${{ vars.BUFFER_ORG_ID }}
+      BUFFER_YOUTUBE_GUNLUK_LIMIT: ${{ vars.BUFFER_YOUTUBE_GUNLUK_LIMIT }}
+      UYGULA: ${{ github.event_name != 'workflow_dispatch' || inputs.uygula }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+
+      - name: Planlı YouTube gönderilerini denetle
+        run: |
+          shopt -s nocaseglob nullglob; durdur=(DURDUR*); shopt -u nocaseglob nullglob
+          if [ ${#durdur[@]} -gt 0 ]; then
+            echo "::warning::DURDUR dosyası var; işlem yapılmadı."; exit 0
+          fi
+          if [ -z "$BUFFER_API_KEY" ]; then
+            echo "::error::BUFFER_API_KEY secret'ı yok."; exit 1
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase --quiet origin main
+          bayrak=""
+          [ "$UYGULA" = "true" ] && bayrak="--uygula"
+          kod=0
+          python scripts/buffer.py youtube-duzelt $bayrak --rapor cikti/youtube-duzelt.md || kod=$?
+          cat cikti/youtube-duzelt.md >> "$GITHUB_STEP_SUMMARY"
+          if ! git diff --quiet -- yayinlar/kayit.jsonl; then
+            git add yayinlar/kayit.jsonl
+            git commit -m "YouTube takvimi: günde 1 kuralını bozan gönderiler silindi"
+            for i in 1 2 3; do
+              git push && break
+              git pull --rebase --quiet origin main
+            done
+          fi
+          exit $kod

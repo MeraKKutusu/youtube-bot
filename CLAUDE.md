@@ -236,6 +236,11 @@ milyonlarca Y saldı" hikâyeleri ise çoğunlukla tutmamış (1-20 B izlenme). 
   değildir, onay başarılı sayılır. Sonuç: günde 2 video TikTok'a, 1'i YouTube'a. Buffer sırası sayılırken
   her senaryonun **son** kaydı sayılır (`son_kayitlar`). Ücretli plana geçilirse Variables'a
   `BUFFER_YOUTUBE_GUNLUK_LIMIT=2` eklenir ve `YOUTUBE_SAATLER`'e 21:30 geri konur.
+- **Eski 21:30 YouTube gönderileri (15 Aralık 2026):** kural değişmeden önce sıraya konan videolar
+  Buffer'da YouTube'a 21:30'da da planlıydı; 14.12 21:30'dan sonra 15.12 12:30 (#73) "daily posting
+  limit" ile düştü. `YouTube Takvim Düzelt` workflow'u (`buffer.py youtube-duzelt`) günde-1 kuralını
+  bozan planlı YouTube gönderilerini siler (TikTok kopyası kalır, kayda `youtube.atlandi` yazılır).
+  Her sabah 09:07'de kendiliğinden çalışır; YouTube'da "daily posting limit" görürsen elle de çalıştır.
 - Paylaşım saatlerini (`scripts/buffer.py` → `GUN_SLOTLARI`) 2-3 haftalık veri birikmeden
   değiştirme; ilk veri gece 00-01 aktifliği gösteriyor ama örnek çok küçük.
 

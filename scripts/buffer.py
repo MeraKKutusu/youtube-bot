@@ -455,6 +455,86 @@ def sil_komutu(args):
     return hata
 
 
+def youtube_duzelt_plani(kayitlar, simdi=None):
+    """Planlı YouTube gönderilerinden günde-1 kuralını bozanları bulur.
+
+    Kural: YouTube gönderisi yalnızca YOUTUBE_SAATLER saatinde olur ve kayan 24 saatte YOUTUBE_LIMIT'i
+    aşmaz. Son 24 saatte saati geçmiş gönderiler gitmiş sayılır (temkinli). Gelecektekiler saat
+    sırasıyla tek tek denenir; uymayan silinecekler listesine girer.
+    Dönüş: (kalanlar, silinecekler) — her öğe (utc, kayit).
+    """
+    simdi = simdi or datetime.now(timezone.utc)
+    izinli = {(s, d) for s, d in YOUTUBE_SAATLER}
+    gecmis, gelecek = [], []
+    for k in son_kayitlar(kayitlar):
+        t = youtube_zamani(k)
+        if not t:
+            continue
+        if t <= simdi:
+            if simdi - t < PENCERE:
+                gecmis.append(t)
+        else:
+            gelecek.append((t, k))
+    gelecek.sort(key=lambda x: x[0])
+    tutulan, kalanlar, silinecekler = list(gecmis), [], []
+    for t, k in gelecek:
+        yerel = t.astimezone(SAAT_DILIMI)
+        if (yerel.hour, yerel.minute) in izinli and limit_uygun(tutulan, t, limit=YOUTUBE_LIMIT):
+            tutulan.append(t)
+            kalanlar.append((t, k))
+        else:
+            silinecekler.append((t, k))
+    return kalanlar, silinecekler
+
+
+def youtube_duzelt_komutu(args):
+    """Günde-1 YouTube kuralını bozan planlı YouTube gönderilerini Buffer'dan siler.
+
+    Video TikTok'ta planlandığı gibi kalır; yalnızca YouTube kopyası kalkar. --uygula olmadan
+    yalnızca ne yapılacağını gösterir.
+    """
+    kayitlar = kayitlari_oku(args.kayit)
+    kalanlar, silinecekler = youtube_duzelt_plani(kayitlar)
+    md = ["### YouTube takvim kontrolü (günde 1, 12:30)", ""]
+    for t, k in kalanlar:
+        md.append(f"- ✅ #{k.get('seri_no')} {t.astimezone(SAAT_DILIMI):%d.%m %H:%M} kalıyor")
+    if not silinecekler:
+        md.append("")
+        md.append("Sorun yok; günde 1 YouTube kuralını bozan planlı gönderi yok.")
+    hata = 0
+    for t, k in silinecekler:
+        yt = k["youtube"]
+        satir = f"#{k.get('seri_no')} {t.astimezone(SAAT_DILIMI):%d.%m %H:%M}"
+        if not args.uygula:
+            md.append(f"- 🗑️ {satir} silinecek (deneme modu)")
+            continue
+        try:
+            veri = gql("""mutation S($input: DeletePostInput!) {
+              deletePost(input: $input) { __typename ... on MutationError { message } }
+            }""", {"input": {"id": yt["id"]}})
+            sonuc = veri.get("deletePost") or {}
+            if sonuc.get("message"):
+                raise BufferHatasi(sonuc["message"])
+        except BufferHatasi as e:
+            # Gönderi zaten yoksa (silinmiş/başarısız) yine de kayıttan düş
+            if "not found" not in str(e).lower():
+                hata = 2
+                md.append(f"- ❌ {satir} silinemedi: {e}")
+                continue
+        yeni = {key: v for key, v in k.items() if key != "youtube"}
+        yeni.update(zaman=datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                    youtube={"atlandi": "YouTube günde 1 kuralı; YouTube gönderisi silindi, "
+                                        "istenirse elle yüklenir", "silinen_id": yt["id"]})
+        if yeni.get("durum") == "kismi" and not any(
+                "hata" in (yeni.get(s) or {}) for s in ("tiktok", "instagram")):
+            yeni["durum"] = "planlandi"
+        kayit_ekle(args.kayit, yeni)
+        md.append(f"- 🗑️ {satir} YouTube gönderisi silindi (TikTok aynen duruyor)")
+    Path(args.rapor).write_text("\n".join(md) + "\n", encoding="utf-8")
+    print("\n".join(md))
+    return hata
+
+
 def kanallar_komutu(_args):
     org = organizasyon_id()
     print(f"Organizasyon: {org}")
@@ -478,7 +558,18 @@ def main():
     alt.add_parser("kanallar")
     sl = alt.add_parser("sil")
     sl.add_argument("--id", required=True, help="Buffer gönderi id'leri, virgülle")
+    yd = alt.add_parser("youtube-duzelt", help="günde-1 YouTube kuralını bozan planlı gönderileri sil")
+    yd.add_argument("--kayit", default="yayinlar/kayit.jsonl")
+    yd.add_argument("--rapor", default="cikti/youtube-duzelt.md")
+    yd.add_argument("--uygula", action="store_true", help="olmadan yalnızca deneme (silmez)")
     args = ap.parse_args()
+    if args.komut == "youtube-duzelt":
+        Path(args.rapor).parent.mkdir(parents=True, exist_ok=True)
+        try:
+            return youtube_duzelt_komutu(args)
+        except BufferHatasi as e:
+            print(f"HATA: {e}", file=sys.stderr)
+            return 2
     if args.komut == "sil":
         try:
             return sil_komutu(args)

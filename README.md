@@ -13,8 +13,8 @@ Her gün 2 video: deniz ve vahşi doğa hayvanları hakkında az bilinen, şaş�
        kanca yazısı, ilk karede dev vurgu kelimesi + sarı ok, Pixabay görüntüleri, mood'a göre müzik ve efektler, -14 LUFS
   ↓    Kalite kontrolü: süre 24-45 sn, ses seviyesi, siyah kare, altyazı
   ↓    Geçerse: Release + kare özeti (kareler.jpg); Claude kareleri gözle kontrol eder,
-       uygunsa "Videoyu Onayla" ile Buffer'da sıradaki boş saate konur (her gün 12:30 ve 21:30; Buffer ücretsiz
-       planı YouTube'da kayan 24 saatte en fazla 2 gönderiye izin verdiği için saatler her gün aynı)
+       uygunsa "Videoyu Onayla" ile Buffer'da sıradaki boş saate konur (TikTok her gün 12:30 ve 21:30; YouTube Buffer ücretsiz
+       planı nedeniyle günde 1, yalnızca 12:30 — `YouTube Takvim Düzelt` her sabah bunu denetler)
        Geçmezse: paylaşılmaz, sana GitHub Issue açılır
 Pazar  Haftalık özet Issue'su ("Bu hafta viral olanlar" bölümüyle)
 Pzt    Trend avcısı: YouTube'da son 30 günün en çok izlenen hayvan Shorts'larını tarar,
