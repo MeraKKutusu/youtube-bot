@@ -1,0 +1,121 @@
+{
+  "seri_no": 97,
+  "konu": "Some octopuses crawl out of the water between tide pools (tuhaf yaşam; hayvan: octopus; #96 boğa köpekbalığının yedeği)",
+  "hayvan": "octopus",
+  "format": "tek_bilgi",
+  "mood": "mysterious",
+  "vurgu": {
+    "tr": "ÜRKÜTÜCÜ!",
+    "en": "CREEPY!"
+  },
+  "kanca_yazisi": {
+    "tr": "Bu ahtapot nereye gidiyor?",
+    "en": "Where is it going?"
+  },
+  "sabit_yorum": {
+    "tr": "Kayalarda bunu görsen dokunur muydun? 👇",
+    "en": "Would you touch one on the rocks? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Octopuses crawl out of the water to hunt",
+      "aciklama": "Why does an octopus leave the water and crawl over rocks? At Smiths Beach in Western Australia, one burst out of a tide pool to grab a crab.",
+      "hashtagler": [
+        "#octopus",
+        "#weirdanimals",
+        "#ocean",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Ahtapot sudan çıkıp karada ne yapıyor?",
+      "aciklama": "Ahtapot neden sudan çıkıp kayalarda sürünür? Batı Avustralya'daki Smiths Beach'te bir ahtapot kaya havuzundan fırlayıp yengeç kaptı.",
+      "hashtagler": [
+        "#ahtapot",
+        "#tuhafhayvanlar",
+        "#deniz",
+        "#vahşidoğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.scientificamerican.com/blog/octopus-chronicles/land-walking-octopus-explained-video/",
+    "https://www.nationalgeographic.com/animals/article/150224-octopus-predators-prey-crabs-attacks-animals-science"
+  ],
+  "bolumler": [
+    {
+      "arama": "octopus closeup",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Bu ahtapot suyun dışında.",
+          "en": "This octopus is out of the water."
+        },
+        {
+          "tr": "Kayalarda sürünüyor.",
+          "en": "Crawling over the rocks."
+        }
+      ]
+    },
+    {
+      "arama": "octopus tide pool",
+      "cumleler": [
+        {
+          "tr": "Gelgit çekilince birçok ahtapot türü bunu yapar.",
+          "en": "When the tide drops, many octopus species do this."
+        },
+        {
+          "tr": "Bir kaya havuzundan diğerine geçer.",
+          "en": "They cross from one rock pool to the next."
+        }
+      ]
+    },
+    {
+      "arama": "octopus hunting",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Amacı av: kabuklular ve salyangozlar.",
+          "en": "The goal is prey: shellfish and snails."
+        }
+      ]
+    },
+    {
+      "arama": "octopus rocks",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Batı Avustralya'da biri kameraya yakalandı.",
+          "en": "One was filmed in Western Australia."
+        },
+        {
+          "tr": "Havuzdan fırlayıp bir yengeci kaptı.",
+          "en": "It burst from a pool and grabbed a crab."
+        }
+      ]
+    },
+    {
+      "arama": "octopus underwater",
+      "cumleler": [
+        {
+          "tr": "Peki nasıl nefes alıyor?",
+          "en": "So how does it breathe?"
+        },
+        {
+          "tr": "Solungaçları ıslak kaldıkça kısa süre dayanabiliyor.",
+          "en": "As long as its gills stay wet, it can last a short while."
+        }
+      ]
+    },
+    {
+      "arama": "octopus eye closeup",
+      "cumleler": [
+        {
+          "tr": "Sıradaki havuzu ise gözleriyle ya da uzattığı kollarıyla bulabilir...",
+          "en": "And it may find the next pool by sight, or by reaching out its arms..."
+        }
+      ]
+    }
+  ]
+}

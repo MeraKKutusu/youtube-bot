@@ -109,8 +109,8 @@
 - [x] (kara) Yellowstone wolves infected with Toxoplasma become bold pack leaders (parazit; çatışma; hayvan: wolf) -> senaryolar/088-wolf-toxoplasma-leaders.json (#85 ayının yedeği)
 - [x] (kara) Owls swallow prey whole and cough up bone pellets (tuhaf yaşam; hayvan: owl) -> senaryolar/082-owl-pellet-bones.json (#80'in yedeği)
 - [x] (kara) Grizzly bears fight for the best fishing spot at salmon waterfalls (çatışma; hayvan: bear) -> senaryolar/095-brown-bear-falls-rank.json
-- [x] (deniz) Bull sharks swim far up freshwater rivers (çatışma; hayvan: shark) -> senaryolar/096-bull-shark-river.json
-- [ ] (deniz) Some octopuses crawl out of the water between tide pools (tuhaf yaşam; hayvan: octopus)
+- [x] (deniz) Bull sharks swim far up freshwater rivers (çatışma; hayvan: shark) -> senaryolar/096-bull-shark-river.json (iki denemede bazking köpekbalığı, çocuklu duvar resmi, maket ağız ve yelkenli montajı geldi; onaylanmadı, yedeği #97)
+- [x] (deniz) Some octopuses crawl out of the water between tide pools (tuhaf yaşam; hayvan: octopus) -> senaryolar/097-octopus-crawls-on-land.json (#96 boğa köpekbalığının yedeği)
 - [ ] (deniz) Florida Bay dolphins trap fish in rings of mud (çatışma; hayvan: dolphin)
 - [ ] (deniz) Patagonian orcas beach themselves on purpose to grab sea lion pups (çatışma; hayvan: orca)
 - [ ] (deniz) Sand temperature decides whether sea turtle hatchlings are male or female (tuhaf yaşam; hayvan: turtle)
