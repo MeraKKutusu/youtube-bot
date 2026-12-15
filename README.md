@@ -153,6 +153,7 @@ Buffer uygulaması → **Queue** → gönderiye dokun → **Delete**
 | `scripts/uret.py` | Seslendirme, görüntü, altyazı, kanca yazısı, montaj |
 | `scripts/ses.py` | Mood müziği, efektler, ducking, -14 LUFS |
 | `scripts/kalite.py` | Kalite kontrolü |
+| `scripts/uzun.py` | Haftalık yatay uzun video (uzun/*.json → `Uzun Video Üret`, Release; YouTube'a elle yüklenir) |
 | `scripts/buffer.py` | Buffer GraphQL API ile sıraya koyma (`kanallar` komutu kurulumu kontrol eder) |
 | `scripts/ozet.py` | Haftalık özet |
 | `scripts/trend.py` | Trend avcısı (YouTube Data API; yalnızca başlık, kanal, izlenme, tarih) |

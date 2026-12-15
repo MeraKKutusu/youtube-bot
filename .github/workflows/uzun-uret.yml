@@ -1,0 +1,108 @@
+name: Uzun Video Üret
+
+# Yatay (1920x1080) uzun YouTube videosu üretir ve Release olarak yayınlar.
+# Buffer'a GÖNDERMEZ: kullanıcı videoyu Release'ten indirip YouTube'a elle yükler
+# (elle yükleme Buffer'ın günde 1 YouTube sınırına girmez).
+on:
+  push:
+    branches: [main]
+    paths: ["uzun/**"]
+  workflow_dispatch:
+    inputs:
+      senaryo:
+        description: "Uzun senaryo adı (ör. 001-olumcul-av-taktikleri)"
+        required: true
+        type: string
+      ses:
+        description: "Türkçe seslendiren"
+        required: true
+        default: Ahmet
+        type: choice
+        options: [Ahmet, Emel]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: uzun-uret
+  cancel-in-progress: false
+
+jobs:
+  uret:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SES: ${{ inputs.ses || 'Ahmet' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Senaryoları bul
+        id: bul
+        env:
+          OLAY: ${{ github.event_name }}
+          ONCEKI: ${{ github.event.before }}
+          GIRDI: ${{ inputs.senaryo }}
+        run: |
+          shopt -s nocaseglob nullglob
+          durdur=(DURDUR*)
+          if [ ${#durdur[@]} -gt 0 ]; then
+            echo "::warning::DURDUR dosyası var; üretilmiyor."; echo "liste=" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          if [ "$OLAY" = "workflow_dispatch" ]; then
+            ad="$(basename "$GIRDI" .json)"
+            [ -f "uzun/$ad.json" ] || { echo "::error::uzun/$ad.json yok"; exit 1; }
+            liste="uzun/$ad.json"
+          else
+            liste="$(git diff --name-only --diff-filter=A "$ONCEKI" HEAD -- 'uzun/*.json' 2>/dev/null || true)"
+          fi
+          echo "Üretilecek: $liste"
+          { echo "liste<<EOF"; echo "$liste"; echo "EOF"; } >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-python@v5
+        if: steps.bul.outputs.liste != ''
+        with:
+          python-version: "3.12"
+
+      - name: Kur
+        if: steps.bul.outputs.liste != ''
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install -r requirements.txt
+
+      - name: Üret ve yayınla
+        if: steps.bul.outputs.liste != ''
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          LISTE: ${{ steps.bul.outputs.liste }}
+        run: |
+          hata=0
+          while IFS= read -r senaryo; do
+            [ -z "$senaryo" ] && continue
+            rm -rf cikti calisma
+            if ! python scripts/uzun.py --senaryo "$senaryo" --ses "$SES" --cikti cikti --calisma calisma; then
+              echo "::error::$senaryo üretilemedi"; hata=1; continue
+            fi
+            ad="$(jq -r .ad cikti/meta.json)"
+            baslik="$(jq -r .release_adi cikti/meta.json)"
+            etiket="uzun-${GITHUB_RUN_NUMBER}-${GITHUB_RUN_ATTEMPT}-${ad}"
+            ek=()
+            if [ "$(jq -r .kalite_gecti cikti/meta.json)" != "true" ]; then
+              baslik="❌ KALİTE RED - $baslik"; ek=(--prerelease)
+            fi
+            {
+              echo "## YouTube (elle yükle)"; echo '```'; cat cikti/youtube.txt; echo '```'
+              cat cikti/kalite.md
+            } > cikti/notlar.md
+            gh release create "$etiket" cikti/video.mp4 cikti/kapak.jpg cikti/kareler.jpg \
+              cikti/youtube.txt cikti/meta.json \
+              --target "$GITHUB_SHA" --title "$baslik" --notes-file cikti/notlar.md "${ek[@]}"
+            url="${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/releases/tag/${etiket}"
+            echo "### 🎬 [$baslik]($url)" >> "$GITHUB_STEP_SUMMARY"
+            cat cikti/kalite.md >> "$GITHUB_STEP_SUMMARY"
+          done <<< "$LISTE"
+          exit $hata

@@ -80,6 +80,47 @@ salyangozu, taş balığı (#27), balon balığı (#33; Pixabay'de etiket yalnı
 reddedilir; arılar dahil). Büyük beyaz köpekbalığı (#40) aramada maket, duvar resmi ve başka köpekbalıkları geliyor; yunus (#39) aramada akvaryum balıkları ve yunussuz deniz manzarası geliyor (genel "shark"/"dolphin" konusu seç, tür adına bağlı konu seçme). Afrika mandası (#43; "buffalo" etiketiyle bizon, ahırdaki inek ve su mandası geliyor) ve bukalemun (#46; "chameleon" etiketiyle iguana, agama ve başka kertenkeleler geliyor). İmparator penguen (#52; "emperor penguin" aramasında kral, Afrika ve Gentoo pengueni geliyor; genel "penguin" konusu seç). Kral kobra (#53; "cobra" etiketiyle araba amblemi, ahşap oyma ve renkli çizim geliyor) ve zehirli ok kurbağası (#54; "dart frog" aramasında tek klip var, gerisi sıradan kurbağa). Vampir yarasa (#57; "vampire bat" aramasında yalnızca meyve yarasası ve yeşil gözlü yapay yarasa geliyor). Mors (#83; stokta yalnızca 2 mors görüntüsü var, ilk karede hayvan tanınmıyor). Fil foku (#80; "elephant seal" aramasında liman foku, deniz aslanı ve uzak koloni geliyor, tek gerçek klip var) ve denizyıldızı (#77; kumsalda minik denizyıldızı ve sepette süs denizyıldızı geliyor). Boğa köpekbalığı (#96; "bull shark"/"shark" aramasında bazking köpekbalığı, çocuklu duvar resmi, maket ağız ve yelkenli montajı geliyor; köpekbalığı konularında görüntü zayıf, #81 de takıldı). Dev kalamar (#26) ve mavi balina (#30) stokta yanlış tür ya da
 çizgi film olarak geliyor; dikkat. Yeni bir hayvan iki denemede de bulunamazsa bu listeye ekle.
 
+## Uzun video (haftalık, kullanıcı isteği 15 Aralık 2026)
+
+Shorts'a ek olarak **haftada 1** yatay (1920x1080) uzun video: 5-8 dk "derleme belgesel".
+Kullanıcı bunları YouTube'a **elle yükler** (Buffer'a gitmez; günde 1 YouTube sınırına girmez).
+
+- **Konu:** Shorts konularımızla aynı tema (deniz/vahşi hayvan, çatışma, tuhaf yaşam). Her bölüm
+  genelde **yayınlanmış bir Shorts konusunun** genişletilmiş hâli; bir başlık altında 5-7 bölüm
+  ("Vahşi doğanın en ölümcül 6 av taktiği", "Okyanusun en tuhaf parazitleri", "Ölümsüz hayvanlar").
+  Kullanılan Shorts'ları `kisa_kaynaklar` alanına yaz. Yalnızca **bol görüntüsü olan** hayvanlar
+  (stok listesindeki "bulunamayan" hayvanları koyma). En iyi tutan Shorts konuları önce.
+- **Ne zaman:** Pazar günü günlük görevde, o hafta `uzun/` klasörüne senaryo eklenmediyse 1 tane yaz.
+  Dosya: `uzun/<uzun_no 3 hane>-<kisa-ingilizce-ya-da-turkce-ad>.json`. Push'lanınca
+  `Uzun Video Üret` workflow'u çalışır (~15-25 dk), Release etiketi `uzun-<run>-<attempt>-<ad>`.
+- **Senaryo:** 500-800 Türkçe kelime (her ~90 kelime ≈ 1 dk). İlk bölüm giriş (`bolum_adi: "Giriş"`,
+  başlıksız, 4-6 cümle, ne izleyeceğini vaat eder), sonra `baslik`lı bölümler (geri sayım iyi tutar:
+  "6. ...", ..., "1. ..."). Her bölüm 7-11 kısa cümle, Shorts'taki doğrulanmış bilgiler + kaynaklı yeni
+  ayrıntılar. Aynı **doğruluk kontrolü (iki tur)** kuralı geçerli; her kaynak `kaynaklar`'a.
+  Kapanışta izleyiciye soru serbest (uzun videoda yorum sinyali önemli).
+- **Biçim:**
+  ```json
+  { "uzun_no": 2, "konu": "...", "kisa_kaynaklar": ["061-orca-wave-wash-seal"], "mood": "epic",
+    "baslik": "60 karakteri geçmeyen, hayvan adı ve sayı içeren başlık",
+    "aciklama": "1-2 cümle, aranan ifadeyle", "hashtagler": ["#vahşidoğa", "#belgesel", "#hayvanlar"],
+    "etiketler": ["..."], "sabit_yorum": "...", "kapak": { "yazi": "2-4 kelime", "bolum": 6 },
+    "kaynaklar": ["https://..."],
+    "bolumler": [
+      { "bolum_adi": "Giriş", "hayvan": "crocodile", "arama": ["crocodile eyes water"], "cumleler": ["..."] },
+      { "baslik": "6. Aslanların pususu", "hayvan": "lion", "gerilim": false,
+        "arama": ["lion stalking grass", "lion running", "lion face closeup"], "cumleler": ["..."] }
+    ] }
+  ```
+  `arama` listesi bölüm başına 3-4 farklı arama (sahne ~6 sn'de bir değişir, bölüm başına 8-15 sahne).
+  `hayvan` kuralları Shorts ile aynı. `kapak.bolum` kapak karesinin alınacağı bölüm (en çarpıcısı).
+- **Görsel kontrol:** Release'teki `kareler.jpg`'de her sahneden numaralı bir kare var ("12 · B3" =
+  12. sahne, 3. bölüm). Shorts'taki red sebepleriyle bak; kötü kareyi `meta.json` →
+  `secilen_gorseller` (`sahne` numarası) ile bul, `haric`'e ekle, `Uzun Video Üret`'i elle çalıştır.
+  `kapak.jpg`'ye de bak. Uygunsa kullanıcıya Release linkini ver ve yükleme adımlarını yaz:
+  **video.mp4** ve **kapak.jpg**'yi indir → YouTube Studio → **Yükle** → başlık/açıklama/etiketler
+  `youtube.txt`'den → **Küçük resim**: kapak.jpg → Çocuklara özel değil → Herkese açık.
+  Açıklamadaki zaman damgaları YouTube'da otomatik bölüm olur.
+
 ## Görsel kontrol (her video, Buffer'dan önce)
 
 Stok görüntü etiketleri güvenilmez: "shrimp" etiketli suşi, tavada karides, "otter class"
