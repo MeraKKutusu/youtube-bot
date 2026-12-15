@@ -45,7 +45,7 @@
   ],
   "bolumler": [
     {
-      "arama": "octopus closeup",
+      "arama": "octopus crawling",
       "gerilim": true,
       "cumleler": [
         {
@@ -59,7 +59,7 @@
       ]
     },
     {
-      "arama": "octopus tide pool",
+      "arama": "octopus walking seabed",
       "cumleler": [
         {
           "tr": "Gelgit çekilince birçok ahtapot türü bunu yapar.",
@@ -117,5 +117,8 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-395040"
   ]
 }
