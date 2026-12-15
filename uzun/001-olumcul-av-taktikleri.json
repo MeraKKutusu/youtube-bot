@@ -182,10 +182,10 @@
       "hayvan": "orca",
       "gerilim": true,
       "arama": [
-        "orca breaching",
-        "orca group swimming",
         "orca wild ocean",
-        "orca swimming sea"
+        "orca pod swimming",
+        "orca breaching ocean",
+        "orca dorsal fin sea"
       ],
       "cumleler": [
         "Ve bir numara: orkalar.",
@@ -200,5 +200,17 @@
         "Peki sence en ölümcül taktik hangisi? Yorumlara yaz."
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-83832",
+    "pixabay-v-119054",
+    "pixabay-v-5665",
+    "pixabay-v-10796",
+    "pixabay-v-208424",
+    "pixabay-v-13989",
+    "pixabay-v-111289",
+    "pixabay-v-110312",
+    "pixabay-v-244904",
+    "pixabay-f-113531"
   ]
 }

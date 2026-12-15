@@ -83,6 +83,14 @@ def senaryo_oku(yol):
 # ---------------------------------------------------------------- görüntü (yatay)
 
 _ONBELLEK = {}
+# Uzun video "vahşi doğa belgeseli": esaret/gösteri/insan görüntüsü kullanılmaz
+ESARET = ("zoo", "aquarium", "pool", "visitor", "show", "captiv", "seaworld", "hand", "tourist",
+          "people", "person", "child", "cage", "enclosure", "cougar", "puma", "mountain lion")
+
+
+def _esaret_mi(etiketler, hayvan):
+    t = str(etiketler).lower()
+    return any(k in t and k not in hayvan for k in ESARET)
 
 
 def _api(url, params, anahtar):
@@ -100,7 +108,7 @@ def pixabay_yatay(anahtar, sorgu, hayvan=""):
         adaylar = []
         for v in veri.get("hits", []):
             puan = U.ilgili_mi(v.get("tags", ""), hayvan)
-            if not puan or not U._uygun_mu(v):
+            if not puan or not U._uygun_mu(v) or _esaret_mi(v.get("tags", ""), hayvan):
                 continue
             boyutlar = [b for b in (v.get("videos") or {}).values()
                         if b.get("url") and (b.get("width") or 0) >= MIN_VIDEO_GENISLIK
@@ -121,7 +129,7 @@ def pixabay_yatay(anahtar, sorgu, hayvan=""):
         for p in veri.get("hits", []):
             puan = U.ilgili_mi(p.get("tags", ""), hayvan)
             url = p.get("largeImageURL")
-            if puan and url and U._uygun_mu(p):
+            if puan and url and U._uygun_mu(p) and not _esaret_mi(p.get("tags", ""), hayvan):
                 U.ETIKET_KAYDI[("pixabay-f", p.get("id"))] = p.get("tags", "")
                 adaylar.append((puan, ("foto", url, ("pixabay-f", p.get("id")))))
         yield from (x[1] for x in sorted(adaylar, key=lambda x: -x[0]))
