@@ -49,6 +49,19 @@ try:
 except ValueError:
     GUNLUK_LIMIT = 2
 SLOTLAR = GUN_SLOTLARI[0]  # geriye dönük uyumluluk
+
+# YOUTUBE (15 Aralık 2026): Buffer ücretsiz planda YouTube'a artık GÜNDE EN FAZLA 1 gönderi kabul
+# ediyor ("maximum number of posts YouTube allows in a day (1)", #88). TikTok/Instagram günde 2
+# devam eder. YouTube'un kendi takvimi var: her gün yalnızca 12:30. Her video YouTube'da en yakın
+# boş 12:30'a gider; bu, TikTok saatinden en fazla YT_MAX_GECIKME sonra değilse YouTube atlanır
+# (videonun kendisi TikTok'ta yine yayınlanır; istenirse YouTube'a elle yüklenir, elle yükleme
+# Buffer sayımına girmez). Böylece YouTube'da birikme olmaz ve sıra hiçbir zaman şişmez.
+YOUTUBE_SAATLER = ((12, 30),)
+try:
+    YOUTUBE_LIMIT = max(1, int(os.environ.get("BUFFER_YOUTUBE_GUNLUK_LIMIT", "1")))
+except ValueError:
+    YOUTUBE_LIMIT = 1
+YT_MAX_GECIKME = timedelta(days=2)
 EN_AZ_ONCE = timedelta(hours=2)   # slot en az bu kadar ileride olmalı
 
 
@@ -152,6 +165,22 @@ def kayitlari_oku(yol):
     return kayitlar
 
 
+def son_kayitlar(kayitlar):
+    """Her senaryonun yalnızca en son kaydı (kısmi kayıt sonradan tamamlanınca çift sayılmasın)."""
+    son = {}
+    for k in kayitlar:
+        son[k.get("senaryo") or id(k)] = k
+    return list(son.values())
+
+
+def youtube_zamani(k):
+    """Kayıttaki YouTube gönderisinin saati (UTC datetime) ya da None."""
+    yt = k.get("youtube") or {}
+    if "id" not in yt or k.get("durum") not in ("planlandi", "kismi"):
+        return None
+    return _zaman(yt.get("due_at") or k.get("due_at"))
+
+
 def kayit_ekle(yol, kayit):
     Path(yol).parent.mkdir(parents=True, exist_ok=True)
     with open(yol, "a", encoding="utf-8") as f:
@@ -188,6 +217,7 @@ def slot_sec(kayitlar, simdi=None):
     """Bugünden başlayarak GUN_SLOTLARI saatlerinden, Buffer'ın kayan 24 saat sınırını aşmayan
     ilk boş olanı (UTC) döndürür."""
     simdi = simdi or datetime.now(timezone.utc)
+    kayitlar = son_kayitlar(kayitlar)
     dolu = {k.get("due_at") for k in kayitlar if k.get("durum") in ("planlandi", "kismi")}
     zamanlar = [t for t in (_zaman(i) for i in dolu) if t]
     gunluk = {}   # yerel tarih -> o gün planlı gönderi sayısı
@@ -209,6 +239,33 @@ def slot_sec(kayitlar, simdi=None):
                 continue
             return iso, yerel
     raise BufferHatasi("30 gün içinde Buffer'ın günlük sınırına uyan boş slot bulunamadı")
+
+
+def youtube_slot_sec(kayitlar, ana_utc, simdi=None):
+    """YouTube için en yakın boş 12:30 (UTC iso, yerel) ya da None (atla).
+
+    ana_utc: videonun TikTok saati. YouTube saati bundan en fazla YT_MAX_GECIKME sonra olabilir.
+    """
+    simdi = simdi or datetime.now(timezone.utc)
+    zamanlar = [t for t in (youtube_zamani(k) for k in son_kayitlar(kayitlar)) if t]
+    dolu = {t.strftime("%Y-%m-%dT%H:%M") for t in zamanlar}
+    bugun = simdi.astimezone(SAAT_DILIMI).date()
+    son_tarih = (ana_utc + YT_MAX_GECIKME).astimezone(SAAT_DILIMI).date()
+    gun = 0
+    while bugun + timedelta(days=gun) <= son_tarih:
+        tarih = bugun + timedelta(days=gun)
+        gun += 1
+        for saat, dakika in YOUTUBE_SAATLER:
+            yerel = datetime(tarih.year, tarih.month, tarih.day, saat, dakika, tzinfo=SAAT_DILIMI)
+            utc = yerel.astimezone(timezone.utc)
+            if utc - simdi < EN_AZ_ONCE or utc - ana_utc > YT_MAX_GECIKME:
+                continue
+            if utc.strftime("%Y-%m-%dT%H:%M") in dolu:
+                continue
+            if not limit_uygun(zamanlar, utc, limit=YOUTUBE_LIMIT):
+                continue
+            return utc.strftime("%Y-%m-%dT%H:%M:%S.000Z"), yerel
+    return None
 
 
 def url_kontrol(url, deneme=6):
@@ -320,11 +377,28 @@ def sirala(args):
             if "id" in (onceki.get(servis) or {}):
                 sonuc[servis] = onceki[servis]          # zaten planlı; tekrar gönderme
                 del hedefler[servis]
+
+    # YouTube kendi takviminde: günde 1, her gün 12:30
+    yt_saat = None
+    if "youtube" in hedefler:
+        ana_utc = datetime.fromisoformat(due_at.replace("Z", "+00:00"))
+        yt = youtube_slot_sec(kayitlar, ana_utc)
+        if yt:
+            yt_saat = yt
+            ad, ek = hedefler["youtube"]
+            hedefler["youtube"] = (ad, {**ek, "dueAt": yt[0]})
+        else:
+            del hedefler["youtube"]
+            sonuc["youtube"] = {"atlandi": "YouTube günlük sınırı (günde 1); elle yüklenebilir"}
+            print("YouTube: yakın boş gün yok, bu video YouTube'a gönderilmiyor (atlandı)")
+
     for servis, (ad, ek) in hedefler.items():
         try:
             kanal = kanal_sec(kanallar, servis, ad)
             post_id = gonderi_olustur({**ortak, **ek, "channelId": kanal["id"]})
             sonuc[servis] = {"id": post_id, "kanal": kanal.get("name")}
+            if servis == "youtube" and yt_saat:
+                sonuc[servis].update(due_at=yt_saat[0], saat_ist=f"{yt_saat[1]:%Y-%m-%d %H:%M}")
             print(f"✓ {servis}: {kanal.get('name')} -> {post_id}")
         except BufferHatasi as e:
             sonuc[servis] = {"hata": str(e)}
@@ -344,7 +418,13 @@ def sirala(args):
     md = [f"### Buffer: {'✅ planlandı' if not hatalar else '⚠️ sorun var'}", "",
           f"**{meta.get('release_adi')}** → {yerel:%d.%m.%Y %H:%M} (İstanbul)", ""]
     for servis, s in sonuc.items():
-        md.append(f"- {servis}: " + (f"✅ {s.get('kanal')}" if "id" in s else f"❌ {s['hata']}"))
+        if "id" in s:
+            ek = f" ({s['saat_ist'][8:10]}.{s['saat_ist'][5:7]} {s['saat_ist'][11:]})" if s.get("saat_ist") else ""
+            md.append(f"- {servis}: ✅ {s.get('kanal')}{ek}")
+        elif "atlandi" in s:
+            md.append(f"- {servis}: ⏭️ atlandı ({s['atlandi']})")
+        else:
+            md.append(f"- {servis}: ❌ {s['hata']}")
     md += ["", f"📌 Sabit yorum: {meta.get('sabit_yorum', '')}"]
     Path(args.rapor).write_text("\n".join(md) + "\n", encoding="utf-8")
     print("\n".join(md))

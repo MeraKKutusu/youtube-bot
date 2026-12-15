@@ -187,6 +187,14 @@ milyonlarca Y saldı" hikâyeleri ise çoğunlukla tutmamış (1-20 B izlenme). 
   aşılır. `slot_sec` her adayı `limit_uygun` ile denetler. Saat değiştirirken yalnızca **ileriye** kaydır
   ve her gün için aynı yap; Buffer'a elle gönderi ekleme (24 saat sayımına girer). "daily posting limit"
   hatası gelirse videoyu YouTube'a elle yüklemesini kullanıcıya söyle (elle yükleme sayıma girmez).
+- **YouTube günde 1 (15 Aralık 2026):** Buffer ücretsiz planda YouTube'a artık **günde en fazla 1**
+  gönderi kabul ediyor (#88'de "maximum number of posts YouTube allows in a day (1)"). Kullanıcı
+  "YouTube günde 1, TikTok günde 2" yolunu seçti. `buffer.py` YouTube'u ayrı takvimde planlar: her gün
+  yalnızca **12:30** (`YOUTUBE_SAATLER`), en yakın boş gün TikTok saatinden en fazla 2 gün sonraysa.
+  Değilse YouTube **atlanır** (`"youtube": {"atlandi": ...}`), video TikTok'ta yine yayınlanır; bu hata
+  değildir, onay başarılı sayılır. Sonuç: günde 2 video TikTok'a, 1'i YouTube'a. Buffer sırası sayılırken
+  her senaryonun **son** kaydı sayılır (`son_kayitlar`). Ücretli plana geçilirse Variables'a
+  `BUFFER_YOUTUBE_GUNLUK_LIMIT=2` eklenir ve `YOUTUBE_SAATLER`'e 21:30 geri konur.
 - Paylaşım saatlerini (`scripts/buffer.py` → `GUN_SLOTLARI`) 2-3 haftalık veri birikmeden
   değiştirme; ilk veri gece 00-01 aktifliği gösteriyor ama örnek çok küçük.
 

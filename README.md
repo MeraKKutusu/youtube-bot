@@ -70,6 +70,7 @@ Ayarlar GitHub mobil uygulamasında yok; **tarayıcıdan github.com**'u kullan
 | `BUFFER_YOUTUBE_KANAL` | Buffer'daki kanal adı | Birden çok YouTube kanalın varsa |
 | `BUFFER_TIKTOK_KANAL` | Buffer'daki kanal adı | Birden çok TikTok kanalın varsa |
 | `BUFFER_GUNLUK_LIMIT` | `100` | Yalnızca Buffer'da ücretli plana geçersen (ücretsiz planda boş bırak = 2) |
+| `BUFFER_YOUTUBE_GUNLUK_LIMIT` | `2` | YouTube'a günde en fazla gönderi (boş = 1; Buffer ücretsiz planı YouTube'a günde 1 izin veriyor, ikinci video yalnızca TikTok'a gider) |
 
 ### 4. Zamanlanmış görev
 Her sabah senaryoları yazan Claude görevi **claude.ai/code** → **Scheduled** bölümündedir.

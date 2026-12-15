@@ -89,12 +89,13 @@ def main():
 
     md = [f"## Haftalık özet ({bas:%d.%m} – {simdi:%d.%m.%Y})", ""]
 
-    planli = [k for k in kayitlar if k.get("durum") in ("planlandi", "kismi")]
+    planli = [k for k in buffer.son_kayitlar(kayitlar) if k.get("durum") in ("planlandi", "kismi")]
     md += [f"### 📅 Paylaşımlar ({len(planli)} video)", ""]
     if planli:
         md += ["| # | Konu | Yayın (İstanbul) | YouTube | TikTok |", "|---|---|---|---|---|"]
         for k in sorted(planli, key=lambda x: x.get("due_at") or ""):
-            yt = "✅" if "id" in (k.get("youtube") or {}) else "❌"
+            y = k.get("youtube") or {}
+            yt = "✅" if "id" in y else ("⏭️" if "atlandi" in y else "❌")
             tt = "✅" if "id" in (k.get("tiktok") or {}) else "❌"
             md.append(f"| {k.get('seri_no')} | [{k.get('konu')}]({k.get('release')}) | "
                       f"{k.get('saat_ist')} | {yt} | {tt} |")
