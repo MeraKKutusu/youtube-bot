@@ -48,7 +48,7 @@
   ],
   "bolumler": [
     {
-      "arama": "bull shark closeup",
+      "arama": "shark underwater closeup",
       "gerilim": true,
       "cumleler": [
         {
@@ -62,7 +62,7 @@
       ]
     },
     {
-      "arama": "bull shark",
+      "arama": "shark swimming ocean",
       "cumleler": [
         {
           "tr": "1937'de, ABD'de...",
@@ -75,7 +75,7 @@
       ]
     },
     {
-      "arama": "bull shark swimming",
+      "arama": "shark underwater",
       "cumleler": [
         {
           "tr": "Amazon'da ise denizden üç bin kilometreden fazla içeride görüldü.",
@@ -84,7 +84,7 @@
       ]
     },
     {
-      "arama": "bull shark underwater",
+      "arama": "shark reef",
       "cumleler": [
         {
           "tr": "Peki tatlı suda nasıl hayatta kalıyor?",
@@ -109,5 +109,9 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-f-197191",
+    "pixabay-f-417869"
   ]
 }

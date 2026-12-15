@@ -46,7 +46,7 @@
   ],
   "bolumler": [
     {
-      "arama": "humpback whale closeup",
+      "arama": "humpback whale underwater closeup",
       "cumleler": [
         {
           "tr": "Bu bir kambur balina.",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "arama": "humpback whale swimming",
+      "arama": "humpback whale breaching",
       "cumleler": [
         {
           "tr": "Balinanın derisi kabuklarının içine doğru büyüyor.",
@@ -110,5 +110,9 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-124502",
+    "pixabay-v-134093"
   ]
 }

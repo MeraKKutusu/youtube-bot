@@ -47,7 +47,7 @@
   ],
   "bolumler": [
     {
-      "arama": "hippo open mouth",
+      "arama": "hippo yawn teeth",
       "gerilim": true,
       "cumleler": [
         {
@@ -97,7 +97,7 @@
       ]
     },
     {
-      "arama": "hippo yawn",
+      "arama": "hippo open mouth water",
       "cumleler": [
         {
           "tr": "Yani su aygırı sana doğru esnerse...",
@@ -109,5 +109,8 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-216240"
   ]
 }
