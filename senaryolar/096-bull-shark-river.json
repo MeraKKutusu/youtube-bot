@@ -1,0 +1,113 @@
+{
+  "seri_no": 96,
+  "konu": "Bull sharks swim far up freshwater rivers (çatışma; hayvan: shark)",
+  "hayvan": "bull shark",
+  "format": "tek_bilgi",
+  "mood": "mysterious",
+  "ok": "sol-ust",
+  "vurgu": {
+    "tr": "İMKANSIZ!",
+    "en": "IMPOSSIBLE!"
+  },
+  "kanca_yazisi": {
+    "tr": "Nehirde köpekbalığı mı?",
+    "en": "A shark in a river?"
+  },
+  "sabit_yorum": {
+    "tr": "Bir nehirde yüzerken bunu bilmek ister miydin? 👇",
+    "en": "Would you want to know this before a river swim? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Bull sharks can swim thousands of km up rivers",
+      "aciklama": "How can a shark live in a river? In 1937 a bull shark was caught in a fisherman's net in the Mississippi at Alton, Illinois.",
+      "hashtagler": [
+        "#bullshark",
+        "#sharks",
+        "#ocean",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Boğa köpekbalığı nehirde nasıl yaşıyor?",
+      "aciklama": "Boğa köpekbalığı tatlı suda nasıl yaşıyor? 1937'de ABD'de Mississippi Nehri'nde, Illinois'deki Alton'da bir balıkçının ağına takıldı.",
+      "hashtagler": [
+        "#köpekbalığı",
+        "#yırtıcıhayvanlar",
+        "#deniz",
+        "#bilgi",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/bull-shark/",
+    "https://utmsi.utexas.edu/science-and-the-sea/print-article/a-shark-in-fresh-water/",
+    "https://gizmodo.com/two-bull-sharks-swam-up-the-mississippi-river-all-the-w-1847300882",
+    "https://www.elasmo-research.org/education/ecology/fresh-bull.htm"
+  ],
+  "bolumler": [
+    {
+      "arama": "bull shark closeup",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Bu bir boğa köpekbalığı.",
+          "en": "This is a bull shark."
+        },
+        {
+          "tr": "Ve denizden çok uzakta, bir nehirde.",
+          "en": "And it's far from the sea, in a river."
+        }
+      ]
+    },
+    {
+      "arama": "bull shark",
+      "cumleler": [
+        {
+          "tr": "1937'de, ABD'de...",
+          "en": "In 1937, in the US..."
+        },
+        {
+          "tr": "Mississippi Nehri'nde bir balıkçının ağına takıldı.",
+          "en": "one got caught in a fisherman's net in the Mississippi."
+        }
+      ]
+    },
+    {
+      "arama": "bull shark swimming",
+      "cumleler": [
+        {
+          "tr": "Amazon'da ise denizden üç bin kilometreden fazla içeride görüldü.",
+          "en": "In the Amazon, they've been seen over 3,000 km from the sea."
+        }
+      ]
+    },
+    {
+      "arama": "bull shark underwater",
+      "cumleler": [
+        {
+          "tr": "Peki tatlı suda nasıl hayatta kalıyor?",
+          "en": "So how does it survive in fresh water?"
+        },
+        {
+          "tr": "Böbrekleri yaklaşık yirmi kat fazla idrar üretiyor.",
+          "en": "Its kidneys make about twenty times more urine."
+        }
+      ]
+    },
+    {
+      "arama": "shark deep sea",
+      "cumleler": [
+        {
+          "tr": "Fazla suyu atıyor, değerli tuzu tutuyor.",
+          "en": "It dumps extra water and keeps precious salt."
+        },
+        {
+          "tr": "Ve böylece denizden çok uzağa yüzebiliyor...",
+          "en": "And so it can swim far from the sea..."
+        }
+      ]
+    }
+  ]
+}

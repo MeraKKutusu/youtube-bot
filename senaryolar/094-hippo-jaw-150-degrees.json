@@ -1,0 +1,113 @@
+{
+  "seri_no": 94,
+  "konu": "Hippo jaws open about 150 degrees (format: olcek; çatışma; hayvan: hippo)",
+  "hayvan": "hippo",
+  "format": "olcek",
+  "mood": "epic",
+  "vurgu": {
+    "tr": "DEVASA!",
+    "en": "ENORMOUS!"
+  },
+  "ok": "sag-ust",
+  "kanca_yazisi": {
+    "tr": "Bu ağız ne kadar açılır?",
+    "en": "How wide does it open?"
+  },
+  "sabit_yorum": {
+    "tr": "Su aygırının tehlikeli olduğunu biliyor muydun? 👇",
+    "en": "Did you know hippos were this dangerous? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "A hippo's jaws open to about 150 degrees",
+      "aciklama": "How wide can a hippo open its mouth? Its jaw hinges far back in the skull, and males clash these jaws in fights.",
+      "hashtagler": [
+        "#hippo",
+        "#dangerousanimals",
+        "#wildlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Su aygırı ağzını ne kadar açabilir?",
+      "aciklama": "Su aygırı ağzını ne kadar açabilir? Çene eklemi kafatasının çok gerisinde; erkekler bu çenelerle çarpışır.",
+      "hashtagler": [
+        "#suaygırı",
+        "#tehlikelihayvanlar",
+        "#hayvanlar",
+        "#doğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.guinnessworldrecords.com/world-records/511789-widest-gape-for-a-mammal",
+    "https://ielc.libguides.com/sdzg/factsheets/hippopotamus/characteristics",
+    "https://animaldiversity.org/accounts/Hippopotamus_amphibius/"
+  ],
+  "bolumler": [
+    {
+      "arama": "hippo open mouth",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Bu bir su aygırı.",
+          "en": "This is a hippo."
+        },
+        {
+          "tr": "Esniyor gibi görünüyor ama bu bir tehdit.",
+          "en": "It looks like a yawn, but it's a threat."
+        }
+      ]
+    },
+    {
+      "arama": "hippo mouth teeth",
+      "cumleler": [
+        {
+          "tr": "Çenesi yaklaşık 150 derece açılıyor.",
+          "en": "Its jaws open about 150 degrees."
+        },
+        {
+          "tr": "Seninki ise yalnızca 45 derece.",
+          "en": "Yours open just 45."
+        }
+      ]
+    },
+    {
+      "arama": "hippo teeth closeup",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Köpek dişleri 50 santimetreye ulaşabilir.",
+          "en": "Its canines can reach 50 centimeters."
+        },
+        {
+          "tr": "Bir cetvelden bile uzun.",
+          "en": "Longer than a ruler."
+        }
+      ]
+    },
+    {
+      "arama": "hippo water",
+      "cumleler": [
+        {
+          "tr": "Erkekler bu dişlerle çene çeneye çarpışır.",
+          "en": "Males clash jaw to jaw with these teeth."
+        }
+      ]
+    },
+    {
+      "arama": "hippo yawn",
+      "cumleler": [
+        {
+          "tr": "Yani su aygırı sana doğru esnerse...",
+          "en": "So if a hippo yawns at you..."
+        },
+        {
+          "tr": "Bu bir davet değil, bir uyarıdır.",
+          "en": "It's not an invitation. It's a warning."
+        }
+      ]
+    }
+  ]
+}

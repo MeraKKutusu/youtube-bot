@@ -1,0 +1,115 @@
+{
+  "seri_no": 95,
+  "konu": "Grizzly bears fight for the best fishing spot at salmon waterfalls (çatışma; hayvan: bear)",
+  "hayvan": "brown bear",
+  "format": "karsilasma",
+  "mood": "tense",
+  "vurgu": {
+    "tr": "VAHŞİ!",
+    "en": "SAVAGE!"
+  },
+  "kanca_yazisi": {
+    "tr": "Şelaleyi kim alacak?",
+    "en": "Who gets the falls?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence hangi ayı kazanırdı? 👇",
+    "en": "Which bear do you think would win? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Two brown bears, one waterfall: who backs down?",
+      "aciklama": "Who gets the best fishing spot at Alaska's Brooks Falls? At Katmai, the most dominant bears hold the pools below the falls.",
+      "hashtagler": [
+        "#brownbear",
+        "#predators",
+        "#wildlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Boz ayılar şelalede kimin üstün olduğunu nasıl seçer?",
+      "aciklama": "Boz ayılar şelaledeki en iyi yeri nasıl paylaşıyor? Alaska'daki Katmai Ulusal Parkı'nda, Brooks Şelalesi'nin altındaki havuzları en baskın ayılar tutuyor.",
+      "hashtagler": [
+        "#bozayı",
+        "#yırtıcıhayvanlar",
+        "#hayvanlar",
+        "#vahşidoğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://home.nps.gov/katm/learn/photosmultimedia/brown-bear-frequently-asked-questions.htm",
+    "https://www.nps.gov/katm/blogs/being-dominant.htm"
+  ],
+  "bolumler": [
+    {
+      "arama": "bear waterfall salmon",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Alaska, Brooks Şelalesi.",
+          "en": "Alaska, Brooks Falls."
+        },
+        {
+          "tr": "İki dev boz ayı aynı yeri istiyor.",
+          "en": "Two huge brown bears want the same spot."
+        }
+      ]
+    },
+    {
+      "arama": "brown bear closeup",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Biri başını kaldırıp kulaklarını dikiyor.",
+          "en": "One raises its head, ears forward."
+        },
+        {
+          "tr": "Diğeri başını eğiyor.",
+          "en": "The other lowers its head."
+        }
+      ]
+    },
+    {
+      "arama": "bear river",
+      "cumleler": [
+        {
+          "tr": "Ve tek pençe atmadan çekiliyor.",
+          "en": "And backs off without a single swipe."
+        },
+        {
+          "tr": "Çünkü bu ayılar birbirini ağır yaralayabilir.",
+          "en": "Because these bears can badly injure each other."
+        }
+      ]
+    },
+    {
+      "arama": "bear catching salmon",
+      "cumleler": [
+        {
+          "tr": "Kazanan en iyi havuzu alır.",
+          "en": "The winner takes the best pool."
+        },
+        {
+          "tr": "Orada günde otuzdan fazla somon yiyebilir.",
+          "en": "There it can eat over thirty salmon a day."
+        }
+      ]
+    },
+    {
+      "arama": "bear fishing",
+      "cumleler": [
+        {
+          "tr": "Sonbaharda iri erkekler 450 kiloyu geçer.",
+          "en": "By fall, big males top 450 kilos."
+        },
+        {
+          "tr": "Ve bu sıra her yıl değişebilir...",
+          "en": "And that ranking can change every year..."
+        }
+      ]
+    }
+  ]
+}

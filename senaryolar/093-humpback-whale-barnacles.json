@@ -1,0 +1,114 @@
+{
+  "seri_no": 93,
+  "konu": "Humpback whales carry hundreds of kilos of barnacles (parazit; tuhaf yaşam; hayvan: whale)",
+  "hayvan": "humpback whale",
+  "format": "tuhaf_yasam",
+  "mood": "mysterious",
+  "vurgu": {
+    "tr": "GİZEMLİ!",
+    "en": "MYSTERIOUS!"
+  },
+  "kanca_yazisi": {
+    "tr": "Sırtında ne taşıyor?",
+    "en": "What is it carrying?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence bu yolcular balinayı rahatsız ediyor mu? 👇",
+    "en": "Do you think these riders bother the whale? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Humpback whales carry up to 450 kg of hitchhikers",
+      "aciklama": "What is growing on this humpback whale? Scientists read the chemistry of these shells to trace where whales have travelled.",
+      "hashtagler": [
+        "#humpbackwhale",
+        "#weirdanimals",
+        "#ocean",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Kambur balina sırtında ne taşıyor?",
+      "aciklama": "Kambur balina sırtında yaklaşık 450 kiloluk ne taşıyor? Bilim insanları bu kabukların kimyasından balinaların yolculuğunu okuyor.",
+      "hashtagler": [
+        "#kamburbalina",
+        "#tuhafhayvanlar",
+        "#okyanus",
+        "#belgesel",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://hakaimagazine.com/features/what-whale-barnacles-know/",
+    "https://marinesanctuary.org/blog/whales-and-barnacles-an-unlikely-duo/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6462050"
+  ],
+  "bolumler": [
+    {
+      "arama": "humpback whale closeup",
+      "cumleler": [
+        {
+          "tr": "Bu bir kambur balina.",
+          "en": "This is a humpback whale."
+        },
+        {
+          "tr": "Ve üzerinde yaklaşık 450 kilo yolcu taşıyor.",
+          "en": "And it carries about 450 kilos of riders."
+        }
+      ]
+    },
+    {
+      "arama": "humpback whale underwater",
+      "cumleler": [
+        {
+          "tr": "Bunlar midye değil.",
+          "en": "These aren't mussels."
+        },
+        {
+          "tr": "Balinaya yapışan kabuklu canlılar.",
+          "en": "They're barnacles stuck to the whale."
+        }
+      ]
+    },
+    {
+      "arama": "humpback whale swimming",
+      "cumleler": [
+        {
+          "tr": "Balinanın derisi kabuklarının içine doğru büyüyor.",
+          "en": "The whale's skin grows up into their shells."
+        },
+        {
+          "tr": "Ve onları yerine kilitliyor.",
+          "en": "Locking them in place."
+        }
+      ]
+    },
+    {
+      "arama": "humpback whale ocean",
+      "cumleler": [
+        {
+          "tr": "Balina yüzdükçe onlar da beslenir.",
+          "en": "As the whale swims, they feed."
+        },
+        {
+          "tr": "Sudaki planktonu süzerek.",
+          "en": "Filtering plankton from the water."
+        }
+      ]
+    },
+    {
+      "arama": "humpback whale tail",
+      "cumleler": [
+        {
+          "tr": "Üstelik kabuklarında, balinanın geçtiği suların izi kalır.",
+          "en": "And their shells record the waters the whale crossed."
+        },
+        {
+          "tr": "Yani her yolcu, yolculuğun kaydını tutuyor...",
+          "en": "So every rider keeps a log of the journey..."
+        }
+      ]
+    }
+  ]
+}
