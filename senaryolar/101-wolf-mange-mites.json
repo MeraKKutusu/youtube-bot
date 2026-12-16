@@ -1,0 +1,110 @@
+{
+  "seri_no": 101,
+  "konu": "Yellowstone wolves fight mange mites that strip their fur (parazit; hayvan: wolf)",
+  "hayvan": "wolf",
+  "format": "tuhaf_yasam",
+  "mood": "tense",
+  "vurgu": {
+    "tr": "KORKUNÇ!",
+    "en": "HORRIFYING!"
+  },
+  "ok": "sol-ust",
+  "kanca_yazisi": {
+    "tr": "Kurdun tüyleri nereye gitti?",
+    "en": "Where did its fur go?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence insanlar bu hatayı telafi etmeli mi? 👇",
+    "en": "Should people fix this mistake? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Wolves losing their fur to a tiny mite",
+      "aciklama": "Why are some Yellowstone wolves losing their fur in winter? Thermal cameras showed how sarcoptic mange mites drain their body heat on cold, windy nights.",
+      "hashtagler": [
+        "#wolf",
+        "#parasite",
+        "#wildlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Kurt tüylerini kaybediyor: suçlu minicik bir akar",
+      "aciklama": "Kurt neden kışın ortasında tüylerini kaybeder? Yellowstone'da termal kameralar, uyuz akarının kurtların vücut ısısını rüzgârlı gecelerde nasıl tükettiğini gösterdi.",
+      "hashtagler": [
+        "#kurt",
+        "#parazit",
+        "#hayvanlar",
+        "#doğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.usgs.gov/news/national-news-release/study-shows-cold-and-windy-nights-physically-drain-mangy-wolves",
+    "https://www.livescience.com/23048-yellowstone-wolves-hit-by-disease.html",
+    "https://www.psu.edu/news/research/story/wolf-mange-part-natures-cycle",
+    "https://www.princeton.edu/index%2Ephp/news/2021/01/25/mange-yellowstone-wolves-reveals-insights-human-scabies-and-conservation-biology"
+  ],
+  "bolumler": [
+    {
+      "arama": "wolf face closeup",
+      "cumleler": [
+        {
+          "tr": "Bu kurt, kışın ortasında tüylerini kaybediyor.",
+          "en": "This wolf is losing its fur in midwinter."
+        }
+      ]
+    },
+    {
+      "arama": "wolf snow",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Suçlu, minicik bir akar.",
+          "en": "The culprit: a tiny mite."
+        },
+        {
+          "tr": "Derisine giriyor, tüyler dökülüyor.",
+          "en": "It burrows into the skin, and the fur falls out."
+        }
+      ]
+    },
+    {
+      "arama": "wolf winter night",
+      "cumleler": [
+        {
+          "tr": "Yellowstone'da termal kameralar kurtları görüntüledi.",
+          "en": "In Yellowstone, thermal cameras filmed the wolves."
+        },
+        {
+          "tr": "Tüysüz kurt, rüzgârda ısısını hızla kaybediyordu.",
+          "en": "A bare wolf lost heat fast in the wind."
+        }
+      ]
+    },
+    {
+      "arama": "wolf eating",
+      "cumleler": [
+        {
+          "tr": "Ağır vakada bu, günde bir iki kilo fazladan et demek.",
+          "en": "In severe cases, that means a couple of extra kilos of meat a day."
+        }
+      ]
+    },
+    {
+      "arama": "wolf pack walking",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Peki bu akarı buraya kim getirdi?",
+          "en": "So who brought this mite here?"
+        },
+        {
+          "tr": "İnsanlar. 1900'lerin başında, kurtları yok etmek için...",
+          "en": "People. In the early 1900s, to wipe out wolves..."
+        }
+      ]
+    }
+  ]
+}

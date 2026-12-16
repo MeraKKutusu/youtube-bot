@@ -111,11 +111,21 @@
 - [x] (kara) Grizzly bears fight for the best fishing spot at salmon waterfalls (çatışma; hayvan: bear) -> senaryolar/095-brown-bear-falls-rank.json
 - [x] (deniz) Bull sharks swim far up freshwater rivers (çatışma; hayvan: shark) -> senaryolar/096-bull-shark-river.json (iki denemede bazking köpekbalığı, çocuklu duvar resmi, maket ağız ve yelkenli montajı geldi; onaylanmadı, yedeği #97)
 - [x] (deniz) Some octopuses crawl out of the water between tide pools (tuhaf yaşam; hayvan: octopus) -> senaryolar/097-octopus-crawls-on-land.json (#96 boğa köpekbalığının yedeği) (ikinci denemede son sahnede yapay görünümlü kırmızı ahtapot fotoğrafı; onaylanmadı, görsel hariç tutuldu, yeniden üretilebilir)
-- [ ] (deniz) Florida Bay dolphins trap fish in rings of mud (çatışma; hayvan: dolphin)
-- [ ] (deniz) Patagonian orcas beach themselves on purpose to grab sea lion pups (çatışma; hayvan: orca)
-- [ ] (deniz) Sand temperature decides whether sea turtle hatchlings are male or female (tuhaf yaşam; hayvan: turtle)
-- [ ] (deniz) Greenland sharks carry parasites hanging from their eyes (parazit; tuhaf yaşam; hayvan: shark)
-- [ ] (kara) Yellowstone wolves fight mange mites that strip their fur (parazit; hayvan: wolf)
+- [x] (deniz) Florida Bay dolphins trap fish in rings of mud (çatışma; hayvan: dolphin) -> senaryolar/098-dolphin-mud-ring-net.json
+- [x] (deniz) Patagonian orcas beach themselves on purpose to grab sea lion pups (çatışma; hayvan: orca) -> senaryolar/099-orca-beach-sea-lion-pup.json
+- [x] (deniz) Sand temperature decides whether sea turtle hatchlings are male or female (tuhaf yaşam; hayvan: turtle) -> senaryolar/100-sea-turtle-sand-decides-sex.json
+- [ ] (deniz) Greenland sharks carry parasites hanging from their eyes (parazit; tuhaf yaşam; hayvan: shark) (stok yok: denenmedi; Grönland köpekbalığı stokta çok nadir, köpekbalığı konularında görüntü zayıf (#81, #96))
+- [x] (kara) Yellowstone wolves fight mange mites that strip their fur (parazit; hayvan: wolf) -> senaryolar/101-wolf-mange-mites.json
 - [ ] (kara) New male lions take over a pride and kill the cubs (çatışma; hayvan: lion)
 - [ ] (kara) Nile crocodiles ambush wildebeest at Mara River crossings (çatışma; hayvan: crocodile)
 - [ ] (kara) Snakes smell with their forked tongue (tuhaf yaşam; hayvan: snake)
+- [ ] (deniz) Kelp gulls peck open wounds on the backs of living right whales in Argentina (parazit; çatışma; hayvan: gull)
+- [ ] (deniz) Sea lice from salmon farms eat young wild salmon alive (parazit; hayvan: salmon)
+- [ ] (deniz) Brown pelicans dive-bomb fish headfirst from high above the sea (çatışma; hayvan: pelican)
+- [ ] (deniz) Male cuttlefish disguise themselves as females to sneak past rival males (tuhaf yaşam; çatışma; hayvan: cuttlefish)
+- [ ] (deniz) Grey seals hunt and kill harbour porpoises (çatışma; hayvan: seal)
+- [ ] (deniz) Octopuses change color while they sleep (tuhaf yaşam; hayvan: octopus)
+- [ ] (kara) Leopards drag their kills up trees to keep them from lions and hyenas (çatışma; hayvan: leopard)
+- [ ] (kara) Crows drop nuts on roads so cars crack them open (tuhaf yaşam; hayvan: crow)
+- [ ] (kara) Crocodiles can survive many months without eating (tuhaf yaşam; hayvan: crocodile)
+- [ ] (kara) African elephants address each other with name-like calls (tuhaf yaşam; hayvan: elephant)

@@ -1,0 +1,112 @@
+{
+  "seri_no": 98,
+  "konu": "Florida Bay dolphins trap fish in rings of mud (çatışma; hayvan: dolphin)",
+  "hayvan": "dolphin",
+  "format": "tek_bilgi",
+  "mood": "epic",
+  "vurgu": {
+    "tr": "USTA!",
+    "en": "GENIUS!"
+  },
+  "kanca_yazisi": {
+    "tr": "Yunus kuyruğuyla ne yapıyor?",
+    "en": "What is its tail doing?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence yunuslar bunu birbirine öğretiyor mu? 👇",
+    "en": "Do you think dolphins teach each other this? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Dolphins build a net out of mud to catch fish",
+      "aciklama": "How do dolphins catch fish with a ring of mud? In Florida Bay, one dolphin sweeps its tail along the bottom while others wait outside the ring.",
+      "hashtagler": [
+        "#dolphin",
+        "#oceanfacts",
+        "#ocean",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Yunus çamurdan ağ örüp balık avlıyor",
+      "aciklama": "Yunus çamurdan ağ örerek nasıl balık avlar? Florida Körfezi'nde bir yunus kuyruğuyla dibi süpürüp balık sürüsünün etrafına çamur halkası çiziyor.",
+      "hashtagler": [
+        "#yunus",
+        "#denizcanlıları",
+        "#okyanus",
+        "#belgesel",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.nhm.ac.uk/wpy/gallery/2014-creative-dining",
+    "https://www.nationalgeographic.com/animals/article/dolphin-animal-marine-mammal-hunting-video-news",
+    "https://en.wikipedia.org/wiki/Mud_ring_feeding"
+  ],
+  "bolumler": [
+    {
+      "arama": "dolphin jumping closeup",
+      "cumleler": [
+        {
+          "tr": "Bu yunus, çamurdan ağ örüyor.",
+          "en": "This dolphin is weaving a net of mud."
+        },
+        {
+          "tr": "Hem de kuyruğuyla.",
+          "en": "With its tail."
+        }
+      ]
+    },
+    {
+      "arama": "dolphin swimming shallow water",
+      "cumleler": [
+        {
+          "tr": "Florida'nın sığ sularında bir balık sürüsünü çembere alıyor.",
+          "en": "In Florida's shallows, it circles a school of fish."
+        },
+        {
+          "tr": "Kuyruğuyla dibi süpürüyor, çamur bulutu yükseliyor.",
+          "en": "Its tail sweeps the bottom and mud rises."
+        }
+      ]
+    },
+    {
+      "arama": "dolphin hunting fish",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Balıklar bulanık halkanın içinde kapana kısılıyor.",
+          "en": "The fish are trapped inside the murky ring."
+        },
+        {
+          "tr": "Çıkış yok, tek yol yukarı.",
+          "en": "No exit, the only way is up."
+        }
+      ]
+    },
+    {
+      "arama": "dolphin pod",
+      "cumleler": [
+        {
+          "tr": "Ama halkanın dışında başka yunuslar bekliyor.",
+          "en": "But other dolphins wait outside the ring."
+        }
+      ]
+    },
+    {
+      "arama": "dolphin jumping out of water",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Balık sudan fırlıyor...",
+          "en": "The fish leaps out..."
+        },
+        {
+          "tr": "...ve havada bir yunusun ağzına yakalanıyor.",
+          "en": "...and is caught in midair by a dolphin."
+        }
+      ]
+    }
+  ]
+}

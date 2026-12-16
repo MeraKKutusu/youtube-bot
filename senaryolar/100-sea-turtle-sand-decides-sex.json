@@ -1,0 +1,115 @@
+{
+  "seri_no": 100,
+  "konu": "Sand temperature decides whether sea turtle hatchlings are male or female (tuhaf yaşam; hayvan: turtle)",
+  "hayvan": "sea turtle",
+  "format": "tek_bilgi",
+  "mood": "mysterious",
+  "vurgu": {
+    "tr": "KRİTİK!",
+    "en": "CRITICAL!"
+  },
+  "kanca_yazisi": {
+    "tr": "Erkek mi, dişi mi?",
+    "en": "Boy or girl?"
+  },
+  "sabit_yorum": {
+    "tr": "Erkek kaplumbağalar yok olursa ne olur sence? 👇",
+    "en": "What happens if male turtles disappear? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Sea turtles: the sand decides if they're male or female",
+      "aciklama": "What decides if a sea turtle hatchling is male or female? Warm sand makes females, cool sand makes males, and on northern Great Barrier Reef beaches about 99% of young green turtles are female.",
+      "hashtagler": [
+        "#seaturtle",
+        "#oceanfacts",
+        "#ocean",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Deniz kaplumbağasının cinsiyetini kum seçiyor",
+      "aciklama": "Deniz kaplumbağası yavrusu erkek mi dişi mi olacak, bunu ne belirler? Sıcak kum dişi, serin kum erkek yavru çıkarır.",
+      "hashtagler": [
+        "#denizkaplumbağası",
+        "#tuhafhayvanlar",
+        "#okyanus",
+        "#bilgi",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://oceanservice.noaa.gov/facts/temperature-dependent.html",
+    "https://www.fisheries.noaa.gov/news/rising-temperatures-turning-major-sea-turtle-population-female",
+    "https://www.npr.org/2022/10/29/1125405534/florida-heat-female-turtles-population-decline"
+  ],
+  "bolumler": [
+    {
+      "arama": "turtle hatchling beach",
+      "cumleler": [
+        {
+          "tr": "Bu yavru kaplumbağa erkek mi, dişi mi?",
+          "en": "Is this baby turtle male or female?"
+        },
+        {
+          "tr": "Bunu kum belirliyor.",
+          "en": "The sand decides."
+        }
+      ]
+    },
+    {
+      "arama": "turtle eggs sand",
+      "cumleler": [
+        {
+          "tr": "Deniz kaplumbağasında cinsiyeti genler değil, sıcaklık seçer.",
+          "en": "In sea turtles, temperature, not genes, picks the sex."
+        },
+        {
+          "tr": "Yumurtalar kumun altında ısınır.",
+          "en": "The eggs warm under the sand."
+        }
+      ]
+    },
+    {
+      "arama": "turtle hatchlings ocean",
+      "cumleler": [
+        {
+          "tr": "Serin kum erkek yapar.",
+          "en": "Cool sand makes males."
+        },
+        {
+          "tr": "Sıcak kum, dişi.",
+          "en": "Warm sand, females."
+        }
+      ]
+    },
+    {
+      "arama": "green sea turtle",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Ama dünya ısınıyor.",
+          "en": "But the world is warming."
+        },
+        {
+          "tr": "Büyük Set Resifi'nin kuzeyinde bilim insanları yeşil kaplumbağaları inceledi.",
+          "en": "Scientists studied green turtles on the northern Great Barrier Reef."
+        }
+      ]
+    },
+    {
+      "arama": "sea turtle swimming",
+      "cumleler": [
+        {
+          "tr": "Genç kaplumbağaların yüzde doksan dokuzu dişi çıktı.",
+          "en": "99 percent of the young turtles were female."
+        },
+        {
+          "tr": "Erkek yavru neredeyse hiç kalmadı...",
+          "en": "Almost no males were left..."
+        }
+      ]
+    }
+  ]
+}

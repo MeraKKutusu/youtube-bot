@@ -1,0 +1,112 @@
+{
+  "seri_no": 99,
+  "konu": "Patagonian orcas beach themselves on purpose to grab sea lion pups (çatışma; hayvan: orca)",
+  "hayvan": "orca",
+  "format": "karsilasma",
+  "mood": "tense",
+  "vurgu": {
+    "tr": "PERVASIZ!",
+    "en": "FEARLESS!"
+  },
+  "ok": "sag-ust",
+  "kanca_yazisi": {
+    "tr": "Orka karaya mı çıkıyor?",
+    "en": "Is it leaving the sea?"
+  },
+  "sabit_yorum": {
+    "tr": "Bu riske değer mi sence? 👇",
+    "en": "Is it worth the risk? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Orcas throw themselves onto the beach to hunt",
+      "aciklama": "Why would an orca beach itself on purpose? At Punta Norte, Argentina, orcas ride waves onto the shore to grab sea lion pups.",
+      "hashtagler": [
+        "#orca",
+        "#predators",
+        "#ocean",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Orka kendini kumsala atıp deniz aslanı avlıyor",
+      "aciklama": "Orka neden kendini bile bile karaya atar? Arjantin'in Punta Norte kıyısında orkalar dalgaya binip kumsaldaki deniz aslanı yavrularını kapıyor.",
+      "hashtagler": [
+        "#orka",
+        "#yırtıcıhayvanlar",
+        "#deniz",
+        "#vahşidoğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.discoverwildlife.com/animal-facts/marine-animals/astonishing-footage-shows-orcas-hunting-sea-lion-puppies",
+    "https://blog.wcs.org/photo/2021/01/25/killer-whale-legacy-punta-norte-argentina/"
+  ],
+  "bolumler": [
+    {
+      "arama": "orca attack",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Bir orka, kumsala doğru hızlanıyor.",
+          "en": "An orca speeds toward the beach."
+        },
+        {
+          "tr": "Hedefi kıyıdaki bir deniz aslanı yavrusu.",
+          "en": "Its target: a sea lion pup on the shore."
+        }
+      ]
+    },
+    {
+      "arama": "orca beach waves",
+      "cumleler": [
+        {
+          "tr": "Arjantin, Punta Norte kıyısı.",
+          "en": "Punta Norte, Argentina."
+        },
+        {
+          "tr": "Orka bir dalgaya biniyor ve kendini kumsala atıyor.",
+          "en": "The orca rides a wave and throws itself onto the sand."
+        }
+      ]
+    },
+    {
+      "arama": "orca hunting",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Yavruyu kapıyor.",
+          "en": "It grabs the pup."
+        },
+        {
+          "tr": "Ama artık karada, mahsur kalabilir.",
+          "en": "But now it is on land, and could get stuck."
+        }
+      ]
+    },
+    {
+      "arama": "orca swimming",
+      "cumleler": [
+        {
+          "tr": "Bir sonraki dalgayla suya geri kayıyor.",
+          "en": "It slides back into the water on the next wave."
+        },
+        {
+          "tr": "Rüzgârlı günlerde ise bu avı pek denemiyor.",
+          "en": "On windy days, it rarely tries this hunt."
+        }
+      ]
+    },
+    {
+      "arama": "orca mother calf",
+      "cumleler": [
+        {
+          "tr": "Ve bu tehlikeli taktiği, anneler yavrularına öğretiyor...",
+          "en": "And mothers teach this risky trick to their young..."
+        }
+      ]
+    }
+  ]
+}
