@@ -1,0 +1,110 @@
+{
+  "seri_no": 103,
+  "konu": "Nile crocodiles ambush wildebeest at Mara River crossings (çatışma; hayvan: crocodile; #99 orkanın yedeği)",
+  "hayvan": "crocodile",
+  "format": "olcek",
+  "mood": "epic",
+  "vurgu": {
+    "tr": "ÖLÜMCÜL!",
+    "en": "DEADLY!"
+  },
+  "ok": "sag-ust",
+  "kanca_yazisi": {
+    "tr": "Asıl katil kim?",
+    "en": "Who is the real killer?"
+  },
+  "sabit_yorum": {
+    "tr": "Sen bu nehri geçmeye cesaret eder miydin? 👇",
+    "en": "Would you dare to cross this river? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Crocodiles wait at the Mara River, but the river kills more",
+      "aciklama": "Crocodiles ambush wildebeest at the Mara River crossings. A 2017 study found about 6,250 wildebeest die there each year, the mass of 10 blue whales.",
+      "hashtagler": [
+        "#crocodile",
+        "#predators",
+        "#wildlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Timsahlar Mara Nehri'nde pusuda: asıl katil kim?",
+      "aciklama": "Timsahlar Mara Nehri'nde göç eden antilopları pusuda bekler; ama asıl katil kim? 2017'deki bir araştırmaya göre burada her yıl yaklaşık 6.250 antilop ölüyor.",
+      "hashtagler": [
+        "#timsah",
+        "#yırtıcıhayvanlar",
+        "#hayvanlar",
+        "#belgesel",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.nationalgeographic.com/animals/article/wildebeest-serengeti-migration-carcasses",
+    "https://sciencedaily.com/releases/2017/06/170619151523.htm",
+    "https://www.discoverwildlife.com/animal-facts/crocodile-wildebeest-photo",
+    "https://www.pbs.org/wnet/nature/wildebeest-cross-crocodile-infested-water/27841"
+  ],
+  "bolumler": [
+    {
+      "arama": "crocodile open mouth",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Bu timsahlar, Mara Nehri'nde sürüyü bekliyor.",
+          "en": "These crocodiles wait for the herd in the Mara River."
+        },
+        {
+          "tr": "Bir milyondan fazla antilop bu nehri geçer.",
+          "en": "Over a million wildebeest cross this river."
+        }
+      ]
+    },
+    {
+      "arama": "crocodile attack",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Timsah sudan fırlıyor ve bir antilobu yakalıyor.",
+          "en": "A crocodile bursts from the water and grabs one."
+        }
+      ]
+    },
+    {
+      "arama": "crocodile river",
+      "cumleler": [
+        {
+          "tr": "Ama asıl katil timsah değil.",
+          "en": "But the real killer isn't the crocodile."
+        },
+        {
+          "tr": "Nehrin kendisi.",
+          "en": "It's the river itself."
+        }
+      ]
+    },
+    {
+      "arama": "crocodile water",
+      "cumleler": [
+        {
+          "tr": "Her yıl yaklaşık altı bin antilop boğularak ölüyor.",
+          "en": "About six thousand wildebeest drown here every year."
+        },
+        {
+          "tr": "Bu, on mavi balina ağırlığında et.",
+          "en": "That's the weight of ten blue whales."
+        }
+      ]
+    },
+    {
+      "arama": "crocodile eating",
+      "cumleler": [
+        {
+          "tr": "Timsahlar bunun ancak küçük bir kısmını yiyebiliyor...",
+          "en": "The crocodiles can eat only a small part of it..."
+        }
+      ]
+    }
+  ]
+}

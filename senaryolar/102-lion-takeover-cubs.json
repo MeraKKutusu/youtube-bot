@@ -1,0 +1,116 @@
+{
+  "seri_no": 102,
+  "konu": "New male lions take over a pride and kill the cubs (çatışma; hayvan: lion; #98 yunusun yedeği)",
+  "hayvan": "lion",
+  "format": "karsilasma",
+  "mood": "tense",
+  "vurgu": {
+    "tr": "ACIMASIZ!",
+    "en": "RUTHLESS!"
+  },
+  "kanca_yazisi": {
+    "tr": "Yeni erkek ne yapacak?",
+    "en": "What will they do?"
+  },
+  "sabit_yorum": {
+    "tr": "Dişiler bunu engelleyebilir mi sence? 👇",
+    "en": "Can the females stop this? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Why new male lions kill the cubs",
+      "aciklama": "What happens when new male lions take over a pride? In the Serengeti, more than a quarter of all cubs are killed by invading males.",
+      "hashtagler": [
+        "#lion",
+        "#predators",
+        "#wildlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Aslan sürüsüne yeni erkekler gelince ne olur?",
+      "aciklama": "Aslan sürüsünü yeni erkekler ele geçirince yavrulara ne olur? Serengeti'de yavruların dörtte birinden fazlası sürüye giren erkekler tarafından öldürülüyor.",
+      "hashtagler": [
+        "#aslan",
+        "#yırtıcıhayvanlar",
+        "#hayvanlar",
+        "#vahşidoğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.smithsonianmag.com/science-nature/the-truth-about-lions-11558237/",
+    "https://ielc.libguides.com/sdzg/factsheets/lions/reproduction",
+    "https://www.nationalgeographic.com/animals/article/lion-pride-family-dynamics-females"
+  ],
+  "bolumler": [
+    {
+      "arama": "lion roaring closeup",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Yeni erkek aslanlar sürüye geldi.",
+          "en": "New male lions have arrived at the pride."
+        },
+        {
+          "tr": "İlk iş, yavruları arıyorlar.",
+          "en": "First, they look for the cubs."
+        }
+      ]
+    },
+    {
+      "arama": "lion fight",
+      "cumleler": [
+        {
+          "tr": "Eski erkekler kavgada yenildi.",
+          "en": "The old males lost the fight."
+        },
+        {
+          "tr": "Şimdi sürü yeni sahiplerin.",
+          "en": "Now the pride has new owners."
+        }
+      ]
+    },
+    {
+      "arama": "lion cubs",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Ama yavrular başka bir erkeğin.",
+          "en": "But the cubs belong to another male."
+        },
+        {
+          "tr": "Ve yeni erkekler onları öldürüyor.",
+          "en": "And the new males kill them."
+        }
+      ]
+    },
+    {
+      "arama": "lion lioness",
+      "cumleler": [
+        {
+          "tr": "Serengeti'de yavruların dörtte birinden fazlası böyle ölüyor.",
+          "en": "In the Serengeti, over a quarter of cubs die this way."
+        }
+      ]
+    },
+    {
+      "arama": "lion male walking",
+      "cumleler": [
+        {
+          "tr": "Neden mi?",
+          "en": "Why?"
+        },
+        {
+          "tr": "Yavrusu ölen dişi yeniden çiftleşmeye hazır hale gelir.",
+          "en": "A female who loses her cubs is soon ready to mate again."
+        },
+        {
+          "tr": "Ve yeni erkekler, kendi yavrularını ister...",
+          "en": "And the new males want cubs of their own..."
+        }
+      ]
+    }
+  ]
+}
