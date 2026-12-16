@@ -8,7 +8,6 @@
     "tr": "ÖLÜMCÜL!",
     "en": "DEADLY!"
   },
-  "ok": "sag-ust",
   "kanca_yazisi": {
     "tr": "Asıl katil kim?",
     "en": "Who is the real killer?"
@@ -48,7 +47,7 @@
   ],
   "bolumler": [
     {
-      "arama": "crocodile open mouth",
+      "arama": "crocodile teeth closeup",
       "gerilim": true,
       "cumleler": [
         {
@@ -85,7 +84,7 @@
       ]
     },
     {
-      "arama": "crocodile water",
+      "arama": "crocodile river swimming",
       "cumleler": [
         {
           "tr": "Her yıl yaklaşık altı bin antilop boğularak ölüyor.",
@@ -106,5 +105,9 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-10796",
+    "pixabay-v-13989"
   ]
 }
