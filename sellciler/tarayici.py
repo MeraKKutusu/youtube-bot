@@ -178,8 +178,8 @@ def run(coin, b, btc, L=12, R=4):
         mn3 = min(rs[i], rs[i-1], rs[i-2]); mx3 = max(rs[i], rs[i-1], rs[i-2])
         son30 = b[i]["t"] >= (time.time() - 30 * 86400) * 1000
         if son30:
-            yapiL = c[i] > e200[i] and e50[i] >= e200[i] * 0.99 and aS is not None and bullRev and rs[i] > rs[i-1] and (mn3 < 44 or mn3 > aSR + 2) and c[i] >= aS - 0.25 * at[i]
-            yapiS = c[i] < e200[i] and e50[i] <= e200[i] * 1.01 and aR is not None and bearRev and rs[i] < rs[i-1] and (mx3 > 56 or mx3 < aRR - 2) and c[i] <= aR + 0.25 * at[i]
+            yapiL = c[i] > e200[i] and e50[i] >= e200[i] * 0.99 and aS is not None and bullRev and rs[i] > rs[i-1] and (mn3 < 44 or (aSR is not None and mn3 > aSR + 2)) and c[i] >= aS - 0.25 * at[i]
+            yapiS = c[i] < e200[i] and e50[i] <= e200[i] * 1.01 and aR is not None and bearRev and rs[i] < rs[i-1] and (mx3 > 56 or (aRR is not None and mx3 < aRR - 2)) and c[i] <= aR + 0.25 * at[i]
             if yapiL or yapiS:
                 tani("1_ham_sinyal")
                 if (yapiL and not bL) or (yapiS and not bS): tani("2_btc_yonu_eledi")
@@ -366,8 +366,12 @@ def main():
         if not b: yok.append(coin); continue
         if b[-1]["t"] != son_mum:                      # veri gecikmis: son kapanan mum yok
             yok.append(coin + "(eski veri)"); continue
+        try:
+            r = run(coin, b, btc)
+        except Exception as e:                       # tek coinin bozuk verisi tum taramayi dusurmesin
+            print(f"UYARI {coin}: {type(e).__name__}: {e}", flush=True)
+            yok.append(coin + "(hata)"); continue
         ok += 1
-        r = run(coin, b, btc)
         if r[0] is None and len(r) == 2: continue
         pos, sigs, trades, info = r
         HACIM.append(info['qv'])
