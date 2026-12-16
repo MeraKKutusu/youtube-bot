@@ -84,7 +84,7 @@
       ]
     },
     {
-      "arama": "wolf eating",
+      "arama": "wolf walking snow",
       "cumleler": [
         {
           "tr": "Ağır vakada bu, günde bir iki kilo fazladan et demek.",
@@ -106,5 +106,8 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-253678"
   ]
 }

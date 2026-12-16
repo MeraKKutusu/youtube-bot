@@ -46,7 +46,7 @@
   ],
   "bolumler": [
     {
-      "arama": "orca attack",
+      "arama": "orca wild ocean",
       "gerilim": true,
       "cumleler": [
         {
@@ -73,7 +73,7 @@
       ]
     },
     {
-      "arama": "orca hunting",
+      "arama": "orca dorsal fin sea",
       "gerilim": true,
       "cumleler": [
         {
@@ -87,7 +87,7 @@
       ]
     },
     {
-      "arama": "orca swimming",
+      "arama": "orca swimming ocean",
       "cumleler": [
         {
           "tr": "Bir sonraki dalgayla suya geri kayıyor.",
@@ -100,7 +100,7 @@
       ]
     },
     {
-      "arama": "orca mother calf",
+      "arama": "orca mother calf wild",
       "cumleler": [
         {
           "tr": "Ve bu tehlikeli taktiği, anneler yavrularına öğretiyor...",
@@ -108,5 +108,11 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-110314",
+    "pixabay-v-110312",
+    "pixabay-v-244904",
+    "pixabay-f-74081"
   ]
 }

@@ -95,7 +95,7 @@
       ]
     },
     {
-      "arama": "dolphin jumping out of water",
+      "arama": "dolphin leaping ocean",
       "gerilim": true,
       "cumleler": [
         {
@@ -108,5 +108,8 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-74891"
   ]
 }
