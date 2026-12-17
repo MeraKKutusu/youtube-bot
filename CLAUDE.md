@@ -80,24 +80,36 @@ salyangozu, taş balığı (#27), balon balığı (#33; Pixabay'de etiket yalnı
 reddedilir; arılar dahil). Büyük beyaz köpekbalığı (#40) aramada maket, duvar resmi ve başka köpekbalıkları geliyor; yunus (#39) aramada akvaryum balıkları ve yunussuz deniz manzarası geliyor (genel "shark"/"dolphin" konusu seç, tür adına bağlı konu seçme). Afrika mandası (#43; "buffalo" etiketiyle bizon, ahırdaki inek ve su mandası geliyor) ve bukalemun (#46; "chameleon" etiketiyle iguana, agama ve başka kertenkeleler geliyor). İmparator penguen (#52; "emperor penguin" aramasında kral, Afrika ve Gentoo pengueni geliyor; genel "penguin" konusu seç). Kral kobra (#53; "cobra" etiketiyle araba amblemi, ahşap oyma ve renkli çizim geliyor) ve zehirli ok kurbağası (#54; "dart frog" aramasında tek klip var, gerisi sıradan kurbağa). Vampir yarasa (#57; "vampire bat" aramasında yalnızca meyve yarasası ve yeşil gözlü yapay yarasa geliyor). Mors (#83; stokta yalnızca 2 mors görüntüsü var, ilk karede hayvan tanınmıyor). Fil foku (#80; "elephant seal" aramasında liman foku, deniz aslanı ve uzak koloni geliyor, tek gerçek klip var) ve denizyıldızı (#77; kumsalda minik denizyıldızı ve sepette süs denizyıldızı geliyor). Boğa köpekbalığı (#96; "bull shark"/"shark" aramasında bazking köpekbalığı, çocuklu duvar resmi, maket ağız ve yelkenli montajı geliyor; köpekbalığı konularında görüntü zayıf, #81 de takıldı). Somon (#106; "salmon" etiketiyle balıkçı, Salmon River'da kayıkçı ve somon renkli kakadu geliyor, yalnızca 2 gerçek sualtı klibi var, ilk karede balık görünmüyor). Dev kalamar (#26) ve mavi balina (#30) stokta yanlış tür ya da
 çizgi film olarak geliyor; dikkat. Yeni bir hayvan iki denemede de bulunamazsa bu listeye ekle.
 
-## Uzun video (haftalık, kullanıcı isteği 15 Aralık 2026)
+## Uzun video (haftada 2, kullanıcı isteği 15-17 Aralık 2026)
 
-Shorts'a ek olarak **haftada 1** yatay (1920x1080) uzun video: 5-8 dk "derleme belgesel".
-Kullanıcı bunları YouTube'a **elle yükler** (Buffer'a gitmez; günde 1 YouTube sınırına girmez).
+Shorts'a ek olarak **haftada 2** (çarşamba ve pazar) yatay (1920x1080) uzun video: **8-10 dk**
+"derleme belgesel". Kullanıcı bunları YouTube'a **elle yükler** (Buffer'a gitmez; günde 1 YouTube
+sınırına girmez). Amaç reklam geliri: 4.000 saat izlenme (yalnızca uzun videolar sayılır) ve
+**8 dk üstü** (video ortası reklam açılır). Neden 2, daha fazla değil: her video ~80-90 sahne
+stok görüntü ister ve bol görüntülü hayvan sayısı sınırlı; aynı görüntüler videolar arasında
+tekrar ederse YouTube "tekrar kullanılan / seri üretilmiş içerik" sayıp kanalın gelirini
+kapatabilir. Kalite sayıdan önemli; kullanıcı da telefondan elle yüklüyor.
 
-- **Konu:** Shorts konularımızla aynı tema (deniz/vahşi hayvan, çatışma, tuhaf yaşam). Her bölüm
-  genelde **yayınlanmış bir Shorts konusunun** genişletilmiş hâli; bir başlık altında 5-7 bölüm
-  ("Vahşi doğanın en ölümcül 6 av taktiği", "Okyanusun en tuhaf parazitleri", "Ölümsüz hayvanlar").
-  Kullanılan Shorts'ları `kisa_kaynaklar` alanına yaz. Yalnızca **bol görüntüsü olan** hayvanlar
-  (stok listesindeki "bulunamayan" hayvanları koyma). En iyi tutan Shorts konuları önce.
-- **Ne zaman:** Pazar günü günlük görevde, o hafta `uzun/` klasörüne senaryo eklenmediyse 1 tane yaz.
-  Dosya: `uzun/<uzun_no 3 hane>-<kisa-ingilizce-ya-da-turkce-ad>.json`. Push'lanınca
-  `Uzun Video Üret` workflow'u çalışır (~15-25 dk), Release etiketi `uzun-<run>-<attempt>-<ad>`.
-- **Senaryo:** 500-800 Türkçe kelime (her ~90 kelime ≈ 1 dk). İlk bölüm giriş (`bolum_adi: "Giriş"`,
-  başlıksız, 4-6 cümle, ne izleyeceğini vaat eder), sonra `baslik`lı bölümler (geri sayım iyi tutar:
-  "6. ...", ..., "1. ..."). Her bölüm 7-11 kısa cümle, Shorts'taki doğrulanmış bilgiler + kaynaklı yeni
-  ayrıntılar. Aynı **doğruluk kontrolü (iki tur)** kuralı geçerli; her kaynak `kaynaklar`'a.
-  Kapanışta izleyiciye soru serbest (uzun videoda yorum sinyali önemli).
+- **Konu:** Shorts konularımızla aynı tema (deniz/vahşi hayvan, çatışma, tuhaf yaşam). Bir başlık
+  altında **8-10 bölüm** ("Vahşi doğanın en ölümcül 9 av taktiği", "Okyanusun en tuhaf 8
+  parazidi", "Ölümsüz 8 hayvan"). Bölümlerin çoğu **yayınlanmış bir Shorts konusunun** genişletilmiş
+  hâli, en az 2'si yeni konu. Kullanılan Shorts'ları `kisa_kaynaklar`'a yaz; bir Shorts en fazla
+  **bir** uzun videoda kullanılır (önceki `uzun/*.json` dosyalarına bak). Yalnızca **bol görüntüsü
+  olan** hayvanlar; aynı hayvan bir videoda en fazla 2 bölüm. En iyi tutan Shorts konuları önce.
+- **Ne zaman:** Çarşamba ve pazar günlük görevde, o gün `uzun/` klasörüne senaryo eklenmediyse 1
+  tane yaz. Dosya: `uzun/<uzun_no 3 hane>-<kisa-ad>.json`. Push'lanınca `Uzun Video Üret`
+  workflow'u çalışır (~20-30 dk), Release etiketi `uzun-<run>-<attempt>-<ad>`.
+- **Senaryo:** **850-1000 Türkçe kelime** (≈ 0,6 sn/kelime → 8:30-10 dk; kalite kontrolü 8:10
+  altını reddeder). İlk bölüm giriş (`bolum_adi: "Giriş"`, başlıksız, 5-7 cümle, ne izleyeceğini
+  vaat eder; ilk 30 sn izleyiciyi tutar), sonra `baslik`lı bölümler (geri sayım: "9. ...", ...,
+  "1. ..."). Her bölüm 9-12 kısa cümle (~80-95 kelime), Shorts'taki doğrulanmış bilgiler +
+  kaynaklı yeni ayrıntılar. Aynı **doğruluk kontrolü (iki tur)** kuralı geçerli; her kaynak
+  `kaynaklar`'a. Kapanışta izleyiciye soru + "Merak Kutusu'nda kal" serbest.
+- **Reklam dostu (YouTube reklamveren kuralları):** av/çatışma anlatılır ama kan, yara, ölü hayvan
+  ayrıntısı **anlatılmaz ve gösterilmez** ("parçaladı, kanlar içinde" yok; "avı yakaladı" var).
+  Başlık ve kapak abartısız ve doğru (tık tuzağı yok), küfür yok, korkutucu ceset/leş görüntüsü yok
+  (`uzun.py` bu etiketli görüntüleri eler; görsel kontrolde yine bak). Seslendirme ve senaryo özgün,
+  kaynaklar açıklamada; bu, "tekrar kullanılan içerik" kuralına karşı kanıt.
 - **Biçim:**
   ```json
   { "uzun_no": 2, "konu": "...", "kisa_kaynaklar": ["061-orca-wave-wash-seal"], "mood": "epic",
@@ -118,7 +130,8 @@ Kullanıcı bunları YouTube'a **elle yükler** (Buffer'a gitmez; günde 1 YouTu
   `secilen_gorseller` (`sahne` numarası) ile bul, `haric`'e ekle, `Uzun Video Üret`'i elle çalıştır.
   `kapak.jpg`'ye de bak. Uygunsa kullanıcıya Release linkini ver ve yükleme adımlarını yaz:
   **video.mp4** ve **kapak.jpg**'yi indir → YouTube Studio → **Yükle** → başlık/açıklama/etiketler
-  `youtube.txt`'den → **Küçük resim**: kapak.jpg → Çocuklara özel değil → Herkese açık.
+  `youtube.txt`'den → **Küçük resim**: kapak.jpg → Çocuklara özel değil → **Para kazanma: Açık**,
+  reklam türlerinde **video ortası reklamlar** açık (yerleşim "Otomatik") → Herkese açık.
   Açıklamadaki zaman damgaları YouTube'da otomatik bölüm olur.
 
 ## Görsel kontrol (her video, Buffer'dan önce)

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Uzun (yatay, 1920x1080) YouTube videosu üretir: Shorts konularından derleme belgesel.
+"""Uzun (yatay, 1920x1080) YouTube videosu üretir: Shorts konularından 8-10 dk derleme belgesel.
 
 Senaryo: uzun/<no 3 hane>-<ad>.json (bkz. CLAUDE.md → "Uzun video"). Her bölüm bir hayvan /
 bir taktik; bölümler genelde yayınlanmış Shorts konularının genişletilmiş hâlidir.
@@ -33,7 +33,7 @@ U.DURAKLAMA = {"kanca": 0.5, "soru": 0.7, "sahne": 1.1, "cumle": 0.35}
 
 SAHNE_EN_AZ = 5.0       # sahne en az bu kadar sürer (sonra ilk cümle sonunda değişir)
 SAHNE_EN_FAZLA = 9.0    # daha uzun sahne ikiye bölünür
-EN_AZ_SURE = 180.0      # kalite: video en az 3 dk
+EN_AZ_SURE = 490.0      # kalite: en az 8:10 (8 dk üstü = video ortası reklam; pay bırak)
 ARKA_PLAN_SINIRI = 0.15 # kalite: sahnelerin en fazla %15'i görüntüsüz olabilir
 BASLIK_SURE = 3.5       # bölüm başlık kartı süresi
 MIN_VIDEO_GENISLIK = 1280
@@ -88,9 +88,14 @@ ESARET = ("zoo", "aquarium", "pool", "visitor", "show", "captiv", "seaworld", "h
           "people", "person", "child", "cage", "enclosure", "loro park", "marineland", "cougar", "puma", "mountain lion")
 
 
+# Reklam dostu (YouTube reklamveren kuralları): kan, yara, leş, ceset görüntüsü kullanılmaz
+REKLAM_DISI = ("blood", "bloody", "carcass", "corpse", "dead", "gore", "wound", "injur", "meat",
+               "slaughter", "butcher")
+
+
 def _esaret_mi(etiketler, hayvan):
     t = str(etiketler).lower()
-    return any(k in t and k not in hayvan for k in ESARET)
+    return any(k in t and k not in hayvan for k in ESARET + REKLAM_DISI)
 
 
 def _api(url, params, anahtar):

@@ -1,17 +1,20 @@
 {
   "uzun_no": 1,
-  "konu": "Vahşi doğanın en ölümcül 6 av taktiği",
+  "konu": "Vahşi doğanın en ölümcül 9 av taktiği",
   "kisa_kaynaklar": [
+    "064-cuttlefish-passing-stripes",
+    "041-octopus-punches-fish",
     "073-lion-hunts-fail",
     "075-wolves-vs-bison",
     "092-lionfish-water-jet-hunt",
     "078-grouper-moray-hunting-team",
+    "060-crocodile-stick-bait",
     "076-crocodile-death-roll",
     "061-orca-wave-wash-seal"
   ],
   "mood": "epic",
-  "baslik": "Vahşi Doğanın En Ölümcül 6 Av Taktiği",
-  "aciklama": "Orkalar dalga yapıyor, aslan balığı su püskürtüyor, timsah avını döndürüyor. Vahşi doğanın en akıllı avcıları ve ölümcül taktikleri, bilimsel araştırmalarla.",
+  "baslik": "Vahşi Doğanın En Ölümcül 9 Av Taktiği",
+  "aciklama": "Mürekkep balığı avını hipnotize ediyor, timsah dal tuzağı kuruyor, orkalar dalga yapıyor. Vahşi doğanın en akıllı avcıları ve av taktikleri, bilimsel araştırmalarla.",
   "hashtagler": [
     "#vahşidoğa",
     "#belgesel",
@@ -27,12 +30,14 @@
     "kurt sürüsü",
     "aslan",
     "müren",
-    "Merak Kutusu"
+    "Merak Kutusu",
+    "mürekkep balığı",
+    "ahtapot"
   ],
   "sabit_yorum": "Sence en ölümcül taktik hangisi? 👇",
   "kapak": {
-    "yazi": "En ölümcül 6 taktik",
-    "bolum": 6
+    "yazi": "En ölümcül 9 taktik",
+    "bolum": 9
   },
   "kaynaklar": [
     "https://ielc.libguides.com/sdzg/factsheets/lions/diet",
@@ -47,7 +52,14 @@
     "https://www.fisheries.noaa.gov/species/killer-whale",
     "https://digitalcommons.unl.edu/usdeptcommercepub/306",
     "https://www.nps.gov/yell/learn/nature/wolves.htm",
-    "https://www.nature.com/articles/nature06062"
+    "https://www.nature.com/articles/nature06062",
+    "https://www.bristol.ac.uk/biology/news/2025/cuttlefish-mesmerise-their-prey-with-a-moving-skin-pattern-study-finds.html",
+    "https://research-information.bris.ac.uk/en/publications/stealth-and-deception-adaptive-motion-camouflage-in-hunting-broad/",
+    "https://www.nationalgeographic.com/animals/article/octopuses-punch-fish-predators-red-sea",
+    "https://www.npr.org/2024/09/23/nx-s1-5120912/octopuses-and-fish-hunt-enforce",
+    "https://www.sciencedaily.com/releases/2013/12/131204182433.htm",
+    "https://blogs.scientificamerican.com/tetrapod-zoology/tool-use-in-crocodylians-crocodiles-and-alligators-use-sticks-as-lures-to-attract-waterbirds/",
+    "https://www.nwf.org/Magazines/National-Wildlife/2014/AugSept/Animals/News-of-the-Wild-Crocodiles"
   ],
   "bolumler": [
     {
@@ -58,15 +70,60 @@
         "crocodile closeup"
       ],
       "cumleler": [
-        "Vahşi doğada her av, bir ölüm kalım savaşı.",
+        "Vahşi doğada her av, bir hayatta kalma savaşı.",
         "Ama kazananlar, her zaman en güçlüler değil.",
-        "Kimi dalga yapıyor. Kimi su püskürtüyor. Kimi de başka bir türle ortaklık kuruyor.",
-        "İşte vahşi doğanın en ölümcül altı av taktiği.",
-        "Altıdan bire doğru gidiyoruz. Ve bir numarayı, sona sakladık."
+        "Bu videoda, her biri araştırmalarla belgelenmiş dokuz gerçek taktik var.",
+        "Kimi avını hipnotize ediyor. Kimi tuzak kuruyor. Kimi dalga yapıyor. Kimi de başka bir türle ortaklık kuruyor.",
+        "İşte vahşi doğanın en ölümcül dokuz av taktiği.",
+        "Dokuzdan bire doğru gidiyoruz. Ve bir numarayı, sona sakladık."
       ]
     },
     {
-      "baslik": "6. Aslanların pususu",
+      "baslik": "9. Mürekkep balığının hipnozu",
+      "hayvan": "cuttlefish",
+      "arama": [
+        "cuttlefish closeup",
+        "cuttlefish color",
+        "cuttlefish reef",
+        "cuttlefish swimming"
+      ],
+      "cumleler": [
+        "Dokuz numara: mürekkep balığı.",
+        "Mürekkep balığı, ahtapot ve kalamarın akrabası.",
+        "Derisindeki renk hücreleri sayesinde, saniyeler içinde renk değiştirebiliyor.",
+        "Ve bu yeteneği, ava çıkınca bir silaha dönüşüyor.",
+        "Bir mürekkep balığı, bir yengece yaklaşıyor. Derisinde siyah çizgiler akmaya başlıyor.",
+        "Çizgiler başından kollarına doğru, durmadan aşağı kayıyor.",
+        "Araştırmacılara göre yengeç, yaklaşan avcıyı fark etmekte zorlanıyor.",
+        "Bristol Üniversitesi ekibi, bu avları vahşi doğada filme aldı.",
+        "Laboratuvarda da yengeçler, çizgili desene karşı yaklaşan tehlikeye daha az tepki verdi.",
+        "Yengeç yeterince yakına gelince, mürekkep balığı iki uzun dokungacını fırlatıyor. Ve av, bir anda yakalanıyor."
+      ]
+    },
+    {
+      "baslik": "8. Ahtapotun yumruğu",
+      "hayvan": "octopus",
+      "arama": [
+        "octopus closeup",
+        "octopus underwater",
+        "octopus reef",
+        "octopus eye"
+      ],
+      "cumleler": [
+        "Sekiz numara: ahtapot.",
+        "Ahtapotun üç kalbi ve mavi kanı var. Kollarında da yüzlerce vantuz.",
+        "Ama asıl şaşırtıcı olan, avlanırken yaptığı şey.",
+        "Kızıldeniz'de ahtapotlar, balıklarla birlikte avlanıyor.",
+        "Balıklar avı arıyor. Ahtapot ise yönü seçiyor ve kayaların arasına kollarını uzatıyor.",
+        "Ama bazı balıklar bedavacı. Çalışmadan, avdan pay almak istiyorlar.",
+        "O zaman ahtapot, onlara yumruk atıyor.",
+        "Bir orfoz türü, katıldığı avların yaklaşık yarısında yumruk yedi.",
+        "Bunu Max Planck Enstitüsü'nden Eduardo Sampaio ve ekibi, kameraya aldı.",
+        "Yani bu ekipte son kararı ahtapot veriyor. Ve tembellik eden, yumruğu yiyor."
+      ]
+    },
+    {
+      "baslik": "7. Aslanların pususu",
       "hayvan": "lion",
       "arama": [
         "lion stalking grass",
@@ -75,7 +132,7 @@
         "lion pride savanna"
       ],
       "cumleler": [
-        "Altı numara: aslanlar.",
+        "Yedi numara: aslanlar.",
         "Bir dişi aslan, otların arasında sürünüyor. Hedefi, otlayan bir sürü.",
         "Yavaşça yaklaşıyor. Her adımda duruyor.",
         "Birden fırlıyor. Ama sürü dağılıyor ve av kaçıyor.",
@@ -89,7 +146,7 @@
       ]
     },
     {
-      "baslik": "5. Kurt sürüsü",
+      "baslik": "6. Kurt sürüsü",
       "hayvan": "wolf",
       "arama": [
         "wolf pack snow",
@@ -98,12 +155,12 @@
         "wolf pack winter"
       ],
       "cumleler": [
-        "Beş numara: kurtlar.",
+        "Altı numara: kurtlar.",
         "Bir kurt sürüsü, karda bir bizona yaklaşıyor.",
         "Erkek bir bizon, yaklaşık bir ton.",
         "Ve bizon, çoğu zaman kaçmıyor. Durup savaşıyor.",
         "Tek bir kurdun, onu öldürme şansı neredeyse yok.",
-        "Bizon tekme atıyor, boynuz geçiriyor. Bazı kurtlar, bu kavgada ezilerek ölüyor.",
+        "Bizon tekme atıyor, boynuz geçiriyor. Bazı kurtlar, bu kavgada ağır yaralanıyor, hatta ölüyor.",
         "Yellowstone'da bu avlar, yıllarca izlendi.",
         "Sonuç şaşırtıcı. Başarı, sürü büyüdükçe artıyor. Ta ki on üç kurda kadar.",
         "Daha kalabalık sürülerde, fazladan kurtlar artık işe yaramıyor.",
@@ -112,7 +169,7 @@
       ]
     },
     {
-      "baslik": "4. Aslan balığının su jeti",
+      "baslik": "5. Aslan balığının su jeti",
       "hayvan": "lionfish",
       "arama": [
         "lionfish closeup",
@@ -121,20 +178,21 @@
         "lionfish spines"
       ],
       "cumleler": [
-        "Dört numara: aslan balığı.",
+        "Beş numara: aslan balığı.",
         "Aslan balığı, küçük bir balığa yaklaşıyor. Sonra ona su püskürtüyor.",
         "Önce geniş yüzgeçlerini yelpaze gibi açıyor. Avını köşeye sıkıştırıyor.",
         "Av şaşırıp ona doğru dönüyor. Ve tek hamlede, kafadan yutuluyor.",
         "Bu taktik, Bahamalar'da gözlendi.",
         "Avlanırken su püskürttüğü bilinen ilk balık bu.",
         "Üstelik sırtındaki dikenler zehirli.",
+        "Bu dikenler bir insanı da sokabiliyor. Çok acı veriyor ama nadiren öldürücü.",
         "Asıl yurdu, Hint ve Pasifik okyanusları. Ama Atlantik'e sonradan geldi ve hızla yayıldı.",
         "Orada bilinen bir düşmanı yok.",
         "Ve bir dişi, yılda yaklaşık iki milyon yumurta bırakıyor."
       ]
     },
     {
-      "baslik": "3. Lahos ve müren",
+      "baslik": "4. Lahos ve müren",
       "hayvan": "moray eel",
       "arama": [
         "moray eel open mouth",
@@ -143,16 +201,39 @@
         "moray eel closeup"
       ],
       "cumleler": [
-        "Üç numara: iki avcının ortaklığı.",
+        "Dört numara: iki avcının ortaklığı.",
         "Bir lahos, mağaradaki müren balığına yüzüyor. Ve başını sallamaya başlıyor.",
         "Bu bir davet.",
         "Müren deliğinden çıkıyor. Birlikte ava başlıyorlar.",
+        "Müren, uzun ve ince gövdesiyle en dar yarıklara bile girebiliyor.",
         "Mürenin gizli bir silahı var. Boğazında ikinci bir çene.",
         "Bu çene ileri fırlıyor ve avı içeri çekiyor.",
         "Av kayalara kaçınca, müren peşinden içeri dalıyor. Açıkta kalanı lahos kapıyor.",
         "Kızıldeniz'deki gözlemlerde lahos, mürenle birlikteyken beş kat fazla av yakaladı.",
         "İki farklı türün birlikte avlanması, doğada çok nadir.",
         "Bu yüzden av saklanınca, lahos yine mürenin kapısına gidiyor."
+      ]
+    },
+    {
+      "baslik": "3. Timsahın dal tuzağı",
+      "hayvan": "crocodile",
+      "arama": [
+        "crocodile eyes",
+        "crocodile riverbank",
+        "crocodile swamp",
+        "crocodile water closeup"
+      ],
+      "cumleler": [
+        "Üç numara: timsahın tuzağı.",
+        "Bir timsah, burnunun üstünde dal taşıyor. Ve bir kuş, o dala doğru yaklaşıyor.",
+        "Kuş yuva yapıyor. Ona dal lazım.",
+        "Timsah, kıpırdamadan bekliyor. Sadece gözleri suyun üstünde.",
+        "Kuş yaklaştığı an, timsah atılıyor.",
+        "Bilim insanı Vladimir Dinets, bunu ilk kez 2007'de Hindistan'da gördü.",
+        "Sonra Louisiana'da timsahları bir yıl boyunca izledi.",
+        "Dal taşıma, kuşların yuva yaptığı mevsimde arttı.",
+        "Araştırmacılara göre bu, sürüngenlerde alet kullanımının bilinen ilk örneği.",
+        "Yani timsah, sadece güçlü değil. Sabırlı ve kurnaz da."
       ]
     },
     {
@@ -166,8 +247,8 @@
         "crocodile teeth closeup"
       ],
       "cumleler": [
-        "İki numara: timsah.",
-        "Timsah çoğu zaman, su kenarında kımıldamadan bekliyor. Sadece gözleri ve burnu dışarıda.",
+        "İki numara: timsahın ölüm dönüşü.",
+        "Timsahların ataları, dinozorlarla aynı dönemde yaşadı.",
         "Bu timsah, avını yakaladığında neden dönüyor?",
         "Çünkü timsah, çiğneyemez. Dişleri kesmek için değil, tutmak için.",
         "Bu yüzden avı ısırıyor ve tüm gövdesiyle dönüyor. Bu dönüş, eti parça parça koparıyor.",
@@ -190,6 +271,7 @@
       "cumleler": [
         "Ve bir numara: orkalar.",
         "Orka, yunus ailesinin en büyük üyesi.",
+        "Kısa mesafede, saatte yaklaşık elli beş kilometreye kadar hızlanabiliyor.",
         "Farklı orka grupları, farklı avlara ve farklı taktiklere sahip.",
         "Antarktika'da bir fok, buz parçasının üstünde dinleniyor. Ama suyun altında orkalar var.",
         "Orkalar yan yana diziliyor. Aynı anda dalıyor ve dev bir dalga yapıyorlar.",
@@ -197,7 +279,8 @@
         "Araştırmacılar 2009'da, Antarktika'da yirmi iki saldırı izledi.",
         "Saldırılan Weddell foklarının dörtte üçü yakalandı.",
         "Hiçbiri yalnızca güçle kazanmıyor. Hepsi, bir taktikle kazanıyor.",
-        "Peki sence en ölümcül taktik hangisi? Yorumlara yaz."
+        "Peki sence en ölümcül taktik hangisi? Yorumlara yaz.",
+        "Bunun gibi vahşi gerçekler için, Merak Kutusu'nda kal."
       ]
     }
   ],
