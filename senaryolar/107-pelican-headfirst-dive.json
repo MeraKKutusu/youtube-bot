@@ -1,0 +1,114 @@
+{
+  "seri_no": 107,
+  "konu": "Brown pelicans dive-bomb fish headfirst from high above the sea (çatışma; hayvan: pelican)",
+  "hayvan": "pelican",
+  "format": "olcek",
+  "mood": "epic",
+  "vurgu": {
+    "tr": "KAMİKAZE!",
+    "en": "KAMIKAZE!"
+  },
+  "ok": "sol-ust",
+  "kanca_yazisi": {
+    "tr": "Kemikleri neden kırılmıyor?",
+    "en": "Why don't its bones break?"
+  },
+  "sabit_yorum": {
+    "tr": "Sen 18 metreden suya atlar mıydın? 👇",
+    "en": "Would you jump into the sea from 18 meters? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Pelicans dive headfirst from 60 feet. How do they survive?",
+      "aciklama": "Brown pelicans can plunge headfirst from about 60 feet. Air sacs under the skin cushion the impact, and the pouch holds about three gallons.",
+      "hashtagler": [
+        "#pelican",
+        "#birds",
+        "#wildlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Pelikan 6 kat yükseklikten suya nasıl dalar?",
+      "aciklama": "Pelikan altı katlı bina yüksekliğinden kafa üstü suya dalıyor; peki nasıl sağ kalıyor? Kahverengi pelikanlar yaklaşık 18 metreden dalabiliyor, kesesi 11 litre kadar su alıyor.",
+      "hashtagler": [
+        "#pelikan",
+        "#kuşlar",
+        "#deniz",
+        "#vahşidoğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://audubon.org/news/how-brown-pelicans-dive-after-fish-without-breaking-their-necks",
+    "https://www.nps.gov/cabr/blogs/excuse-me-what-do-you-keep-in-your-gular-pouch.htm",
+    "https://www.mentalfloss.com/article/94873/how-pelican-survives-40-foot-drop-ocean-no-broken-bones",
+    "https://asknature.org/strategy/body-protected-from-diving-impact"
+  ],
+  "bolumler": [
+    {
+      "arama": "pelican diving",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Pelikanlar bazen altı kat yükseklikten suya dalar.",
+          "en": "Pelicans sometimes dive from six stories high."
+        }
+      ]
+    },
+    {
+      "arama": "pelican dive water",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Avını havadan görür.",
+          "en": "It spots its prey from the air."
+        },
+        {
+          "tr": "Kanatlarını kapatıp kafa üstü iner.",
+          "en": "It folds its wings and plunges headfirst."
+        }
+      ]
+    },
+    {
+      "arama": "pelican closeup",
+      "cumleler": [
+        {
+          "tr": "Peki kemikleri neden kırılmaz?",
+          "en": "So why don't its bones break?"
+        },
+        {
+          "tr": "Göğüs derisinin altında hava keseleri var.",
+          "en": "It has air sacs under its breast skin."
+        },
+        {
+          "tr": "Darbeyi yastık gibi emer.",
+          "en": "They absorb the impact like cushions."
+        }
+      ]
+    },
+    {
+      "arama": "pelican pouch fish",
+      "cumleler": [
+        {
+          "tr": "Çarpar çarpmaz gagasını açar.",
+          "en": "On impact, it opens its bill."
+        },
+        {
+          "tr": "Kesesine on bir litreye kadar su dolar.",
+          "en": "Its pouch fills with up to eleven liters of water."
+        }
+      ]
+    },
+    {
+      "arama": "pelican flying",
+      "cumleler": [
+        {
+          "tr": "Suyu boşaltır, balığı yutar ve yeniden yükselir...",
+          "en": "It drains the water, swallows the fish and climbs again..."
+        }
+      ]
+    }
+  ]
+}

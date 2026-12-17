@@ -118,10 +118,10 @@
 - [x] (kara) Yellowstone wolves fight mange mites that strip their fur (parazit; hayvan: wolf) -> senaryolar/101-wolf-mange-mites.json
 - [x] (kara) New male lions take over a pride and kill the cubs (çatışma; hayvan: lion) -> senaryolar/102-lion-takeover-cubs.json (#98'in yedeği)
 - [x] (kara) Nile crocodiles ambush wildebeest at Mara River crossings (çatışma; hayvan: crocodile) -> senaryolar/103-crocodile-mara-river-drownings.json (#99'un yedeği)
-- [ ] (kara) Snakes smell with their forked tongue (tuhaf yaşam; hayvan: snake)
-- [ ] (deniz) Kelp gulls peck open wounds on the backs of living right whales in Argentina (parazit; çatışma; hayvan: gull)
-- [ ] (deniz) Sea lice from salmon farms eat young wild salmon alive (parazit; hayvan: salmon)
-- [ ] (deniz) Brown pelicans dive-bomb fish headfirst from high above the sea (çatışma; hayvan: pelican)
+- [x] (kara) Snakes smell with their forked tongue (tuhaf yaşam; hayvan: snake) -> senaryolar/104-snake-forked-tongue-smell.json
+- [x] (deniz) Kelp gulls peck open wounds on the backs of living right whales in Argentina (parazit; çatışma; hayvan: gull) -> senaryolar/105-kelp-gull-pecks-right-whales.json
+- [x] (deniz) Sea lice from salmon farms eat young wild salmon alive (parazit; hayvan: salmon) -> senaryolar/106-sea-lice-eat-young-salmon.json
+- [x] (deniz) Brown pelicans dive-bomb fish headfirst from high above the sea (çatışma; hayvan: pelican) -> senaryolar/107-pelican-headfirst-dive.json
 - [ ] (deniz) Male cuttlefish disguise themselves as females to sneak past rival males (tuhaf yaşam; çatışma; hayvan: cuttlefish)
 - [ ] (deniz) Grey seals hunt and kill harbour porpoises (çatışma; hayvan: seal)
 - [ ] (deniz) Octopuses change color while they sleep (tuhaf yaşam; hayvan: octopus)

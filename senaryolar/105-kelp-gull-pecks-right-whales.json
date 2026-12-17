@@ -1,0 +1,115 @@
+{
+  "seri_no": 105,
+  "konu": "Kelp gulls peck open wounds on the backs of living right whales in Argentina (parazit; çatışma; hayvan: gull)",
+  "hayvan": "gull",
+  "format": "karsilasma",
+  "mood": "tense",
+  "vurgu": {
+    "tr": "KABUS!",
+    "en": "NIGHTMARE!"
+  },
+  "ok": "sag-ust",
+  "kanca_yazisi": {
+    "tr": "Martı balinaya ne yapıyor?",
+    "en": "What is the gull doing?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence balinalar martılardan kurtulabilir mi? 👇",
+    "en": "Can the whales escape the gulls? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Gulls eat living whales off the coast of Argentina",
+      "aciklama": "Kelp gulls peck skin and blubber from living southern right whales at Península Valdés. Gull wounds rose from 2% of whales in the 1970s to 99% in the 2000s.",
+      "hashtagler": [
+        "#gull",
+        "#whale",
+        "#wildlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Martı balinayı canlı canlı yiyor mu?",
+      "aciklama": "Martı dev balinanın sırtına konuyor, ama neden? Arjantin'in Valdés Yarımadası'nda martı yarası olan balinaların oranı 1970'lerde yüzde 2'ydi, 2000'lerde yüzde 99'a çıktı.",
+      "hashtagler": [
+        "#martı",
+        "#balina",
+        "#okyanus",
+        "#vahşidoğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.sciencedaily.com/releases/2015/11/151111165318.htm",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10244964",
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4619304/",
+    "https://www.scientificamerican.com/article/angry-birds-seagulls-implicated-in-baby-whale-deaths/"
+  ],
+  "bolumler": [
+    {
+      "arama": "gull closeup beak",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Bir martı, dev bir balinanın sırtına kondu.",
+          "en": "A gull landed on the back of a giant whale."
+        },
+        {
+          "tr": "Ama dinlenmek için değil.",
+          "en": "But not to rest."
+        }
+      ]
+    },
+    {
+      "arama": "gull attack",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Canlı balinanın derisini gagalayıp yağını yiyor.",
+          "en": "It pecks the living whale's skin and eats its blubber."
+        }
+      ]
+    },
+    {
+      "arama": "gull flying sea",
+      "cumleler": [
+        {
+          "tr": "Bu, Arjantin'deki Valdés Yarımadası'nda oluyor.",
+          "en": "This happens at Península Valdés, Argentina."
+        },
+        {
+          "tr": "1970'lerde balinaların yüzde ikisinde yara vardı.",
+          "en": "In the 1970s, two percent of whales had wounds."
+        }
+      ]
+    },
+    {
+      "arama": "gull ocean",
+      "cumleler": [
+        {
+          "tr": "2000'lerde neredeyse hepsinde.",
+          "en": "By the 2000s, almost all of them."
+        },
+        {
+          "tr": "Anneler sırtlarını suyun altında saklamayı öğrendi.",
+          "en": "Mothers learned to hide their backs underwater."
+        }
+      ]
+    },
+    {
+      "arama": "gull whale",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Martılar bu yüzden yavrulara yöneldi.",
+          "en": "So the gulls turned to the calves."
+        },
+        {
+          "tr": "Yavrular sırtını saklayamıyor...",
+          "en": "The calves can't hide their backs..."
+        }
+      ]
+    }
+  ]
+}

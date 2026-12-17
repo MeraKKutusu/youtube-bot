@@ -1,0 +1,109 @@
+{
+  "seri_no": 106,
+  "konu": "Sea lice from salmon farms eat young wild salmon alive (parazit; hayvan: salmon)",
+  "hayvan": "salmon",
+  "format": "tuhaf_yasam",
+  "mood": "tense",
+  "vurgu": {
+    "tr": "ÜRKÜTÜCÜ!",
+    "en": "CREEPY!"
+  },
+  "kanca_yazisi": {
+    "tr": "Somonu canlı canlı yiyor!",
+    "en": "It eats the salmon alive!"
+  },
+  "sabit_yorum": {
+    "tr": "Sence balık çiftlikleri denizden uzak mı olmalı? 👇",
+    "en": "Should fish farms be kept away from wild salmon? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Sea lice eat baby salmon alive",
+      "aciklama": "Young wild salmon swim past fish farms full of sea lice. A 2006 PNAS study in Canada found mortality rising up to 95% in late spring.",
+      "hashtagler": [
+        "#salmon",
+        "#parasite",
+        "#ocean",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Somon yavrusunu yiyen parazit: deniz biti",
+      "aciklama": "Somon yavrusunu canlı canlı yiyen parazit: deniz biti. Kanada'da 2006'da yayımlanan bir araştırmada çiftlik yakınından geçen yavrularda ölüm oranı ilkbahar sonunda yüzde 95'e çıktı.",
+      "hashtagler": [
+        "#somon",
+        "#parazit",
+        "#deniz",
+        "#belgesel",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.eurekalert.org/news-releases/548304",
+    "https://www.livescience.com/1049-fish-farms-springtime-salmon-slaughter.html",
+    "https://sciencedaily.com/releases/2007/12/071213152606.htm",
+    "https://pubmed.ncbi.nlm.nih.gov/18079401/"
+  ],
+  "bolumler": [
+    {
+      "arama": "salmon underwater",
+      "cumleler": [
+        {
+          "tr": "Bu yavru somonun derisinde bir parazit var.",
+          "en": "This young salmon has a parasite on its skin."
+        },
+        {
+          "tr": "Adı deniz biti.",
+          "en": "It's called a sea louse."
+        }
+      ]
+    },
+    {
+      "arama": "salmon swimming",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Somonun derisini ve kasını yiyerek beslenir.",
+          "en": "It feeds on the salmon's skin and muscle."
+        }
+      ]
+    },
+    {
+      "arama": "salmon river",
+      "cumleler": [
+        {
+          "tr": "Yavrular denize inerken balık çiftliklerinin yanından geçer.",
+          "en": "On their way to sea, the young pass fish farms."
+        },
+        {
+          "tr": "Kafeslerde milyonlarca balık ve bitleri var.",
+          "en": "The pens hold millions of fish and their lice."
+        }
+      ]
+    },
+    {
+      "arama": "salmon jumping",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Yavrular pulsuz ve birkaç santim boyunda.",
+          "en": "The young are scaleless and a few centimeters long."
+        },
+        {
+          "tr": "Bir iki bit bile onları öldürebilir.",
+          "en": "Just one or two lice can kill them."
+        }
+      ]
+    },
+    {
+      "arama": "salmon swimming underwater",
+      "cumleler": [
+        {
+          "tr": "Kanada'da ölüm oranı yüzde doksan beşe çıktı...",
+          "en": "In Canada, mortality reached ninety-five percent..."
+        }
+      ]
+    }
+  ]
+}

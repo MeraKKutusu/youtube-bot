@@ -1,0 +1,114 @@
+{
+  "seri_no": 104,
+  "konu": "Snakes smell with their forked tongue (tuhaf yaşam; hayvan: snake)",
+  "hayvan": "snake",
+  "format": "tek_bilgi",
+  "mood": "mysterious",
+  "vurgu": {
+    "tr": "SİNSİ!",
+    "en": "SNEAKY!"
+  },
+  "kanca_yazisi": {
+    "tr": "Bu dil neden çatal?",
+    "en": "Why is this tongue forked?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence yılanlar burnuyla da koku alır mı? 👇",
+    "en": "Do you think snakes also smell with their nose? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Why do snakes flick their forked tongue?",
+      "aciklama": "Snakes smell with their tongue. Biologist Kurt Schwenk of UConn showed in 1994 that the two tips sample two points at once.",
+      "hashtagler": [
+        "#snake",
+        "#animalfacts",
+        "#wildlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Yılan neden dilini çıkarır? Çatal dilin sırrı",
+      "aciklama": "Yılan neden sürekli dilini çıkarır, dili neden çatal? Biyolog Kurt Schwenk 1994'te dilin iki ucunun iki ayrı noktadan koku topladığını gösterdi.",
+      "hashtagler": [
+        "#yılan",
+        "#tuhafhayvanlar",
+        "#hayvanlar",
+        "#bilgi",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://today.uconn.edu/?p=174171",
+    "https://www.livescience.com/47146-explainer-why-do-snakes-flick-their-tongues.html",
+    "https://theconversation.com/explainer-why-do-snakes-flick-their-tongues-29935"
+  ],
+  "bolumler": [
+    {
+      "arama": "snake tongue closeup",
+      "cumleler": [
+        {
+          "tr": "Yılan neden sürekli dilini çıkarır?",
+          "en": "Why does a snake keep flicking its tongue?"
+        },
+        {
+          "tr": "Çünkü yılan diliyle koku alır.",
+          "en": "Because a snake smells with its tongue."
+        }
+      ]
+    },
+    {
+      "arama": "snake tongue flicking",
+      "cumleler": [
+        {
+          "tr": "Dil havadaki koku moleküllerini toplar.",
+          "en": "The tongue collects scent molecules from the air."
+        },
+        {
+          "tr": "Onu ağzındaki Jacobson organına taşır.",
+          "en": "It carries them to the Jacobson's organ in its mouth."
+        }
+      ]
+    },
+    {
+      "arama": "snake head closeup",
+      "cumleler": [
+        {
+          "tr": "Peki dil neden çatal?",
+          "en": "So why is it forked?"
+        },
+        {
+          "tr": "Biyolog Kurt Schwenk cevabı buldu.",
+          "en": "Biologist Kurt Schwenk found the answer."
+        },
+        {
+          "tr": "İki uç, iki ayrı noktayı koklar.",
+          "en": "The two tips smell two different spots."
+        }
+      ]
+    },
+    {
+      "arama": "snake crawling ground",
+      "cumleler": [
+        {
+          "tr": "Yılan hangi tarafın daha güçlü koktuğunu karşılaştırır.",
+          "en": "The snake compares which side smells stronger."
+        },
+        {
+          "tr": "Yani stereo koku alır.",
+          "en": "It smells in stereo."
+        }
+      ]
+    },
+    {
+      "arama": "snake hunting",
+      "cumleler": [
+        {
+          "tr": "İz kaybolursa, dilini yeniden çıkarır...",
+          "en": "If the trail fades, out comes the tongue again..."
+        }
+      ]
+    }
+  ]
+}
