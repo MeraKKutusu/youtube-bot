@@ -1,6 +1,4 @@
 # Görsel kontrolden geçmiş, henüz Buffer'a onaylanmamış videolar (en eski en üstte). Bkz. CLAUDE.md → Kesintisiz yayın ve aylık stok.
-video-146-1-090-turtle-bites-tiger-shark
-video-147-1-089-orca-mother-carries-calf
 video-146-1-092-lionfish-water-jet-hunt
 video-148-1-091-clownfish-male-to-female
 video-149-1-095-brown-bear-falls-rank

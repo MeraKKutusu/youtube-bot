@@ -8,7 +8,6 @@
     "tr": "KAMİKAZE!",
     "en": "KAMIKAZE!"
   },
-  "ok": "sol-ust",
   "kanca_yazisi": {
     "tr": "Kemikleri neden kırılmıyor?",
     "en": "Why don't its bones break?"
@@ -48,7 +47,7 @@
   ],
   "bolumler": [
     {
-      "arama": "pelican diving",
+      "arama": "pelican beak closeup",
       "gerilim": true,
       "cumleler": [
         {
@@ -58,7 +57,7 @@
       ]
     },
     {
-      "arama": "pelican dive water",
+      "arama": "pelican flying",
       "gerilim": true,
       "cumleler": [
         {
@@ -72,7 +71,7 @@
       ]
     },
     {
-      "arama": "pelican closeup",
+      "arama": "pelican face closeup",
       "cumleler": [
         {
           "tr": "Peki kemikleri neden kırılmaz?",
@@ -102,7 +101,7 @@
       ]
     },
     {
-      "arama": "pelican flying",
+      "arama": "pelican flying sea",
       "cumleler": [
         {
           "tr": "Suyu boşaltır, balığı yutar ve yeniden yükselir...",
@@ -110,5 +109,9 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-28165",
+    "pixabay-v-47336"
   ]
 }

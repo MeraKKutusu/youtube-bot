@@ -60,7 +60,7 @@
       ]
     },
     {
-      "arama": "salmon swimming",
+      "arama": "salmon swimming underwater",
       "gerilim": true,
       "cumleler": [
         {
@@ -70,7 +70,7 @@
       ]
     },
     {
-      "arama": "salmon river",
+      "arama": "salmon underwater river",
       "cumleler": [
         {
           "tr": "Yavrular denize inerken balık çiftliklerinin yanından geçer.",
@@ -83,7 +83,7 @@
       ]
     },
     {
-      "arama": "salmon jumping",
+      "arama": "salmon school underwater",
       "gerilim": true,
       "cumleler": [
         {
@@ -97,7 +97,7 @@
       ]
     },
     {
-      "arama": "salmon swimming underwater",
+      "arama": "sockeye salmon underwater",
       "cumleler": [
         {
           "tr": "Kanada'da ölüm oranı yüzde doksan beşe çıktı...",
@@ -105,5 +105,10 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-f-524529",
+    "pixabay-f-6476414",
+    "pixabay-f-271791"
   ]
 }
