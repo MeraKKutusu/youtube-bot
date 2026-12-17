@@ -66,8 +66,9 @@
       "bolum_adi": "Giriş",
       "hayvan": "crocodile",
       "arama": [
-        "crocodile eyes water",
-        "crocodile closeup"
+        "crocodile teeth closeup",
+        "crocodile open mouth",
+        "crocodile eyes water"
       ],
       "cumleler": [
         "Vahşi doğada her av, bir hayatta kalma savaşı.",
@@ -129,7 +130,9 @@
         "lion stalking grass",
         "lion running",
         "lion face closeup",
-        "lion pride savanna"
+        "lion pride savanna",
+        "lion walking savanna",
+        "lion roaring"
       ],
       "cumleler": [
         "Yedi numara: aslanlar.",
@@ -295,6 +298,12 @@
     "pixabay-v-110312",
     "pixabay-v-244904",
     "pixabay-f-113531",
-    "pixabay-f-858066"
+    "pixabay-f-858066",
+    "pixabay-v-13022",
+    "pixabay-v-13024",
+    "pixabay-v-152482",
+    "pixabay-f-4918820",
+    "pixabay-f-10563334",
+    "pixabay-f-6614722"
   ]
 }

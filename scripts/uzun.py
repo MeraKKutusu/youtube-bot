@@ -85,7 +85,7 @@ def senaryo_oku(yol):
 _ONBELLEK = {}
 # Uzun video "vahşi doğa belgeseli": esaret/gösteri/insan görüntüsü kullanılmaz
 ESARET = ("zoo", "aquarium", "pool", "visitor", "show", "captiv", "seaworld", "hand", "tourist",
-          "people", "person", "child", "cage", "enclosure", "loro park", "marineland", "cougar", "puma", "mountain lion")
+          "people", "person", "child", "cage", "enclosure", "loro park", "marineland", "whale watching", "boat", "cougar", "puma", "mountain lion")
 
 
 # Reklam dostu (YouTube reklamveren kuralları): kan, yara, leş, ceset görüntüsü kullanılmaz
