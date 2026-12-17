@@ -1,0 +1,106 @@
+{
+  "seri_no": 108,
+  "konu": "Male cuttlefish disguise themselves as females to sneak past rival males (tuhaf yaşam; çatışma; hayvan: cuttlefish; #106 somonun yedeği)",
+  "hayvan": "cuttlefish",
+  "format": "tuhaf_yasam",
+  "mood": "mysterious",
+  "vurgu": {
+    "tr": "İKİYÜZLÜ!",
+    "en": "TWO-FACED!"
+  },
+  "ok": "sag-ust",
+  "kanca_yazisi": {
+    "tr": "Bu erkek kimi kandırıyor?",
+    "en": "Who is he fooling?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence rakip erkek hileyi fark eder mi? 👇",
+    "en": "Would the rival ever notice the trick? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "This cuttlefish is male on one side, female on the other",
+      "aciklama": "Male mourning cuttlefish court a female with one side of the body and look female to a rival with the other. Culum Brown filmed it for six years near Sydney.",
+      "hashtagler": [
+        "#cuttlefish",
+        "#weirdanimals",
+        "#ocean",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Mürekkep balığı yarı erkek yarı dişi görünüyor!",
+      "aciklama": "Mürekkep balığı vücudunun bir yarısıyla kur yapıp öbür yarısıyla dişi taklidi yapıyor; peki neden? Biyolog Culum Brown bu hileyi Sidney açıklarında altı yıl boyunca izledi.",
+      "hashtagler": [
+        "#mürekkepbalığı",
+        "#tuhafhayvanlar",
+        "#deniz",
+        "#belgesel",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.nationalgeographic.com/science/article/cuttlefish-woos-female-and-dupes-male-with-split-personality-skin",
+    "https://www.australiangeographic.com.au/?p=13410",
+    "https://australian.museum/learn/animals/fishes/giant-cuttlefish-sepia-apama-gray-1849/",
+    "https://www.nature.com/news/2005/050117/full/news050117-9.html"
+  ],
+  "bolumler": [
+    {
+      "arama": "cuttlefish closeup eye",
+      "cumleler": [
+        {
+          "tr": "Bu erkek mürekkep balığı, vücudunun yarısıyla dişi taklidi yapıyor.",
+          "en": "This male cuttlefish fakes being female with half his body."
+        }
+      ]
+    },
+    {
+      "arama": "cuttlefish color change",
+      "cumleler": [
+        {
+          "tr": "Avustralya'daki yas mürekkep balıkları bunu yapıyor.",
+          "en": "Mourning cuttlefish in Australia do this."
+        },
+        {
+          "tr": "Dişiye bakan tarafı erkek çizgileriyle kur yapar.",
+          "en": "The side facing the female courts her with male stripes."
+        }
+      ]
+    },
+    {
+      "arama": "cuttlefish swimming",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Rakip erkeğe bakan taraf ise dişi gibi benekli.",
+          "en": "The side facing the rival is mottled like a female."
+        }
+      ]
+    },
+    {
+      "arama": "cuttlefish reef",
+      "cumleler": [
+        {
+          "tr": "Biyolog Culum Brown bunu altı yıl izledi.",
+          "en": "Biologist Culum Brown watched this for six years."
+        },
+        {
+          "tr": "Hile, vakaların yaklaşık yüzde kırkında görüldü.",
+          "en": "The trick appeared in about forty percent of cases."
+        }
+      ]
+    },
+    {
+      "arama": "cuttlefish underwater",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Ve rakip yaklaşınca, renkler bir anda değişir...",
+          "en": "And when the rival comes close, the colors flip..."
+        }
+      ]
+    }
+  ]
+}
