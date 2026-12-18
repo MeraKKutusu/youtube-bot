@@ -1,0 +1,101 @@
+{
+  "seri_no": 112,
+  "konu": "Crows drop nuts on roads so cars crack them open (tuhaf yaşam; hayvan: crow)",
+  "hayvan": "crow",
+  "format": "tek_bilgi",
+  "mood": "fun",
+  "vurgu": {
+    "tr": "DAHİ!",
+    "en": "GENIUS!"
+  },
+  "kanca_yazisi": {
+    "tr": "Karga arabayı neden bekliyor?",
+    "en": "Why wait for a car?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence en zeki kuş karga mı? 👇",
+    "en": "Is the crow the smartest bird? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Crows in Japan use cars to crack walnuts",
+      "aciklama": "Carrion crows in Sendai, Japan place walnuts in front of cars stopped at traffic lights. One researcher recorded 43 cases over 21 months.",
+      "hashtagler": [
+        "#crow",
+        "#smartanimals",
+        "#birds",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Karga cevizi neden yola bırakıyor?",
+      "aciklama": "Karga cevizi yola bırakıp neyi bekliyor? Japonya'nın Sendai kentinde bir araştırmacı 21 ayda 43 olayı kaydetti.",
+      "hashtagler": [
+        "#karga",
+        "#zekihayvanlar",
+        "#hayvanlar",
+        "#belgesel",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.jstage.jst.go.jp/article/jjo1986/44/1/44_1_21/_article",
+    "https://scienceblog.com/every-autumn-northern-japan-carrion-crows-city-sendai/"
+  ],
+  "bolumler": [
+    {
+      "arama": "crow closeup",
+      "cumleler": [
+        {
+          "tr": "Bu karga, cevizi neden yola bırakıyor?",
+          "en": "Why does this crow leave a walnut on the road?"
+        },
+        {
+          "tr": "Japon cevizi, gagayla kırılamayacak kadar sert.",
+          "en": "Japanese walnuts are too hard for its beak."
+        }
+      ]
+    },
+    {
+      "arama": "crow flying",
+      "cumleler": [
+        {
+          "tr": "O yüzden kargalar bir alet buldu: arabalar.",
+          "en": "So the crows found a tool: cars."
+        }
+      ]
+    },
+    {
+      "arama": "crow walking road",
+      "cumleler": [
+        {
+          "tr": "Kırmızı ışıkta duran arabanın önüne cevizi koyuyor.",
+          "en": "It places the walnut before a car at a red light."
+        },
+        {
+          "tr": "Araba geçiyor, teker cevizi kırıyor.",
+          "en": "The car moves, the tire cracks it."
+        }
+      ]
+    },
+    {
+      "arama": "crow eating",
+      "cumleler": [
+        {
+          "tr": "Bu ilk kez 1975'te Sendai'de bir sürücü kursunda görüldü.",
+          "en": "It was first seen in 1975 at a driving school in Sendai."
+        }
+      ]
+    },
+    {
+      "arama": "crow city",
+      "cumleler": [
+        {
+          "tr": "Ve yıllar içinde bu numarayı, başka kargalar da öğrendi...",
+          "en": "And over the years, other crows learned the trick too..."
+        }
+      ]
+    }
+  ]
+}

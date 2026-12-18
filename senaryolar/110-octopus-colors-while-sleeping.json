@@ -1,0 +1,106 @@
+{
+  "seri_no": 110,
+  "konu": "Octopuses change color while they sleep (tuhaf yaşam; hayvan: octopus)",
+  "hayvan": "octopus",
+  "format": "tuhaf_yasam",
+  "mood": "mysterious",
+  "vurgu": {
+    "tr": "ESRARENGİZ!",
+    "en": "MYSTERIOUS!"
+  },
+  "kanca_yazisi": {
+    "tr": "Uyurken ne oluyor?",
+    "en": "What happens in its sleep?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence ahtapotlar rüya görüyor mu? 👇",
+    "en": "Do you think octopuses dream? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Octopus changes color while it sleeps",
+      "aciklama": "Sleeping octopuses turn pale, then flash colors for about 40 seconds. Scientists in Natal, Brazil filmed this active sleep in 2021.",
+      "hashtagler": [
+        "#octopus",
+        "#sleep",
+        "#ocean",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Ahtapot uyurken neden renk değiştirir?",
+      "aciklama": "Ahtapot uyurken renk değiştiriyor, ama neden? Brezilya'nın Natal kentindeki araştırmacılar 2021'de bu aktif uyku evresini kameraya aldı.",
+      "hashtagler": [
+        "#ahtapot",
+        "#tuhafhayvanlar",
+        "#okyanus",
+        "#bilgi",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10322707",
+    "https://www.sciencenews.org/article/octopus-sleep-stages-active-color-quiet-rem-brain",
+    "https://www.smithsonianmag.com/smart-news/octopuses-have-two-stages-sleep-similar-mammals-180977353/"
+  ],
+  "bolumler": [
+    {
+      "arama": "octopus eye closeup",
+      "cumleler": [
+        {
+          "tr": "Bu ahtapot derin bir uykuda.",
+          "en": "This octopus is fast asleep."
+        },
+        {
+          "tr": "Ama rengi bir anda değişiyor.",
+          "en": "But its color suddenly changes."
+        }
+      ]
+    },
+    {
+      "arama": "octopus resting",
+      "cumleler": [
+        {
+          "tr": "Önce bembeyaz kesiliyor ve neredeyse kıpırdamıyor.",
+          "en": "First it turns pale and barely moves."
+        }
+      ]
+    },
+    {
+      "arama": "octopus color change",
+      "cumleler": [
+        {
+          "tr": "Sonra derisinde renkler dalgalanıyor.",
+          "en": "Then colors ripple across its skin."
+        }
+      ]
+    },
+    {
+      "arama": "octopus skin closeup",
+      "cumleler": [
+        {
+          "tr": "Bu aktif uyku yaklaşık kırk saniye sürüyor.",
+          "en": "This active sleep lasts about forty seconds."
+        },
+        {
+          "tr": "Yarım saat kadar sonra yeniden başlıyor.",
+          "en": "It returns about half an hour later."
+        }
+      ]
+    },
+    {
+      "arama": "octopus reef",
+      "cumleler": [
+        {
+          "tr": "Araştırmacılar bunu bizim rüya evremize benzetiyor.",
+          "en": "Researchers compare it to our dreaming stage."
+        },
+        {
+          "tr": "Ama rüya görüp görmediğini kimse bilmiyor... ve renkler yine değişiyor.",
+          "en": "But no one knows if it dreams... and the colors change again."
+        }
+      ]
+    }
+  ]
+}

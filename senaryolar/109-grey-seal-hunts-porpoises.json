@@ -1,0 +1,110 @@
+{
+  "seri_no": 109,
+  "konu": "Grey seals hunt and kill harbour porpoises (çatışma; hayvan: seal)",
+  "hayvan": "seal",
+  "format": "karsilasma",
+  "mood": "tense",
+  "vurgu": {
+    "tr": "AMANSIZ!",
+    "en": "RUTHLESS!"
+  },
+  "ok": "sol-ust",
+  "kanca_yazisi": {
+    "tr": "Fok kimin peşinde?",
+    "en": "Who is the seal hunting?"
+  },
+  "sabit_yorum": {
+    "tr": "Fokların böyle avlandığını biliyor muydun? 👇",
+    "en": "Did you know seals hunt like this? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Grey seals turn hunters of porpoises in the North Sea",
+      "aciklama": "Injured porpoises kept washing up on Dutch beaches. A 2015 study of over 1,000 stranded porpoises found seal DNA in the wounds.",
+      "hashtagler": [
+        "#seal",
+        "#porpoise",
+        "#wildlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Gri fok muturu nasıl avlıyor?",
+      "aciklama": "Gri fok, sevimli görüntüsünün ardında ne saklıyor? Hollanda kıyılarına vuran binden fazla mutur incelendi ve yaralarda fok DNA'sı bulundu (Leopold ve ark., 2015).",
+      "hashtagler": [
+        "#fok",
+        "#yırtıcıhayvanlar",
+        "#deniz",
+        "#belgesel",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4262184",
+    "https://resource.wur.nl/en/show/mystery-of-washed-up-porpoised-solved.htm",
+    "https://www.nationalgeographic.com/animals/article/150203-seals-porpoises-hunting-predators-animals-science"
+  ],
+  "bolumler": [
+    {
+      "arama": "seal open mouth teeth",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Bir gri fok, sessizce bir muturun peşine düştü.",
+          "en": "A grey seal silently stalked a porpoise."
+        },
+        {
+          "tr": "Mutur, yunusun küçük bir akrabası.",
+          "en": "Porpoises are small cousins of dolphins."
+        }
+      ]
+    },
+    {
+      "arama": "seal underwater hunting",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Fok onu başından yakaladı.",
+          "en": "The seal grabbed it by the head."
+        }
+      ]
+    },
+    {
+      "arama": "grey seal swimming",
+      "cumleler": [
+        {
+          "tr": "Yıllarca Hollanda kıyılarına yaralı muturlar vurdu.",
+          "en": "For years, injured porpoises washed up in the Netherlands."
+        },
+        {
+          "tr": "Herkes balıkçı ağlarını suçladı.",
+          "en": "Everyone blamed fishing nets."
+        }
+      ]
+    },
+    {
+      "arama": "seal closeup face",
+      "cumleler": [
+        {
+          "tr": "Ama yaralarda fok DNA'sı çıktı.",
+          "en": "But the wounds held seal DNA."
+        },
+        {
+          "tr": "Binden fazla ölü mutur incelendi.",
+          "en": "Over a thousand dead porpoises were examined."
+        }
+      ]
+    },
+    {
+      "arama": "seal underwater",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Ve ölülerin en az yüzde on yedisini, bir gri fok avlamıştı...",
+          "en": "And at least seventeen percent had been killed by a grey seal..."
+        }
+      ]
+    }
+  ]
+}

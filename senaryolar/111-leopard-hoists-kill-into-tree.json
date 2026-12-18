@@ -1,0 +1,105 @@
+{
+  "seri_no": 111,
+  "konu": "Leopards drag their kills up trees to keep them from lions and hyenas (çatışma; hayvan: leopard)",
+  "hayvan": "leopard",
+  "format": "olcek",
+  "mood": "epic",
+  "vurgu": {
+    "tr": "KUDRETLİ!",
+    "en": "MIGHTY!"
+  },
+  "ok": "sag-ust",
+  "kanca_yazisi": {
+    "tr": "Bunu ağaca nasıl çıkarıyor?",
+    "en": "How does it lift this?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence en güçlü büyük kedi hangisi? 👇",
+    "en": "Which big cat is the strongest? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Leopards carry prey heavier than themselves up trees",
+      "aciklama": "Leopards hoist kills weighing 40 to 140 percent of their own body mass. A study of 104 leopards in South Africa's Sabi Sand reveals why.",
+      "hashtagler": [
+        "#leopard",
+        "#bigcats",
+        "#wildlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Leopar kendinden ağır avı ağaca nasıl taşır?",
+      "aciklama": "Leopar avını neden ağaca taşıyor? Güney Afrika'daki Sabi Sand'de 104 leoparın iki binden fazla avı izlendi.",
+      "hashtagler": [
+        "#leopar",
+        "#yırtıcıhayvanlar",
+        "#hayvanlar",
+        "#vahşidoğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://panthera.org/blog-post/why-do-leopards-hoist-their-kills-trees",
+    "https://datadryad.org/dataset/doi:10.5061/dryad.gb794",
+    "https://blog.londolozi.com/2017/04/02/whats-in-a-hoist/"
+  ],
+  "bolumler": [
+    {
+      "arama": "leopard climbing tree",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Bu leopar, kendinden ağır bir avı ağaca çıkarabilir.",
+          "en": "This leopard can carry prey heavier than itself up a tree."
+        },
+        {
+          "tr": "Hem de ağzıyla, yalnızca pençelerine tutunarak.",
+          "en": "With its mouth, gripping only with its claws."
+        }
+      ]
+    },
+    {
+      "arama": "leopard tree branch",
+      "cumleler": [
+        {
+          "tr": "Bir insanın, kendi ağırlığında bir yükü dişleriyle direğe taşıması gibi.",
+          "en": "Like a person hauling their own weight up a pole by their teeth."
+        }
+      ]
+    },
+    {
+      "arama": "leopard face closeup",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Çünkü aşağıda sırtlanlar ve aslanlar bekliyor.",
+          "en": "Because hyenas and lions wait below."
+        }
+      ]
+    },
+    {
+      "arama": "leopard walking",
+      "cumleler": [
+        {
+          "tr": "Güney Afrika'da 104 leoparın binlerce avı izlendi.",
+          "en": "In South Africa, thousands of kills by 104 leopards were tracked."
+        },
+        {
+          "tr": "Avların yaklaşık beşte biri çalındı.",
+          "en": "About one in five was stolen."
+        }
+      ]
+    },
+    {
+      "arama": "leopard eating tree",
+      "cumleler": [
+        {
+          "tr": "Ve avını kaptıran dişiler daha az yavru yetiştirdi...",
+          "en": "And females that lost kills raised fewer cubs..."
+        }
+      ]
+    }
+  ]
+}

@@ -123,9 +123,9 @@
 - [x] (deniz) Sea lice from salmon farms eat young wild salmon alive (parazit; hayvan: salmon) -> senaryolar/106-sea-lice-eat-young-salmon.json (iki denemede ilk karede somon görünmedi; ilk denemede insan, kayık ve kakadu geldi; onaylanmadı, yedeği #108)
 - [x] (deniz) Brown pelicans dive-bomb fish headfirst from high above the sea (çatışma; hayvan: pelican) -> senaryolar/107-pelican-headfirst-dive.json
 - [x] (deniz) Male cuttlefish disguise themselves as females to sneak past rival males (tuhaf yaşam; çatışma; hayvan: cuttlefish) -> senaryolar/108-cuttlefish-half-female-disguise.json (#106'nın yedeği)
-- [ ] (deniz) Grey seals hunt and kill harbour porpoises (çatışma; hayvan: seal)
-- [ ] (deniz) Octopuses change color while they sleep (tuhaf yaşam; hayvan: octopus)
-- [ ] (kara) Leopards drag their kills up trees to keep them from lions and hyenas (çatışma; hayvan: leopard)
-- [ ] (kara) Crows drop nuts on roads so cars crack them open (tuhaf yaşam; hayvan: crow)
+- [x] (deniz) Grey seals hunt and kill harbour porpoises (çatışma; hayvan: seal) -> senaryolar/109-grey-seal-hunts-porpoises.json
+- [x] (deniz) Octopuses change color while they sleep (tuhaf yaşam; hayvan: octopus) -> senaryolar/110-octopus-colors-while-sleeping.json
+- [x] (kara) Leopards drag their kills up trees to keep them from lions and hyenas (çatışma; hayvan: leopard) -> senaryolar/111-leopard-hoists-kill-into-tree.json
+- [x] (kara) Crows drop nuts on roads so cars crack them open (tuhaf yaşam; hayvan: crow) -> senaryolar/112-crows-use-cars-crack-walnuts.json
 - [ ] (kara) Crocodiles can survive many months without eating (tuhaf yaşam; hayvan: crocodile)
 - [ ] (kara) African elephants address each other with name-like calls (tuhaf yaşam; hayvan: elephant)
