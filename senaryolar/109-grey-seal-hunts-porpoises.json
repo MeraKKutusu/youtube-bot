@@ -71,7 +71,7 @@
       ]
     },
     {
-      "arama": "grey seal swimming",
+      "arama": "seal swimming underwater",
       "cumleler": [
         {
           "tr": "Yıllarca Hollanda kıyılarına yaralı muturlar vurdu.",
@@ -84,7 +84,7 @@
       ]
     },
     {
-      "arama": "seal closeup face",
+      "arama": "seal head closeup water",
       "cumleler": [
         {
           "tr": "Ama yaralarda fok DNA'sı çıktı.",
@@ -106,5 +106,9 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-231737",
+    "pixabay-v-2232"
   ]
 }

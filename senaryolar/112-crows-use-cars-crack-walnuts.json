@@ -58,7 +58,7 @@
       ]
     },
     {
-      "arama": "crow flying",
+      "arama": "crow perched branch",
       "cumleler": [
         {
           "tr": "O yüzden kargalar bir alet buldu: arabalar.",
@@ -89,7 +89,7 @@
       ]
     },
     {
-      "arama": "crow city",
+      "arama": "crow closeup beak",
       "cumleler": [
         {
           "tr": "Ve yıllar içinde bu numarayı, başka kargalar da öğrendi...",
@@ -97,5 +97,9 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-51516",
+    "pixabay-v-219444"
   ]
 }
