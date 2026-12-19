@@ -129,11 +129,11 @@
 - [x] (kara) Crows drop nuts on roads so cars crack them open (tuhaf yaşam; hayvan: crow) -> senaryolar/112-crows-use-cars-crack-walnuts.json
 - [x] (kara) Crocodiles can survive many months without eating (tuhaf yaşam; hayvan: crocodile) -> senaryolar/113-crocodile-year-without-food.json
 - [x] (kara) African elephants address each other with name-like calls (tuhaf yaşam; hayvan: elephant) -> senaryolar/114-elephants-call-each-other-by-name.json
-- [x] (deniz) Polar bears wait for hours at seal breathing holes (çatışma; hayvan: polar bear) -> senaryolar/115-polar-bear-waits-at-seal-hole.json
+- [x] (deniz) Polar bears wait for hours at seal breathing holes (çatışma; hayvan: polar bear) -> senaryolar/115-polar-bear-waits-at-seal-hole.json (iki denemede ilk karede yalnızca kürk sırtı, ilk denemede boz ayılar, ikincide ayısız su sıçraması; stokta az kutup ayısı klibi var; onaylanmadı, yedeği #117)
 - [x] (deniz) Top 3 breath-holding masters: hippo, Weddell seal, loggerhead turtle (format: geri_sayim; hayvan: sea turtle) -> senaryolar/116-breath-holding-champions-countdown.json
 - [ ] (deniz) Sea turtles eat stinging jellyfish without harm (çatışma; hayvan: turtle)
 - [ ] (deniz) Humpback whales trap fish in nets of bubbles (çatışma; hayvan: whale)
-- [ ] (deniz) Gloomy octopuses throw silt and shells at each other in Jervis Bay (çatışma; tuhaf yaşam; hayvan: octopus)
+- [x] (deniz) Gloomy octopuses throw silt and shells at each other in Jervis Bay (çatışma; tuhaf yaşam; hayvan: octopus) -> senaryolar/117-octopus-throws-silt-at-rivals.json (#115'in yedeği)
 - [ ] (deniz) Clownfish survive anemone stings with a protective mucus coat (tuhaf yaşam; hayvan: clownfish)
 - [ ] (kara) Tens of thousands of winter ticks drain a single moose ("ghost moose") (parazit; hayvan: moose)
 - [ ] (kara) Toxoplasma-infected hyena cubs walk closer to lions (parazit; çatışma; hayvan: hyena)

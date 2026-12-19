@@ -1,0 +1,108 @@
+{
+  "seri_no": 117,
+  "konu": "Gloomy octopuses throw silt and shells at each other in Jervis Bay (çatışma; tuhaf yaşam; hayvan: octopus)",
+  "hayvan": "octopus",
+  "format": "karsilasma",
+  "mood": "tense",
+  "vurgu": {
+    "tr": "ÖFKELİ!",
+    "en": "FURIOUS!"
+  },
+  "ok": "sag-ust",
+  "kanca_yazisi": {
+    "tr": "Dişi ona ne fırlatıyor?",
+    "en": "What is she throwing?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence ahtapotlar kin tutar mı? 👇",
+    "en": "Do octopuses hold grudges? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Why do octopuses throw silt at each other?",
+      "aciklama": "Why does an octopus hurl silt and shells at another octopus? Cameras in Jervis Bay, Australia recorded 102 throws in 2015 and 2016.",
+      "hashtagler": [
+        "#octopus",
+        "#oceanlife",
+        "#animalfacts",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Ahtapot neden çamur fırlatıyor?",
+      "aciklama": "Ahtapot neden başka bir ahtapota çamur ve kabuk fırlatıyor? Avustralya'nın Jervis Körfezi'nde 2015-2016'da çekilen videolarda 102 atış kaydedildi.",
+      "hashtagler": [
+        "#ahtapot",
+        "#tuhafhayvanlar",
+        "#deniz",
+        "#belgesel",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.sydney.edu.au/news-opinion/news/2022/11/10/octopuses-witnessed-hurling-silt-shells-and-algae.html",
+    "https://www.smithsonianmag.com/smart-news/octopuses-caught-on-camera-throwing-debris-at-each-other-180981109/"
+  ],
+  "bolumler": [
+    {
+      "arama": "octopus closeup",
+      "cumleler": [
+        {
+          "tr": "Bir erkek ahtapot, dişiye yaklaşıyor.",
+          "en": "A male octopus approaches a female."
+        },
+        {
+          "tr": "Dişi ise ona çamur fırlatıyor.",
+          "en": "She throws silt at him."
+        }
+      ]
+    },
+    {
+      "arama": "octopus seabed",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Avustralya'daki Jervis Körfezi'nde kameralar bunu kaydetti.",
+          "en": "Cameras in Australia's Jervis Bay caught it."
+        }
+      ]
+    },
+    {
+      "arama": "octopus tentacles",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Ahtapot kollarıyla çamuru ya da kabukları topluyor.",
+          "en": "It gathers silt or shells with its arms."
+        },
+        {
+          "tr": "Sonra sifonundan su püskürtüp hepsini fırlatıyor.",
+          "en": "Then its siphon jets water and launches it all."
+        }
+      ]
+    },
+    {
+      "arama": "octopus hiding rock",
+      "cumleler": [
+        {
+          "tr": "Erkek ise çoğu zaman eğilip kaçıyor.",
+          "en": "The male often ducks."
+        }
+      ]
+    },
+    {
+      "arama": "octopus swimming",
+      "cumleler": [
+        {
+          "tr": "Atışların çoğunu iki dişi yaptı.",
+          "en": "Two females made most of the throws."
+        },
+        {
+          "tr": "Ve vücudu kararan ahtapot, hedefini daha sık vurdu...",
+          "en": "And the octopus that turned dark hit its target more often..."
+        }
+      ]
+    }
+  ]
+}
