@@ -72,7 +72,7 @@
       ]
     },
     {
-      "arama": "crocodile closeup eye",
+      "arama": "crocodile head closeup",
       "cumleler": [
         {
           "tr": "Sıcakkanlı hayvanlar, yediklerinin yüzde sekseninden fazlasını ısınmaya harcar.",
@@ -107,5 +107,8 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-13024"
   ]
 }

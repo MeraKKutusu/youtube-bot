@@ -8,7 +8,6 @@
     "tr": "SABIRLI!",
     "en": "PATIENT!"
   },
-  "ok": "sol-ust",
   "kanca_yazisi": {
     "tr": "Fok hangi delikten çıkacak?",
     "en": "Which hole, seal?"
@@ -48,7 +47,7 @@
   ],
   "bolumler": [
     {
-      "arama": "polar bear face closeup",
+      "arama": "polar bear lying rock",
       "cumleler": [
         {
           "tr": "Buzun altında bir fok var.",
@@ -61,18 +60,13 @@
       ]
     },
     {
-      "arama": "polar bear ice",
+      "arama": "polar bear snow",
       "gerilim": true,
       "cumleler": [
         {
           "tr": "Fok, nefes almak için o deliğe çıkmak zorunda.",
           "en": "The seal must come up to that hole to breathe."
-        }
-      ]
-    },
-    {
-      "arama": "polar bear lying snow",
-      "cumleler": [
+        },
         {
           "tr": "Ayı saatlerce, hiç kıpırdamadan bekleyebiliyor.",
           "en": "The bear can wait for hours without moving."
@@ -80,7 +74,7 @@
       ]
     },
     {
-      "arama": "polar bear hunting",
+      "arama": "polar bear swimming",
       "gerilim": true,
       "cumleler": [
         {
@@ -94,7 +88,7 @@
       ]
     },
     {
-      "arama": "polar bear walking ice",
+      "arama": "polar bear walking",
       "cumleler": [
         {
           "tr": "Ama fok da kurnaz.",
@@ -103,17 +97,18 @@
         {
           "tr": "Bölgede birçok nefes deliği kullanıyor.",
           "en": "It uses many breathing holes in the area."
-        }
-      ]
-    },
-    {
-      "arama": "polar bear sniffing",
-      "cumleler": [
+        },
         {
           "tr": "Yanlış deliği seçen ayı, saatlerce boşuna bekler...",
           "en": "A bear at the wrong hole waits for hours, in vain..."
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-6643",
+    "pixabay-v-180819",
+    "pixabay-v-209017",
+    "pixabay-v-199372"
   ]
 }

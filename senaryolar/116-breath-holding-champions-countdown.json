@@ -49,7 +49,7 @@
   ],
   "bolumler": [
     {
-      "arama": "hippo head water",
+      "arama": "hippo open mouth",
       "hayvan": "hippo",
       "cumleler": [
         {
@@ -108,5 +108,8 @@
         }
       ]
     }
+  ],
+  "haric": [
+    "pixabay-v-216240"
   ]
 }
