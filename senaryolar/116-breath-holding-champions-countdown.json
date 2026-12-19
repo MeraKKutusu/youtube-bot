@@ -1,0 +1,112 @@
+{
+  "seri_no": 116,
+  "konu": "Top 3 breath-holding masters: hippo, Weddell seal, loggerhead turtle (format: geri_sayim; hayvan: sea turtle)",
+  "hayvan": "sea turtle",
+  "format": "geri_sayim",
+  "mood": "epic",
+  "vurgu": {
+    "tr": "REKOR!",
+    "en": "RECORD!"
+  },
+  "kanca_yazisi": {
+    "tr": "Bir numara kaç saat?",
+    "en": "Number one: how long?"
+  },
+  "sabit_yorum": {
+    "tr": "Sen nefesini kaç saniye tutabiliyorsun? 👇",
+    "en": "How long can you hold your breath? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Loggerhead, seal, hippo: 3 breath-holding masters",
+      "aciklama": "How long can a hippo, a Weddell seal and a loggerhead turtle stay underwater? Some Weddell seal dives in Antarctica last 96 minutes.",
+      "hashtagler": [
+        "#seaturtle",
+        "#oceanlife",
+        "#animalfacts",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Caretta, fok, hipopotam: 3 nefes ustası",
+      "aciklama": "Caretta, Weddell foku ve hipopotam su altında ne kadar kalabilir? Antarktika'da Weddell foklarının bazı dalışları 96 dakika sürüyor.",
+      "hashtagler": [
+        "#caretta",
+        "#denizcanlıları",
+        "#okyanus",
+        "#belgesel",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://animals.sandiegozoo.org/node/111",
+    "https://www.discoverwildlife.com/mammals/hippos-breathe-underwater",
+    "https://www.whoi.edu/press-room/news-release/seal-dives",
+    "https://utmsi.utexas.edu/science-and-the-sea/radio-program/holding-their-breath/",
+    "https://www.guinnessworldrecords.com/world-records/85869-longest-dive-by-a-marine-vertebrate",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1629053"
+  ],
+  "bolumler": [
+    {
+      "arama": "hippo head water",
+      "hayvan": "hippo",
+      "cumleler": [
+        {
+          "tr": "Nefes tutmanın üç ustası.",
+          "en": "Three masters of holding breath."
+        },
+        {
+          "tr": "Üç. Hipopotam.",
+          "en": "Three. The hippo."
+        },
+        {
+          "tr": "Yaklaşık beş dakika dayanır, uyurken bile uyanmadan yüzeye çıkar.",
+          "en": "It lasts about five minutes, and surfaces in its sleep without waking."
+        }
+      ]
+    },
+    {
+      "arama": "seal underwater swimming",
+      "hayvan": "seal",
+      "cumleler": [
+        {
+          "tr": "İki. Weddell foku.",
+          "en": "Two. The Weddell seal."
+        },
+        {
+          "tr": "Antarktika'da bir dalışı 96 dakika sürebiliyor.",
+          "en": "In Antarctica, one dive can last 96 minutes."
+        }
+      ]
+    },
+    {
+      "arama": "sea turtle underwater",
+      "hayvan": "sea turtle",
+      "cumleler": [
+        {
+          "tr": "Ve bir numara... bir kaplumbağa.",
+          "en": "And number one... a turtle."
+        },
+        {
+          "tr": "Akdeniz'de kış uykusundaki bir caretta...",
+          "en": "A hibernating loggerhead in the Mediterranean..."
+        }
+      ]
+    },
+    {
+      "arama": "sea turtle closeup",
+      "hayvan": "sea turtle",
+      "cumleler": [
+        {
+          "tr": "10 saat 14 dakika su altında kaldı.",
+          "en": "stayed underwater for 10 hours 14 minutes."
+        },
+        {
+          "tr": "Hipopotamın beş dakikası ise, bunun yanında bir an...",
+          "en": "Next to that, the hippo's five minutes is just a moment..."
+        }
+      ]
+    }
+  ]
+}

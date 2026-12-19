@@ -1,0 +1,119 @@
+{
+  "seri_no": 115,
+  "konu": "Polar bears wait for hours at seal breathing holes (çatışma; hayvan: polar bear)",
+  "hayvan": "polar bear",
+  "format": "karsilasma",
+  "mood": "tense",
+  "vurgu": {
+    "tr": "SABIRLI!",
+    "en": "PATIENT!"
+  },
+  "ok": "sol-ust",
+  "kanca_yazisi": {
+    "tr": "Fok hangi delikten çıkacak?",
+    "en": "Which hole, seal?"
+  },
+  "sabit_yorum": {
+    "tr": "Sen saatlerce kıpırdamadan bekleyebilir misin? 👇",
+    "en": "Could you wait for hours without moving? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Polar bear waits for hours at a seal's breathing hole",
+      "aciklama": "A polar bear can sit motionless for hours above a seal's breathing hole. US scientists photographed this still-hunting on the Beaufort Sea ice.",
+      "hashtagler": [
+        "#polarbear",
+        "#predators",
+        "#wildlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Kutup ayısı fok deliğinde saatlerce bekler",
+      "aciklama": "Kutup ayısı buzdaki fok deliğinin başında neyi bekliyor? ABD'li bilim insanları bu sessiz avı Beaufort Denizi'nin buzunda görüntüledi.",
+      "hashtagler": [
+        "#kutupayısı",
+        "#yırtıcıhayvanlar",
+        "#hayvanlar",
+        "#vahşidoğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://fws.gov/story/polar-bear-year-early-winter",
+    "https://animals.sandiegozoo.org/node/64",
+    "https://seaworld.org/animals/all-about/polar-bears/diet/",
+    "https://www.usgs.gov/media/images/polar-bear-still-hunting-sea-ice"
+  ],
+  "bolumler": [
+    {
+      "arama": "polar bear face closeup",
+      "cumleler": [
+        {
+          "tr": "Buzun altında bir fok var.",
+          "en": "Under the ice, there's a seal."
+        },
+        {
+          "tr": "Üstünde ise bir kutup ayısı bekliyor.",
+          "en": "Above it, a polar bear waits."
+        }
+      ]
+    },
+    {
+      "arama": "polar bear ice",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Fok, nefes almak için o deliğe çıkmak zorunda.",
+          "en": "The seal must come up to that hole to breathe."
+        }
+      ]
+    },
+    {
+      "arama": "polar bear lying snow",
+      "cumleler": [
+        {
+          "tr": "Ayı saatlerce, hiç kıpırdamadan bekleyebiliyor.",
+          "en": "The bear can wait for hours without moving."
+        }
+      ]
+    },
+    {
+      "arama": "polar bear hunting",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Fokun bıyıkları suyu deldiği an, ayı atılıyor.",
+          "en": "The moment the seal's whiskers break the water, it lunges."
+        },
+        {
+          "tr": "Dişlerini geçirip avı buza çekiyor.",
+          "en": "It bites and pulls it onto the ice."
+        }
+      ]
+    },
+    {
+      "arama": "polar bear walking ice",
+      "cumleler": [
+        {
+          "tr": "Ama fok da kurnaz.",
+          "en": "But the seal is clever too."
+        },
+        {
+          "tr": "Bölgede birçok nefes deliği kullanıyor.",
+          "en": "It uses many breathing holes in the area."
+        }
+      ]
+    },
+    {
+      "arama": "polar bear sniffing",
+      "cumleler": [
+        {
+          "tr": "Yanlış deliği seçen ayı, saatlerce boşuna bekler...",
+          "en": "A bear at the wrong hole waits for hours, in vain..."
+        }
+      ]
+    }
+  ]
+}

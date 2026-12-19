@@ -1,0 +1,109 @@
+{
+  "seri_no": 114,
+  "konu": "African elephants address each other with name-like calls (tuhaf yaşam; hayvan: elephant)",
+  "hayvan": "elephant",
+  "format": "tek_bilgi",
+  "mood": "mysterious",
+  "vurgu": {
+    "tr": "ZEKİ!",
+    "en": "BRILLIANT!"
+  },
+  "kanca_yazisi": {
+    "tr": "Filin bir adı var mı?",
+    "en": "Do elephants have names?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence hayvanlar birbirine isim koyar mı? 👇",
+    "en": "Do you think animals name each other? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Do elephants call each other by name?",
+      "aciklama": "Wild African elephants may use name-like calls for each other. Researchers studied rumbles recorded in Kenya between 1986 and 2022.",
+      "hashtagler": [
+        "#elephant",
+        "#smartanimals",
+        "#wildlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Filler birbirine isimle mi sesleniyor?",
+      "aciklama": "Filler birbirine isimle mi sesleniyor? Kenya'daki Amboseli ve Samburu'da 1986-2022 arasında kaydedilen fil sesleri incelendi.",
+      "hashtagler": [
+        "#fil",
+        "#zekihayvanlar",
+        "#hayvanlar",
+        "#bilgi",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.npr.org/2024/06/07/nx-s1-4994426/wild-elephants-individual-names",
+    "https://www.pbs.org/newshour/science/african-elephants-address-one-another-by-unique-name-like-calls-new-study-suggests"
+  ],
+  "bolumler": [
+    {
+      "arama": "elephant trunk closeup",
+      "cumleler": [
+        {
+          "tr": "Filler birbirine isimle mi sesleniyor?",
+          "en": "Do elephants call each other by name?"
+        },
+        {
+          "tr": "Kenya'da 36 yıllık fil sesleri incelendi.",
+          "en": "36 years of elephant calls from Kenya were studied."
+        }
+      ]
+    },
+    {
+      "arama": "elephant herd savanna",
+      "cumleler": [
+        {
+          "tr": "Seslerde, kime seslenildiğini ele veren bir iz bulundu.",
+          "en": "The calls held a clue to who was being called."
+        }
+      ]
+    },
+    {
+      "arama": "elephant walking",
+      "cumleler": [
+        {
+          "tr": "Sonra kayıtlar fillere dinletildi.",
+          "en": "Then the recordings were played to elephants."
+        },
+        {
+          "tr": "Kendi ismini duyan fil, hoparlöre daha hızlı yürüdü.",
+          "en": "Hearing its own name, an elephant walked faster to the speaker."
+        },
+        {
+          "tr": "Daha çok cevap verdi.",
+          "en": "And called back more."
+        }
+      ]
+    },
+    {
+      "arama": "elephant mother calf",
+      "cumleler": [
+        {
+          "tr": "Yunuslar, karşısındakinin sesini taklit ederek seslenir.",
+          "en": "Dolphins call others by copying their sound."
+        },
+        {
+          "tr": "Filler ise taklit etmiyor...",
+          "en": "Elephants don't copy..."
+        }
+      ]
+    },
+    {
+      "arama": "elephant face closeup",
+      "cumleler": [
+        {
+          "tr": "Tıpkı bizim gibi, birbirine isim takıyor olabilirler.",
+          "en": "Like us, they may give each other names."
+        }
+      ]
+    }
+  ]
+}

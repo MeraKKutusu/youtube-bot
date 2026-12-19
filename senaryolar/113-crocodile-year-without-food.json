@@ -1,0 +1,111 @@
+{
+  "seri_no": 113,
+  "konu": "Crocodiles can survive many months without eating (tuhaf yaşam; hayvan: crocodile)",
+  "hayvan": "crocodile",
+  "format": "tuhaf_yasam",
+  "mood": "mysterious",
+  "vurgu": {
+    "tr": "DAYANIKLI!",
+    "en": "ENDURING!"
+  },
+  "ok": "sag-ust",
+  "kanca_yazisi": {
+    "tr": "Bir yıl yemeden mi?",
+    "en": "A year without food?"
+  },
+  "sabit_yorum": {
+    "tr": "Sen yemeksiz kaç gün dayanırdın? 👇",
+    "en": "How long could you go without food? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "How can a crocodile go a year without food?",
+      "aciklama": "Large crocodiles can go more than a year without a meal. Warm-blooded animals burn over 80 percent of their food just staying warm.",
+      "hashtagler": [
+        "#crocodile",
+        "#animalfacts",
+        "#wildlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Timsah bir yıl aç nasıl kalır?",
+      "aciklama": "Timsah bir yıldan uzun aç nasıl kalıyor? Sıcakkanlı hayvanlar yediklerinin yüzde sekseninden fazlasını yalnızca ısınmaya harcıyor.",
+      "hashtagler": [
+        "#timsah",
+        "#tuhafhayvanlar",
+        "#hayvanlar",
+        "#belgesel",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.pbs.org/wnet/nature/supersize-crocs-crocodile-secrets-of-survival/1750",
+    "https://www.pbs.org/wgbh/nova/article/extraordinary-lives-of-crocs"
+  ],
+  "bolumler": [
+    {
+      "arama": "crocodile open mouth",
+      "cumleler": [
+        {
+          "tr": "Büyük timsahlar, bir yıldan uzun aç kalabilir.",
+          "en": "Big crocodiles can go over a year without food."
+        },
+        {
+          "tr": "Peki bu nasıl mümkün?",
+          "en": "So how is that possible?"
+        }
+      ]
+    },
+    {
+      "arama": "crocodile basking sun",
+      "cumleler": [
+        {
+          "tr": "Sır, soğukkanlı olmalarında.",
+          "en": "The answer? They're cold-blooded."
+        },
+        {
+          "tr": "Vücut ısısını güneşten alıyorlar.",
+          "en": "They take their heat from the sun."
+        }
+      ]
+    },
+    {
+      "arama": "crocodile closeup eye",
+      "cumleler": [
+        {
+          "tr": "Sıcakkanlı hayvanlar, yediklerinin yüzde sekseninden fazlasını ısınmaya harcar.",
+          "en": "Warm-blooded animals burn over 80% of food staying warm."
+        },
+        {
+          "tr": "Timsah ise neredeyse hepsini saklar.",
+          "en": "A crocodile stores nearly all of it."
+        }
+      ]
+    },
+    {
+      "arama": "crocodile swimming river",
+      "cumleler": [
+        {
+          "tr": "Aç kaldıkça zayıflıyor ama pes etmiyor.",
+          "en": "It grows thin, but never gives up."
+        },
+        {
+          "tr": "Hareketli kalıyor, fırsat kolluyor.",
+          "en": "It stays active, waiting for a chance."
+        }
+      ]
+    },
+    {
+      "arama": "crocodile water eyes",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Bu yüzden suda kıpırtısız bekleyen o timsah... belki aylardır aç.",
+          "en": "So that still crocodile in the water... may have been hungry for months."
+        }
+      ]
+    }
+  ]
+}
