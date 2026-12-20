@@ -94,12 +94,10 @@ jobs:
             if [ "$(jq -r .kalite_gecti cikti/meta.json)" != "true" ]; then
               baslik="❌ KALİTE RED - $baslik"; ek=(--prerelease)
             fi
-            {
-              echo "## YouTube (elle yükle)"; echo '```'; cat cikti/youtube.txt; echo '```'
-              cat cikti/kalite.md
-            } > cikti/notlar.md
+            python3 scripts/paylasim_notu.py cikti/meta.json "$etiket" --depo "$GITHUB_REPOSITORY" > cikti/paylasim.md
+            { cat cikti/paylasim.md; echo; cat cikti/kalite.md; } > cikti/notlar.md
             gh release create "$etiket" cikti/video.mp4 cikti/kapak.jpg cikti/kareler.jpg \
-              cikti/youtube.txt cikti/meta.json \
+              cikti/youtube.txt cikti/meta.json cikti/paylasim.md \
               --target "$GITHUB_SHA" --title "$baslik" --notes-file cikti/notlar.md "${ek[@]}"
             # görüntü defteri: bu videonun kullandığı görüntüler sonraki uzun videolarda kullanılmaz
             python3 - "$ad" "$etiket" <<'PY'

@@ -139,7 +139,9 @@ kapatabilir. Kalite sayıdan önemli; kullanıcı da telefondan elle yüklüyor.
   Açıklamadaki zaman damgaları YouTube'da otomatik bölüm olur.
 - **Bildirim (zorunlu):** Kullanıcı görev sırasında sohbette olmayabilir. Uzun video görsel
   kontrolden geçince GitHub'da **issue aç**: başlık `🎬 Uzun video hazır: <başlık>`, etiket
-  `uzun-hazir`; gövdede Release linki, süre ve yukarıdaki yükleme adımları. Kullanıcı GitHub
+  `uzun-hazir`; gövde = Release'teki `paylasim.md` (indirme linkleri + başlık/açıklama/etiket/sabit
+  yorum ayrı kod bloklarında; kullanıcı telefondan kopyala düğmesiyle yapıştırır). `haric` ile
+  yeniden üretildiyse yeni Release'in `paylasim.md`'sini kullan. Kullanıcı GitHub
   uygulamasından bildirim alır. Yeni uzun video gelince eski `uzun-hazir` issue'sunu kapat.
 
 ## Görsel kontrol (her video, Buffer'dan önce)
