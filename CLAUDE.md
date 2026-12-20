@@ -96,6 +96,10 @@ kapatabilir. Kalite sayıdan önemli; kullanıcı da telefondan elle yüklüyor.
   hâli, en az 2'si yeni konu. Kullanılan Shorts'ları `kisa_kaynaklar`'a yaz; bir Shorts en fazla
   **bir** uzun videoda kullanılır (önceki `uzun/*.json` dosyalarına bak). Yalnızca **bol görüntüsü
   olan** hayvanlar; aynı hayvan bir videoda en fazla 2 bölüm. En iyi tutan Shorts konuları önce.
+  Bir önceki uzun videoda bölümü olan hayvan, sıradaki videoda bölüm olmaz (en az 1 video ara).
+  **Görüntü tekrarı yok:** her uzun videonun kullandığı görüntüler `yayinlar/uzun_gorseller.jsonl`
+  defterine yazılır (workflow otomatik) ve sonraki uzun videolarda kullanılmaz (`uzun.py` eler).
+  Bu yüzden yine **bol görüntülü** hayvan seç; az görüntülü hayvan tekrar sahnelerle dolar.
 - **Ne zaman:** Çarşamba ve pazar günlük görevde, o gün `uzun/` klasörüne senaryo eklenmediyse 1
   tane yaz. Dosya: `uzun/<uzun_no 3 hane>-<kisa-ad>.json`. Push'lanınca `Uzun Video Üret`
   workflow'u çalışır (~20-30 dk), Release etiketi `uzun-<run>-<attempt>-<ad>`.
@@ -133,6 +137,10 @@ kapatabilir. Kalite sayıdan önemli; kullanıcı da telefondan elle yüklüyor.
   `youtube.txt`'den → **Küçük resim**: kapak.jpg → Çocuklara özel değil → **Para kazanma: Açık**,
   reklam türlerinde **video ortası reklamlar** açık (yerleşim "Otomatik") → Herkese açık.
   Açıklamadaki zaman damgaları YouTube'da otomatik bölüm olur.
+- **Bildirim (zorunlu):** Kullanıcı görev sırasında sohbette olmayabilir. Uzun video görsel
+  kontrolden geçince GitHub'da **issue aç**: başlık `🎬 Uzun video hazır: <başlık>`, etiket
+  `uzun-hazir`; gövdede Release linki, süre ve yukarıdaki yükleme adımları. Kullanıcı GitHub
+  uygulamasından bildirim alır. Yeni uzun video gelince eski `uzun-hazir` issue'sunu kapat.
 
 ## Görsel kontrol (her video, Buffer'dan önce)
 

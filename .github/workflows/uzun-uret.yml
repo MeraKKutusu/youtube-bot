@@ -101,6 +101,25 @@ jobs:
             gh release create "$etiket" cikti/video.mp4 cikti/kapak.jpg cikti/kareler.jpg \
               cikti/youtube.txt cikti/meta.json \
               --target "$GITHUB_SHA" --title "$baslik" --notes-file cikti/notlar.md "${ek[@]}"
+            # görüntü defteri: bu videonun kullandığı görüntüler sonraki uzun videolarda kullanılmaz
+            python3 - "$ad" "$etiket" <<'PY'
+          import json, sys
+          from pathlib import Path
+          ad, etiket = sys.argv[1], sys.argv[2]
+          m = json.load(open("cikti/meta.json"))
+          yol = Path("yayinlar/uzun_gorseller.jsonl")
+          satirlar = [l for l in (yol.read_text(encoding="utf-8").splitlines() if yol.exists() else [])
+                      if l.strip() and json.loads(l).get("ad") != ad]
+          satirlar.append(json.dumps({"ad": ad, "etiket": etiket,
+                                      "kimlik": sorted({x["kimlik"] for x in m["secilen_gorseller"]})},
+                                     ensure_ascii=False))
+          yol.write_text("\n".join(satirlar) + "\n", encoding="utf-8")
+          PY
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add yayinlar/uzun_gorseller.jsonl
+            git commit -qm "Uzun görüntü defteri: $etiket [skip ci]" && \
+              { git pull -q --rebase origin main && git push -q origin HEAD:main || echo "::warning::defter push edilemedi"; }
             url="${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/releases/tag/${etiket}"
             echo "### 🎬 [$baslik]($url)" >> "$GITHUB_STEP_SUMMARY"
             cat cikti/kalite.md >> "$GITHUB_STEP_SUMMARY"

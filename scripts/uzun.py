@@ -364,6 +364,21 @@ def uret(args):
     if not anahtar:
         U.uyari("PIXABAY_API_KEY yok; sahneler hareketli arka planla üretilecek")
     kullanilan = set()
+    # Önceki uzun videolarda kullanılan görüntüler tekrar kullanılmaz ("tekrar kullanılan içerik")
+    defter = Path(args.defter)
+    if defter.is_file():
+        for satir in defter.read_text(encoding="utf-8").splitlines():
+            try:
+                k = json.loads(satir)
+            except ValueError:
+                continue
+            if k.get("ad") == veri["_ad"]:
+                continue
+            for h in k.get("kimlik") or []:
+                tur_, _, no_ = str(h).rpartition("-")
+                if tur_ and no_:
+                    kullanilan.add((tur_, int(no_) if no_.isdigit() else no_))
+        print(f"Önceki uzun videolardan hariç: {len(kullanilan)} görüntü")
     for h in veri.get("haric") or []:
         tur_, _, no_ = str(h).rpartition("-")
         if tur_ and no_:
@@ -495,6 +510,8 @@ def main():
     ap.add_argument("--cikti", default="cikti")
     ap.add_argument("--calisma", default="calisma")
     ap.add_argument("--muzik-klasoru", default="assets/muzik")
+    ap.add_argument("--defter", default="yayinlar/uzun_gorseller.jsonl",
+                    help="önceki uzun videoların kullandığı görüntüler (tekrar kullanılmaz)")
     sys.exit(uret(ap.parse_args()))
 
 
