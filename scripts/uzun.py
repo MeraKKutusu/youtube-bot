@@ -85,7 +85,7 @@ def senaryo_oku(yol):
 _ONBELLEK = {}
 # Uzun video "vahşi doğa belgeseli": esaret/gösteri/insan görüntüsü kullanılmaz
 ESARET = ("zoo", "aquarium", "pool", "visitor", "show", "captiv", "seaworld", "hand", "tourist",
-          "people", "person", "child", "cage", "enclosure", "loro park", "marineland", "whale watching", "boat", "fungus", "fungi", "mushroom", "stinkhorn", "kite", "balloon", "toy", "festival", "cartoon", "drawing", "illustration", "statue", "sculpture", "plush", "costume", "cougar", "puma", "mountain lion")
+          "people", "person", "child", "cage", "enclosure", "loro park", "marineland", "whale watching", "boat", "fungus", "fungi", "mushroom", "stinkhorn", "kite", "balloon", "toy", "festival", "cartoon", "drawing", "illustration", "statue", "sculpture", "plush", "costume", "food", "dried", "drying", "seafood", "dish", "market", "cooking", "restaurant", "grill", "cougar", "puma", "mountain lion")
 
 
 # Reklam dostu (YouTube reklamveren kuralları): kan, yara, leş, ceset görüntüsü kullanılmaz
@@ -134,6 +134,10 @@ def pixabay_yatay(anahtar, sorgu, hayvan=""):
         for p in veri.get("hits", []):
             puan = U.ilgili_mi(p.get("tags", ""), hayvan)
             url = p.get("largeImageURL")
+            ilk = str(p.get("tags", "")).split(",")[0].strip().lower()
+            # fotoğrafta ilk etiket hayvanın kendisi olmalı (uçurtma, kurutulmuş ahtapot vb. elenir)
+            if hayvan.split()[-1] not in ilk:
+                continue
             if puan and url and U._uygun_mu(p) and not _esaret_mi(p.get("tags", ""), hayvan):
                 U.ETIKET_KAYDI[("pixabay-f", p.get("id"))] = p.get("tags", "")
                 adaylar.append((puan, ("foto", url, ("pixabay-f", p.get("id")))))
