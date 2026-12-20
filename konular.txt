@@ -131,11 +131,21 @@
 - [x] (kara) African elephants address each other with name-like calls (tuhaf yaşam; hayvan: elephant) -> senaryolar/114-elephants-call-each-other-by-name.json
 - [x] (deniz) Polar bears wait for hours at seal breathing holes (çatışma; hayvan: polar bear) -> senaryolar/115-polar-bear-waits-at-seal-hole.json (iki denemede ilk karede yalnızca kürk sırtı, ilk denemede boz ayılar, ikincide ayısız su sıçraması; stokta az kutup ayısı klibi var; onaylanmadı, yedeği #117)
 - [x] (deniz) Top 3 breath-holding masters: hippo, Weddell seal, loggerhead turtle (format: geri_sayim; hayvan: sea turtle) -> senaryolar/116-breath-holding-champions-countdown.json
-- [ ] (deniz) Sea turtles eat stinging jellyfish without harm (çatışma; hayvan: turtle)
-- [ ] (deniz) Humpback whales trap fish in nets of bubbles (çatışma; hayvan: whale)
+- [x] (deniz) Sea turtles eat stinging jellyfish without harm (çatışma; hayvan: turtle) -> senaryolar/118-sea-turtle-throat-spikes-jellyfish.json
+- [x] (deniz) Humpback whales trap fish in nets of bubbles (çatışma; hayvan: whale) -> senaryolar/119-humpback-whale-bubble-net-trap.json
 - [x] (deniz) Gloomy octopuses throw silt and shells at each other in Jervis Bay (çatışma; tuhaf yaşam; hayvan: octopus) -> senaryolar/117-octopus-throws-silt-at-rivals.json (#115'in yedeği)
-- [ ] (deniz) Clownfish survive anemone stings with a protective mucus coat (tuhaf yaşam; hayvan: clownfish)
-- [ ] (kara) Tens of thousands of winter ticks drain a single moose ("ghost moose") (parazit; hayvan: moose)
+- [x] (deniz) Clownfish survive anemone stings with a protective mucus coat (tuhaf yaşam; hayvan: clownfish) -> senaryolar/121-clownfish-anemone-sting-proof.json
+- [x] (kara) Tens of thousands of winter ticks drain a single moose ("ghost moose") (parazit; hayvan: moose) -> senaryolar/120-moose-winter-ticks-ghost-moose.json
 - [ ] (kara) Toxoplasma-infected hyena cubs walk closer to lions (parazit; çatışma; hayvan: hyena)
 - [ ] (kara) Burrowing owl chicks hiss like a rattlesnake to scare predators (çatışma; tuhaf yaşam; hayvan: owl)
 - [ ] (kara) Crocodiles shed tears while they eat (tuhaf yaşam; hayvan: crocodile)
+- [ ] (deniz) Orcas flip sharks upside down to paralyze them before eating (çatışma; hayvan: orca)
+- [ ] (kara) Kingsnakes eat rattlesnakes and resist their venom (çatışma; hayvan: snake)
+- [ ] (deniz) Dolphins sleep with one half of the brain at a time (tuhaf yaşam; hayvan: dolphin)
+- [ ] (kara) Deer nose bot fly larvae live inside the nose and throat of deer (parazit; tuhaf yaşam; hayvan: deer)
+- [ ] (deniz) Cuttlefish squirt ink decoys shaped like themselves to escape predators (çatışma; hayvan: cuttlefish)
+- [ ] (deniz) Sea turtles cry salty tears to get rid of excess salt (tuhaf yaşam; hayvan: turtle)
+- [ ] (kara) Barn owls can catch mice in total darkness by sound alone (çatışma; hayvan: owl)
+- [ ] (deniz) Sperm whale clicks are among the loudest sounds made by any animal (format: olcek; hayvan: whale)
+- [ ] (deniz) Orcas in Puget Sound wore dead salmon on their heads like hats (tuhaf yaşam; hayvan: orca)
+- [ ] (kara) Spotted hyenas' giggles reveal their age and social rank (tuhaf yaşam; hayvan: hyena)

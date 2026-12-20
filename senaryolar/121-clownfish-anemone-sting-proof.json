@@ -1,0 +1,109 @@
+{
+  "seri_no": 121,
+  "konu": "Clownfish survive anemone stings: their mucus has almost no sialic acid (çatışma; tuhaf yaşam; hayvan: clownfish)",
+  "hayvan": "clownfish",
+  "format": "karsilasma",
+  "mood": "tense",
+  "vurgu": {
+    "tr": "DOKUNULMAZ!",
+    "en": "UNTOUCHABLE!"
+  },
+  "kanca_yazisi": {
+    "tr": "Zehirli kollarda yaşıyor!",
+    "en": "Living in venomous arms!"
+  },
+  "sabit_yorum": {
+    "tr": "Sence anemon bu misafirden ne kazanıyor? 👇",
+    "en": "What does the anemone get from its guest? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Why don't anemones sting clownfish?",
+      "aciklama": "How does a clownfish live inside a stinging anemone? A 2025 OIST study in Japan found its mucus has almost no sialic acid, the sugar that triggers stings.",
+      "hashtagler": [
+        "#clownfish",
+        "#oceanlife",
+        "#animalfacts",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Palyaço balığı anemondan neden sokulmuyor?",
+      "aciklama": "Palyaço balığı zehirli anemonun içinde nasıl yaşıyor? Japonya'daki OIST araştırmacıları 2025'te BMC Biology dergisinde cevabı yayımladı.",
+      "hashtagler": [
+        "#palyaçobalığı",
+        "#denizcanlıları",
+        "#deniz",
+        "#doğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.oist.jp/node/45440",
+    "https://australian.museum/learn/animals/fishes/why-dont-anemonefishes-get-stung/",
+    "https://qbios.gatech.edu/node/337"
+  ],
+  "bolumler": [
+    {
+      "arama": "clownfish anemone closeup",
+      "cumleler": [
+        {
+          "tr": "Bu anemon, balıkları zehirli iğneleriyle sokar.",
+          "en": "This anemone stings fish with venomous darts."
+        },
+        {
+          "tr": "Ama bir palyaço balığı, tam kollarının arasında yaşıyor.",
+          "en": "But a clownfish lives right among its arms."
+        }
+      ],
+      "gerilim": true
+    },
+    {
+      "arama": "clownfish swimming",
+      "cumleler": [
+        {
+          "tr": "Neden sokulmuyor?",
+          "en": "Why isn't it stung?"
+        },
+        {
+          "tr": "2025'te Japonya'da bir araştırma cevabı buldu.",
+          "en": "In 2025, a study in Japan found out."
+        }
+      ]
+    },
+    {
+      "arama": "clownfish reef",
+      "cumleler": [
+        {
+          "tr": "Anemonu tetikleyen bir şeker var: siyalik asit.",
+          "en": "A sugar triggers the anemone: sialic acid."
+        },
+        {
+          "tr": "Palyaço balığının mukusunda bu şeker çok az.",
+          "en": "Clownfish mucus has very little of it."
+        }
+      ],
+      "gerilim": true
+    },
+    {
+      "arama": "clownfish anemone",
+      "cumleler": [
+        {
+          "tr": "Ama larvayken bu şeker yüksek, yavru sokuluyor.",
+          "en": "But larvae have plenty, and get stung."
+        }
+      ],
+      "gerilim": true
+    },
+    {
+      "arama": "clownfish coral",
+      "cumleler": [
+        {
+          "tr": "Ancak dönüşümden sonra o zehirli kollara girebiliyor...",
+          "en": "Only after metamorphosis can it enter those venomous arms..."
+        }
+      ]
+    }
+  ]
+}

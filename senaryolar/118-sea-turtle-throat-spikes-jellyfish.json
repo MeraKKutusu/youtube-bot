@@ -1,0 +1,109 @@
+{
+  "seri_no": 118,
+  "konu": "Sea turtles eat stinging jellyfish without harm thanks to keratin spikes lining the throat (tuhaf yaşam; çatışma; hayvan: sea turtle)",
+  "hayvan": "sea turtle",
+  "format": "tek_bilgi",
+  "mood": "mysterious",
+  "vurgu": {
+    "tr": "DİKENLİ!",
+    "en": "SPIKY!"
+  },
+  "ok": "sag-ust",
+  "kanca_yazisi": {
+    "tr": "Boğazında ne saklıyor?",
+    "en": "What's hiding in its throat?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence kaplumbağa denizanasının tadını alıyor mu? 👇",
+    "en": "Do you think it can taste the jellyfish? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Why don't jellyfish sting sea turtles?",
+      "aciklama": "Why can a sea turtle swallow stinging jellyfish? Hard, backward-pointing keratin spikes line its throat from mouth to stomach.",
+      "hashtagler": [
+        "#seaturtle",
+        "#oceanlife",
+        "#animalfacts",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Deniz kaplumbağası denizanasından neden yanmıyor?",
+      "aciklama": "Deniz kaplumbağası zehirli denizanasını nasıl yutuyor? Kanada açıklarında kaplumbağalara takılan kameralar, deri sırtlı kaplumbağaların peş peşe düzinelerce denizanası yuttuğunu gösterdi.",
+      "hashtagler": [
+        "#denizkaplumbağası",
+        "#tuhafhayvanlar",
+        "#deniz",
+        "#bilgi",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.floridaocean.org/node/2676",
+    "https://www.nationalgeographic.com/science/article/how-leatherback-turtles-grow-huge-on-a-diet-of-jelly",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3306388"
+  ],
+  "bolumler": [
+    {
+      "arama": "sea turtle closeup",
+      "cumleler": [
+        {
+          "tr": "Bir deniz kaplumbağası, sokan denizanalarını peş peşe yutuyor.",
+          "en": "A sea turtle swallows stinging jellyfish one after another."
+        },
+        {
+          "tr": "Peki dokunaçlar onu neden yakmıyor?",
+          "en": "So why don't the tentacles burn it?"
+        }
+      ]
+    },
+    {
+      "arama": "sea turtle eating jellyfish",
+      "cumleler": [
+        {
+          "tr": "Cevap boğazda.",
+          "en": "The answer hides in its throat."
+        }
+      ],
+      "gerilim": true
+    },
+    {
+      "arama": "sea turtle mouth",
+      "cumleler": [
+        {
+          "tr": "Ağzından midesine kadar, sivri dikenler uzanıyor.",
+          "en": "Sharp spikes run from mouth to stomach."
+        },
+        {
+          "tr": "Hepsi geriye bakıyor ve sert keratinden yapılmış.",
+          "en": "They point backward, made of hard keratin."
+        }
+      ],
+      "gerilim": true
+    },
+    {
+      "arama": "sea turtle swimming",
+      "cumleler": [
+        {
+          "tr": "Kaplumbağa suyu dışarı atar, av içeride kalır.",
+          "en": "Water goes out, prey stays in."
+        },
+        {
+          "tr": "Sokan dokunaçlar da boğaza zarar veremez.",
+          "en": "Stinging tentacles can't harm the throat."
+        }
+      ]
+    },
+    {
+      "arama": "sea turtle ocean",
+      "cumleler": [
+        {
+          "tr": "Deri sırtlı türü, günde ağırlığının neredeyse dörtte üçü kadar denizanası yiyor...",
+          "en": "Leatherbacks eat nearly three quarters of their weight in jellyfish a day..."
+        }
+      ]
+    }
+  ]
+}

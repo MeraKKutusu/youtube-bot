@@ -1,0 +1,106 @@
+{
+  "seri_no": 120,
+  "konu": "Tens of thousands of winter ticks drain a single moose (\"ghost moose\") (parazit; hayvan: moose)",
+  "hayvan": "moose",
+  "format": "tuhaf_yasam",
+  "mood": "tense",
+  "vurgu": {
+    "tr": "HAYALET!",
+    "en": "GHOST!"
+  },
+  "ok": "sol-ust",
+  "kanca_yazisi": {
+    "tr": "Bu geyiği kim kemiriyor?",
+    "en": "What is eating this moose?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence ılık kışlar geyikleri kurtarır mı, bitirir mi? 👇",
+    "en": "Will warmer winters save moose or doom them? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Why are moose turning into 'ghost moose'?",
+      "aciklama": "What turns a moose grey and patchy? Researchers in New Hampshire and Maine counted an average of 47,371 winter ticks per calf in January.",
+      "hashtagler": [
+        "#moose",
+        "#parasite",
+        "#wildlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Kanada geyiği neden hayalete dönüyor?",
+      "aciklama": "Kanada geyiği neden gri ve yamalı bir hayalete dönüyor? New Hampshire ve Maine'deki araştırmada ocak ayında yavru başına ortalama 47.371 kene sayıldı.",
+      "hashtagler": [
+        "#kanadageyiği",
+        "#parazit",
+        "#hayvanlar",
+        "#vahşidoğa",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://phys.org/news/2018-10-winter-moose-alarming.pdf",
+    "https://www.scientificamerican.com/article/as-winters-warm-blood-sucking-ticks-drain-moose-dry/",
+    "https://gf.nd.gov/wildlife-notes/winter-ticks-and-moose",
+    "https://www.usgs.gov/publications/warm-places-warm-years-and-warm-seasons-increase-parasitizing-moose-winter-ticks"
+  ],
+  "bolumler": [
+    {
+      "arama": "moose closeup",
+      "cumleler": [
+        {
+          "tr": "Bir Kanada geyiğinde on binlerce kene olabilir.",
+          "en": "One moose can carry tens of thousands of ticks."
+        },
+        {
+          "tr": "Kış boyunca kanını emiyorlar.",
+          "en": "They drink its blood all winter."
+        }
+      ],
+      "gerilim": true
+    },
+    {
+      "arama": "moose forest",
+      "cumleler": [
+        {
+          "tr": "Geyik ağaçlara sürtünüp tüylerini döküyor.",
+          "en": "The moose rubs off its hair on trees."
+        },
+        {
+          "tr": "Gri, yamalı görüntüsüne 'hayalet geyik' deniyor.",
+          "en": "Grey and patchy, it's called a 'ghost moose'."
+        }
+      ]
+    },
+    {
+      "arama": "moose snow",
+      "cumleler": [
+        {
+          "tr": "New Hampshire ve Maine'de, ocakta yavru başına ortalama kırk yedi bin kene sayıldı.",
+          "en": "In New Hampshire and Maine, calves averaged forty-seven thousand ticks in January."
+        }
+      ],
+      "gerilim": true
+    },
+    {
+      "arama": "moose calf",
+      "cumleler": [
+        {
+          "tr": "Üç kışta, yavruların yüzde yetmişi öldü.",
+          "en": "Over three winters, seventy percent of calves died."
+        }
+      ]
+    },
+    {
+      "arama": "moose walking",
+      "cumleler": [
+        {
+          "tr": "Her dişi kene ise yere düşüp üç bine kadar yumurta bırakıyor...",
+          "en": "And each female tick drops off to lay up to three thousand eggs..."
+        }
+      ]
+    }
+  ]
+}

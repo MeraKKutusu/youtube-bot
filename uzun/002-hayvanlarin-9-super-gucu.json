@@ -1,0 +1,305 @@
+{
+  "uzun_no": 2,
+  "konu": "Hayvanların 9 süper gücü",
+  "kisa_kaynaklar": [
+    "059-wolf-howl-distance",
+    "034-owl-head-rotation",
+    "004-elephant-seismic-hearing",
+    "032-crows-remember-faces",
+    "037-cuttlefish-colorblind-camouflage",
+    "007-octopus-three-hearts",
+    "056-sea-turtle-magnetic-home"
+  ],
+  "mood": "epic",
+  "baslik": "Ahtapottan Kartala: Hayvanların 9 Süper Gücü",
+  "aciklama": "Üç kalpli ahtapot, ayaklarıyla duyan filler ve manyetik haritayla yön bulan deniz kaplumbağası. Hayvanların süper güçleri, bilimsel araştırmalarla geri sayımda.",
+  "hashtagler": [
+    "#vahşidoğa",
+    "#belgesel",
+    "#hayvanlar"
+  ],
+  "etiketler": [
+    "hayvanların süper güçleri",
+    "hayvan belgeseli",
+    "vahşi doğa",
+    "ahtapot üç kalp",
+    "baykuş boyun",
+    "kartal gözü",
+    "aslan kükremesi",
+    "kurt uluması",
+    "fil",
+    "karga",
+    "mürekkep balığı",
+    "deniz kaplumbağası",
+    "Merak Kutusu"
+  ],
+  "sabit_yorum": "Sence bu dokuz güçten hangisi en etkileyici? 👇",
+  "kapak": {
+    "yazi": "9 süper güç",
+    "bolum": 8
+  },
+  "kaynaklar": [
+    "https://nationalzoo.si.edu/node/10397",
+    "https://wolf.org/?p=48975",
+    "https://explore.britannica.com/explore/savingearth/demystified-why-do-wolves-howl",
+    "https://nationalzoo.si.edu/animals/news/do-lions-actually-purr-and-other-questions-answered",
+    "https://www.smithsonianmag.com/science-nature/secrets-of-a-lions-roar-126395997/",
+    "https://www.smithsonianmag.com/science-nature/solving-the-mystery-of-owls-head-turning-abilities-9561557/",
+    "https://www.nationalgeographic.com/animals/article/how-owls-twist-heads-almost-360-degrees",
+    "https://hub.jhu.edu/2013/01/31/owls-rotate-heads-without-injury",
+    "https://audubon.org/news/how-golden-eagles-spot-prey-incredible-distances",
+    "https://www.amnh.org/explore/news-blogs/news-posts/birds-of-prey-rely-on-super-sight-to-hunt",
+    "https://med.stanford.edu/news/all-news/2007/05/caller-id-in-the-wild-african-elephants-communicate-by-ground-vibration-stanford-researcher-finds",
+    "https://www.kqed.org/science/1926248/how-elephants-listen-with-their-feet",
+    "https://urban.uw.edu/news/crows-hold-grudges-against-individual-humans-for-up-to-17-years",
+    "https://www.livescience.com/14819-crows-learn-dangerous-faces.html",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3234554",
+    "https://www.nationalgeographic.com/animals/article/cuttlefish-shape-color-predators",
+    "https://www.sciencedaily.com/releases/2016/07/160704223413.htm",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4961147",
+    "https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/",
+    "https://www.livescience.com/how-many-hearts-does-an-octopus-have",
+    "https://www.sciencenews.org/article/earths-magnetic-field-guides-sea-turtles-home",
+    "https://www.nationalgeographic.com/animals/article/150115-loggerheads-sea-turtles-navigation-magnetic-field-science",
+    "https://lohmannlab.web.unc.edu/geomagnetic-imprinting/"
+  ],
+  "bolumler": [
+    {
+      "bolum_adi": "Giriş",
+      "hayvan": "octopus",
+      "arama": [
+        "octopus eye closeup",
+        "octopus closeup",
+        "octopus tentacles"
+      ],
+      "cumleler": [
+        "Bir hayvan, üç kalple yaşıyor.",
+        "Bir diğeri, bir buçuk kilometre öteden bir tavşanın kıpırdadığını görebiliyor.",
+        "Bir başkası ise okyanusu aşıp doğduğu kumsalı buluyor.",
+        "Bunlar bilim kurgu değil.",
+        "Hepsi, bilim insanlarının ölçtüğü gerçek yetenekler.",
+        "Bu videoda, vahşi doğanın dokuz süper gücünü geri sayımla izleyeceksin.",
+        "Bazıları ise hâlâ tam çözülemedi.",
+        "Ve bir numara, belki de hepsinin en gizemlisi.",
+        "Hazırsan başlayalım."
+      ]
+    },
+    {
+      "baslik": "9. Kurdun uluması",
+      "hayvan": "wolf",
+      "arama": [
+        "wolf howling",
+        "wolf pack snow",
+        "wolf portrait",
+        "wolf running forest"
+      ],
+      "cumleler": [
+        "Dokuz numara: kurdun uluması.",
+        "Bir kurdun ulumasını, başka kurtlar yaklaşık on kilometre öteden duyabiliyor.",
+        "Bu, uç uca dizilmiş yaklaşık yüz futbol sahası demek.",
+        "Ama bilinen efsanenin aksine, kurtlar Ay'a ulumuyor.",
+        "Uluma, dağılan sürünün üyelerini yeniden bir araya topluyor.",
+        "Sürüden ayrı düşen yalnız bir kurt, tizleşen bir uluma salabiliyor.",
+        "Cevap gelirse, kurtlar birbirinin yerini öğreniyor.",
+        "Uluma, rakip sürülere de bu bölgenin sahipli olduğunu haber veriyor.",
+        "Üstelik her kurdun uluması, kendine özgü.",
+        "Yani gecenin içinde yankılanan her ses, aslında bir kimlik kartı gibi."
+      ]
+    },
+    {
+      "baslik": "8. Aslanın kükremesi",
+      "hayvan": "lion",
+      "gerilim": false,
+      "arama": [
+        "lion roaring",
+        "lion face closeup",
+        "lion pride savanna",
+        "lion walking savanna"
+      ],
+      "cumleler": [
+        "Sekiz numara: aslanın kükremesi.",
+        "Açık savanda bu ses, sekiz kilometreden fazla uzağa ulaşabiliyor.",
+        "Bir deneyde, erkek bir aslanın kükremesi 114 desibel ölçüldü.",
+        "Bu, neredeyse bir gök gürültüsü kadar güçlü.",
+        "Bir benzinli çim biçme makinesinden yaklaşık yirmi beş kat daha gürültülü.",
+        "Peki bu ses nasıl çıkıyor?",
+        "2011'de bilim insanları, aslan ve kaplanların ses tellerini inceledi.",
+        "Çoğu hayvanda ses telleri üçgen biçimli.",
+        "Aslanda ise yassı ve neredeyse kare.",
+        "İçlerindeki yağ dokusu, onları yumuşak ve esnek yapıyor.",
+        "Böylece aslan, az bir hava basıncıyla bile çok güçlü bir ses çıkarabiliyor.",
+        "Sürünün üyeleri de birbirleriyle bu kükremeler sayesinde iletişimde kalıyor gibi görünüyor."
+      ]
+    },
+    {
+      "baslik": "7. Baykuşun boynu",
+      "hayvan": "owl",
+      "arama": [
+        "owl head turning",
+        "owl eyes closeup",
+        "owl portrait",
+        "owl tree branch"
+      ],
+      "cumleler": [
+        "Yedi numara: baykuşun boynu.",
+        "Baykuş, başını iki yüz yetmiş dereceye kadar çevirebiliyor.",
+        "Gözleri yuvasında sabit, bu yüzden bakmak için bütün başını döndürmesi gerekiyor.",
+        "İnsanda ani bir boyun burkulması, boyundaki damarları zedeleyip inmeye yol açabilir.",
+        "Peki baykuş neden zarar görmüyor?",
+        "Johns Hopkins Üniversitesi'nde bir ekip, on iki baykuşu inceledi.",
+        "Boyun kemiklerindeki damar delikleri, içinden geçen damardan yaklaşık on kat geniş.",
+        "Bu boşluk, dönüş sırasında damara hareket alanı bırakıyor.",
+        "Çenenin altında ise kan depolayabilen, genişleyen damarlar var.",
+        "Böylece baş dönerken bile beyne ve gözlere kan akmaya devam ediyor.",
+        "Bu sonuçlar 2013'te Science dergisinde yer aldı."
+      ]
+    },
+    {
+      "baslik": "6. Kartalın gözü",
+      "hayvan": "eagle",
+      "arama": [
+        "eagle eye closeup",
+        "eagle flying",
+        "eagle portrait",
+        "eagle soaring sky"
+      ],
+      "cumleler": [
+        "Altı numara: kartalın gözü.",
+        "Bir altın kartal, bir buçuk kilometreden daha uzaktaki bir tavşanın küçük hareketini fark edebiliyor.",
+        "Bunun sırrı gözünün içinde.",
+        "Biz insanların gözünde, görüşün en keskin olduğu tek bir çukur var.",
+        "Buna fovea deniyor.",
+        "Birçok yırtıcı kuşta ise iki tane var.",
+        "Bazılarının foveası, bir teleobjektif gibi çalışıyor olabilir.",
+        "Altın kartalın gözünde, yaklaşık bir milyon koni hücresi bulunuyor.",
+        "İnsan gözünde ise ortalama iki yüz bin.",
+        "Ayrıca kuşlarda dört tip renk hücresi var, bizde yalnızca üç.",
+        "Avustralya'daki kama kuyruklu kartal ise avını, bir insandan iki kat uzaktan görebiliyor.",
+        "Yani 'kartal gözü' deyimi boşuna değil."
+      ]
+    },
+    {
+      "baslik": "5. Fillerin gizli kulağı",
+      "hayvan": "elephant",
+      "arama": [
+        "elephant feet",
+        "elephant herd walking",
+        "elephant savanna",
+        "elephant waterhole"
+      ],
+      "cumleler": [
+        "Beş numara: fillerin gizli kulağı.",
+        "Filler yalnızca kulaklarıyla değil, ayaklarıyla da duyuyor.",
+        "Bir filin derin homurtusu, havanın yanı sıra yerden de yayılıyor.",
+        "Ayaklarında titreşime duyarlı özel alıcılar bulunuyor.",
+        "Uzaktaki filler bu titreşimi ayakları ya da hortumlarıyla hissedebiliyor.",
+        "Bir sinyal geldiğinde sürü donup kalıyor.",
+        "Bazı filler öne eğilip bir ayağını kaldırıyor.",
+        "Stanford Üniversitesi'nden Caitlin O'Connell-Rodwell, bunu Namibya'daki Etosha Ulusal Parkı'nda test etti.",
+        "Ekip, bir su birikintisindeki fillere aslan alarmı titreşimleri dinletti.",
+        "Tanıdık fillerin alarmına sürü hemen tepki verdi.",
+        "Kenya'daki yabancı fillerin alarmını ise umursamadılar.",
+        "Çalışma 2007'de yayımlandı.",
+        "Yani filler, yerden gelen sesi bile tanıyabiliyor."
+      ]
+    },
+    {
+      "baslik": "4. Karganın hafızası",
+      "hayvan": "crow",
+      "arama": [
+        "crow portrait",
+        "crow bird perched",
+        "crow cawing",
+        "crow flock"
+      ],
+      "cumleler": [
+        "Dört numara: karganın hafızası.",
+        "2006'da Seattle'daki Washington Üniversitesi'nde, John Marzluff ve ekibi ilginç bir deney yaptı.",
+        "Araştırmacılar bir maske taktı.",
+        "Yedi kargayı yakalayıp halkaladılar ve zarar vermeden bıraktılar.",
+        "Sonraki yıllarda o maskeyle kampüste yürüyen herkes, kargaların hedefi oldu.",
+        "Kargalar başına toplanıp bağırdı.",
+        "Kontrol için zararsız başka bir maske de kullanıldı.",
+        "O maskeye ise kargalar çok daha az tepki verdi.",
+        "Üstelik hiç yakalanmamış kargalar da bu tepkiye katıldı.",
+        "Yani kargalar, tehlikeli yüzü birbirine öğretti.",
+        "Yeni doğan yavrular bile o maskeye bağırmayı öğrendi.",
+        "Bu kin, yaklaşık on yedi yıl sürdü.",
+        "Bir dahaki sefere bir kargaya bakarken, o da seni hatırlıyor olabilir."
+      ]
+    },
+    {
+      "baslik": "3. Renk körü kamuflaj ustası",
+      "hayvan": "cuttlefish",
+      "arama": [
+        "cuttlefish camouflage",
+        "cuttlefish closeup",
+        "cuttlefish color",
+        "cuttlefish eye"
+      ],
+      "cumleler": [
+        "Üç numara: renk körü bir kamuflaj ustası.",
+        "Mürekkep balığı, saniyeler içinde rengini ve desenini değiştirebiliyor.",
+        "Ama gözünde yalnızca tek tip ışık algılayıcı var.",
+        "Yani renkleri bizim gibi göremiyor.",
+        "Buna rağmen çevresine kusursuz uyum sağlıyor.",
+        "Derisinin her milimetrekaresinde, iki yüze kadar renk kesesi bulunuyor.",
+        "Her keseyi minik kaslar açıp kapatıyor.",
+        "Altındaki beyaz hücreler de çevredeki ışığı aynen yansıtıyor.",
+        "Peki rengi nasıl buluyor?",
+        "2016'da yayımlanan bir çalışmaya göre, U biçimli tuhaf göz bebekleri ipucu olabilir.",
+        "Bu göz bebekleri, farklı renkleri biraz farklı noktalara odaklayabiliyor.",
+        "Ama bu fikir henüz kanıtlanmış değil."
+      ]
+    },
+    {
+      "baslik": "2. Ahtapotun üç kalbi",
+      "hayvan": "octopus",
+      "gerilim": true,
+      "arama": [
+        "octopus closeup",
+        "octopus swimming",
+        "octopus reef",
+        "octopus crawling"
+      ],
+      "cumleler": [
+        "İki numara: ahtapotun üç kalbi.",
+        "Ahtapotun iki kalbi, kanı solungaçlara pompalıyor.",
+        "Kan orada oksijen alıp karbondioksiti bırakıyor.",
+        "Üçüncü kalp ise bu oksijenli kanı organlara ve kaslara gönderiyor.",
+        "Üstelik ahtapotun kanı mavi.",
+        "Çünkü oksijeni demir değil, bakır içeren bir protein taşıyor.",
+        "Bu proteinin adı hemosiyanin.",
+        "Bakır, oksijen taşırken kana mavi rengini veriyor.",
+        "Ama bir sorun var.",
+        "Ahtapot yüzdüğünde, üçüncü kalbi atmayı bırakıyor.",
+        "Bu yüzden yüzmek onu çabuk yoruyor ve çoğu zaman sürünmeyi tercih ediyor.",
+        "Bir sürpriz daha var.",
+        "Ahtapotun sinir hücrelerinin üçte ikisi başında değil, kollarında."
+      ]
+    },
+    {
+      "baslik": "1. Kaplumbağanın görünmez haritası",
+      "hayvan": "sea turtle",
+      "arama": [
+        "sea turtle swimming ocean",
+        "sea turtle beach",
+        "sea turtle closeup",
+        "sea turtle underwater"
+      ],
+      "cumleler": [
+        "Ve bir numara: deniz kaplumbağasının görünmez haritası.",
+        "Dişi bir deniz kaplumbağası, binlerce kilometre yüzdükten yıllar sonra doğduğu kıyıya geri dönebiliyor.",
+        "Peki yolunu nasıl buluyor?",
+        "Dünya'nın manyetik alanı, her kıyıda biraz farklı.",
+        "Yani her kumsalın kendine özgü bir manyetik imzası var.",
+        "Bilim insanları, yavruların bu imzayı hafızalarına kazıdığını düşünüyor.",
+        "Kuzey Karolina Üniversitesi'nden Kenneth Lohmann'ın ekibi, Florida'daki on dokuz yıllık yuva kayıtlarını inceledi.",
+        "Manyetik alan zamanla kaydıkça, kaplumbağaların yuva yerleri de onunla birlikte kaydı.",
+        "Yani bu hayvanlar, bizim göremediğimiz bir haritayı takip ediyor.",
+        "Sence bu dokuz güçten hangisi en etkileyici?",
+        "Yorumlarda yaz ve Merak Kutusu'nda kal."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "seri_no": 119,
+  "konu": "Humpback whales trap fish in nets of bubbles up to 30 m wide (çatışma; hayvan: whale)",
+  "hayvan": "humpback whale",
+  "format": "olcek",
+  "mood": "epic",
+  "vurgu": {
+    "tr": "DEV!",
+    "en": "GIANT!"
+  },
+  "kanca_yazisi": {
+    "tr": "Okyanusta köpükten tuzak!",
+    "en": "A trap made of bubbles!"
+  },
+  "sabit_yorum": {
+    "tr": "Bu taktiği balinalara kim öğretti sence? 👇",
+    "en": "Who taught the whales this trick? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Humpback whales build traps out of bubbles",
+      "aciklama": "How does a humpback whale catch a whole school of fish? Researchers in Southeast Alaska found its bubble net packs prey about seven times tighter.",
+      "hashtagler": [
+        "#humpbackwhale",
+        "#whales",
+        "#oceanlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Kambur balina köpükten nasıl tuzak kuruyor?",
+      "aciklama": "Kambur balina köpükten ağ örüp balık sürüsünü nasıl yakalıyor? Güneydoğu Alaska'da incelenen 80'den fazla köpük ağı, avın yaklaşık yedi kat sıkıştığını gösterdi.",
+      "hashtagler": [
+        "#kamburbalina",
+        "#denizcanlıları",
+        "#okyanus",
+        "#belgesel",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://www.fisheries.noaa.gov/species/humpback-whale",
+    "https://www.npr.org/2024/09/06/nx-s1-5087900/humpback-whales-krill-bubble-net-feeding",
+    "https://fisherybulletin.nmfs.noaa.gov/sites/default/files/pdf-content/1982/802/hain.pdf"
+  ],
+  "bolumler": [
+    {
+      "arama": "humpback whale open mouth",
+      "cumleler": [
+        {
+          "tr": "Otobüs boyunda bir kambur balina, köpükten bir tuzak kuruyor.",
+          "en": "A bus-sized humpback builds a trap of bubbles."
+        }
+      ]
+    },
+    {
+      "arama": "humpback whale underwater",
+      "cumleler": [
+        {
+          "tr": "Balık sürüsünün altına dalıyor.",
+          "en": "It dives below a school of fish."
+        },
+        {
+          "tr": "Daire çizerek yükselirken, nefes deliğinden hava üflüyor.",
+          "en": "Spiraling up, it blows air from its blowhole."
+        }
+      ],
+      "gerilim": true
+    },
+    {
+      "arama": "humpback whale bubble net",
+      "cumleler": [
+        {
+          "tr": "Kabarcıklar bir perde gibi balıkları sarıyor.",
+          "en": "The bubbles wrap the fish like a curtain."
+        },
+        {
+          "tr": "Ağın çapı otuz metreyi bulabiliyor.",
+          "en": "The net can reach thirty meters across."
+        }
+      ],
+      "gerilim": true
+    },
+    {
+      "arama": "humpback whale feeding",
+      "cumleler": [
+        {
+          "tr": "Alaska'da ölçüldü: ağ, avı yaklaşık yedi kat sıkıştırıyor.",
+          "en": "Measured in Alaska: it packs prey about seven times tighter."
+        },
+        {
+          "tr": "Bazen on beş balina birlikte çalışıyor.",
+          "en": "Sometimes fifteen whales work together."
+        }
+      ]
+    },
+    {
+      "arama": "humpback whale surface",
+      "cumleler": [
+        {
+          "tr": "Sonra hepsi ağzı açık, yüzeye fırlıyor...",
+          "en": "Then they all burst up, mouths open..."
+        }
+      ],
+      "gerilim": true
+    }
+  ]
+}
