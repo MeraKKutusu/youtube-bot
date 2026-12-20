@@ -132,13 +132,13 @@
 - [x] (deniz) Polar bears wait for hours at seal breathing holes (çatışma; hayvan: polar bear) -> senaryolar/115-polar-bear-waits-at-seal-hole.json (iki denemede ilk karede yalnızca kürk sırtı, ilk denemede boz ayılar, ikincide ayısız su sıçraması; stokta az kutup ayısı klibi var; onaylanmadı, yedeği #117)
 - [x] (deniz) Top 3 breath-holding masters: hippo, Weddell seal, loggerhead turtle (format: geri_sayim; hayvan: sea turtle) -> senaryolar/116-breath-holding-champions-countdown.json
 - [x] (deniz) Sea turtles eat stinging jellyfish without harm (çatışma; hayvan: turtle) -> senaryolar/118-sea-turtle-throat-spikes-jellyfish.json
-- [x] (deniz) Humpback whales trap fish in nets of bubbles (çatışma; hayvan: whale) -> senaryolar/119-humpback-whale-bubble-net-trap.json
+- [x] (deniz) Humpback whales trap fish in nets of bubbles (çatışma; hayvan: whale) -> senaryolar/119-humpback-whale-bubble-net-trap.json (iki denemede takıldı: 1. uzak plan ve tekneli insanlar, 2. son sahnede çerçeveli grafik/montaj; onaylanmadı, yedeği #122)
 - [x] (deniz) Gloomy octopuses throw silt and shells at each other in Jervis Bay (çatışma; tuhaf yaşam; hayvan: octopus) -> senaryolar/117-octopus-throws-silt-at-rivals.json (#115'in yedeği)
 - [x] (deniz) Clownfish survive anemone stings with a protective mucus coat (tuhaf yaşam; hayvan: clownfish) -> senaryolar/121-clownfish-anemone-sting-proof.json
 - [x] (kara) Tens of thousands of winter ticks drain a single moose ("ghost moose") (parazit; hayvan: moose) -> senaryolar/120-moose-winter-ticks-ghost-moose.json
 - [ ] (kara) Toxoplasma-infected hyena cubs walk closer to lions (parazit; çatışma; hayvan: hyena)
 - [ ] (kara) Burrowing owl chicks hiss like a rattlesnake to scare predators (çatışma; tuhaf yaşam; hayvan: owl)
-- [ ] (kara) Crocodiles shed tears while they eat (tuhaf yaşam; hayvan: crocodile)
+- [x] (kara) Crocodiles shed tears while they eat (tuhaf yaşam; hayvan: crocodile) -> senaryolar/122-crocodile-tears-while-eating.json (#119'un yedeği)
 - [ ] (deniz) Orcas flip sharks upside down to paralyze them before eating (çatışma; hayvan: orca)
 - [ ] (kara) Kingsnakes eat rattlesnakes and resist their venom (çatışma; hayvan: snake)
 - [ ] (deniz) Dolphins sleep with one half of the brain at a time (tuhaf yaşam; hayvan: dolphin)

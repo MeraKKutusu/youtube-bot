@@ -1,0 +1,107 @@
+{
+  "seri_no": 122,
+  "konu": "Crocodilians really shed tears while they eat (Shaner & Vliet 2007) (tuhaf yaşam; hayvan: crocodile) (#119'un yedeği)",
+  "hayvan": "crocodile",
+  "format": "tek_bilgi",
+  "mood": "mysterious",
+  "vurgu": {
+    "tr": "ŞAŞIRTICI!",
+    "en": "SURPRISING!"
+  },
+  "kanca_yazisi": {
+    "tr": "Timsah gerçekten ağlar mı?",
+    "en": "Do crocodiles really cry?"
+  },
+  "sabit_yorum": {
+    "tr": "Sence timsah gözyaşı deyimi değişmeli mi? 👇",
+    "en": "Should the saying 'crocodile tears' change? 👇"
+  },
+  "yayin": {
+    "en": {
+      "baslik": "Do crocodiles really cry while eating?",
+      "aciklama": "Do crocodiles really cry when they eat? In 2007, scientists watched caimans and alligators feed on land at Florida's St. Augustine Alligator Farm.",
+      "hashtagler": [
+        "#crocodile",
+        "#animalfacts",
+        "#wildlife",
+        "#shorts"
+      ]
+    },
+    "tr": {
+      "baslik": "Timsah gözyaşı gerçek mi? Yerken ağlıyor",
+      "aciklama": "Timsah gözyaşı gerçek mi, timsah yerken ağlar mı? 2007'de Florida'daki St. Augustine Timsah Çiftliği'nde kayman ve aligatorlar karada beslenirken izlendi.",
+      "hashtagler": [
+        "#timsah",
+        "#tuhafhayvanlar",
+        "#hayvanlar",
+        "#bilgi",
+        "#shorts"
+      ]
+    }
+  },
+  "kaynaklar": [
+    "https://archive.news.ufl.edu/articles/2007/10/researchers-no-faking-it-crocodile-tears-are-real.html",
+    "https://www.sciencedaily.com/releases/2007/10/071003151131.htm",
+    "https://bioone.org/doi/full/10.1641/B570711"
+  ],
+  "bolumler": [
+    {
+      "arama": "crocodile eye closeup",
+      "cumleler": [
+        {
+          "tr": "Bir timsah, avını yerken ağlıyor mu?",
+          "en": "Does a crocodile cry while it eats?"
+        },
+        {
+          "tr": "'Timsah gözyaşı', sahte üzüntü demek.",
+          "en": "'Crocodile tears' means fake sorrow."
+        }
+      ]
+    },
+    {
+      "arama": "crocodile open mouth",
+      "cumleler": [
+        {
+          "tr": "Söz, 1400'de yayımlanan bir gezi kitabından yayılmış olabilir.",
+          "en": "The phrase may come from a travel book published in 1400."
+        }
+      ]
+    },
+    {
+      "arama": "crocodile riverbank",
+      "cumleler": [
+        {
+          "tr": "2007'de Florida'da bu test edildi.",
+          "en": "In 2007, it was tested in Florida."
+        },
+        {
+          "tr": "Dört kayman ve üç aligator, karada beslendi.",
+          "en": "Four caimans and three alligators fed on land."
+        }
+      ]
+    },
+    {
+      "arama": "crocodile eating",
+      "gerilim": true,
+      "cumleler": [
+        {
+          "tr": "Yedi hayvanın beşinin gözleri yaşardı.",
+          "en": "Five of the seven teared up."
+        }
+      ]
+    },
+    {
+      "arama": "crocodile head closeup",
+      "cumleler": [
+        {
+          "tr": "Tıslarken sinüslerden geçen hava, gözyaşını göze itiyor olabilir.",
+          "en": "Air hissed through the sinuses may push tears into the eyes."
+        },
+        {
+          "tr": "Yani timsah, yerken gerçekten ağlıyor...",
+          "en": "So a crocodile really does cry while eating..."
+        }
+      ]
+    }
+  ]
+}
