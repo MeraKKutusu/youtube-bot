@@ -46,7 +46,7 @@
   ],
   "bolumler": [
     {
-      "arama": "humpback whale open mouth",
+      "arama": "humpback whale underwater closeup",
       "cumleler": [
         {
           "tr": "Otobüs boyunda bir kambur balina, köpükten bir tuzak kuruyor.",
@@ -83,7 +83,7 @@
       "gerilim": true
     },
     {
-      "arama": "humpback whale feeding",
+      "arama": "humpback whale underwater swimming",
       "cumleler": [
         {
           "tr": "Alaska'da ölçüldü: ağ, avı yaklaşık yedi kat sıkıştırıyor.",
@@ -105,5 +105,9 @@
       ],
       "gerilim": true
     }
+  ],
+  "haric": [
+    "pixabay-v-124502",
+    "pixabay-v-134093"
   ]
 }
