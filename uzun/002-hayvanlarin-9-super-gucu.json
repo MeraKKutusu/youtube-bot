@@ -66,11 +66,12 @@
   "bolumler": [
     {
       "bolum_adi": "Giriş",
-      "hayvan": "octopus",
+      "hayvan": "eagle",
       "arama": [
-        "octopus eye closeup",
-        "octopus closeup",
-        "octopus tentacles"
+        "eagle flying",
+        "eagle eye closeup",
+        "eagle soaring sky",
+        "eagle portrait"
       ],
       "cumleler": [
         "Bir hayvan, üç kalple yaşıyor.",
@@ -266,7 +267,11 @@
         "octopus closeup",
         "octopus swimming",
         "octopus reef",
-        "octopus crawling"
+        "octopus crawling",
+        "octopus camouflage",
+        "octopus tentacles",
+        "octopus sea floor",
+        "octopus underwater"
       ],
       "cumleler": [
         "İki numara: ahtapotun üç kalbi.",
@@ -326,6 +331,10 @@
     "pixabay-v-3587",
     "pixabay-v-41281",
     "pixabay-v-748",
-    "pixabay-v-80954"
+    "pixabay-v-80954",
+    "pixabay-v-152482",
+    "pixabay-f-7113989",
+    "pixabay-v-54258",
+    "pixabay-v-381013"
   ]
 }
