@@ -1,0 +1,325 @@
+{
+  "tarih": "2026-12-21",
+  "kota": 808,
+  "toplanan": 393,
+  "incelenen": 123,
+  "hayvanli": 29,
+  "konular": [
+    {
+      "hayvan": "Elephant",
+      "tur": "kara",
+      "izlenme": 10069647,
+      "video": 6,
+      "kanal": 6,
+      "durum": "kullanildi"
+    },
+    {
+      "hayvan": "Sea otter",
+      "tur": "deniz",
+      "izlenme": 2541764,
+      "video": 2,
+      "kanal": 2,
+      "durum": "kullanildi"
+    },
+    {
+      "hayvan": "Whale",
+      "tur": "deniz",
+      "izlenme": 1112841,
+      "video": 4,
+      "kanal": 4,
+      "durum": "kullanildi"
+    },
+    {
+      "hayvan": "Shark",
+      "tur": "deniz",
+      "izlenme": 537084,
+      "video": 4,
+      "kanal": 4,
+      "durum": "kullanildi"
+    },
+    {
+      "hayvan": "Sea cucumber",
+      "tur": "deniz",
+      "izlenme": 686591,
+      "video": 2,
+      "kanal": 2,
+      "durum": "tasindi"
+    }
+  ],
+  "kaliplar": [
+    {
+      "kalip": "unlem",
+      "ad": "Ünlem / büyük harf vurgusu",
+      "sablon": "Kısa ve tek kelimelik vurgu",
+      "oran": 0.24,
+      "kat": 1.52,
+      "video": 7
+    },
+    {
+      "kalip": "soru",
+      "ad": "Soruyla açılış",
+      "sablon": "Bu hayvan neden ...? / Sence ... ne yapar?",
+      "oran": 0.55,
+      "kat": 1.24,
+      "video": 16
+    },
+    {
+      "kalip": "bu_hayvan",
+      "ad": "'Bu hayvan...' ile gizemli tanıtım",
+      "sablon": "Bu hayvanın ... var.",
+      "oran": 0.17,
+      "kat": 0.76,
+      "video": 5
+    },
+    {
+      "kalip": "sayi",
+      "ad": "Sayıyla somutluk",
+      "sablon": "3 kalp, 1 ton, 400 yıl gibi tek ve net bir sayı",
+      "oran": 0.17,
+      "kat": 0.64,
+      "video": 5
+    },
+    {
+      "kalip": "sen",
+      "ad": "İzleyiciye doğrudan hitap",
+      "sablon": "Sen fark etmeden ... / Senin ... yapamayacağın şeyi ...",
+      "oran": 0.17,
+      "kat": 0.29,
+      "video": 5
+    }
+  ],
+  "en_cok": [
+    {
+      "baslik": "This is how wolves protect their entire pack. #wolves #wolvespack #wildlife #animalfacts #shorts",
+      "kanal": "Mindset  Mastery",
+      "izlenme": 4910673,
+      "tarih": "2026-11-28",
+      "hayvan": "Wolf",
+      "dil": "en"
+    },
+    {
+      "baslik": "How Elephants Drink Water! 🐘💦#shorts #facts",
+      "kanal": "Xara Shorts",
+      "izlenme": 4226743,
+      "tarih": "2026-12-07",
+      "hayvan": "Elephant",
+      "dil": "en"
+    },
+    {
+      "baslik": "This Animal Keeps the Same Stone for Years! Sea Otter's Secret",
+      "kanal": "Baseball Vault",
+      "izlenme": 2514392,
+      "tarih": "2026-12-01",
+      "hayvan": "Sea otter",
+      "dil": "en"
+    },
+    {
+      "baslik": "The Gorilla Who Rescued a Child…#shorts",
+      "kanal": "Arvind Kp09",
+      "izlenme": 1977661,
+      "tarih": "2026-12-14",
+      "hayvan": "Gorilla",
+      "dil": "en"
+    },
+    {
+      "baslik": "Samundar Mein Haathi Doobte Nahi! 😳 | Elephant Seal",
+      "kanal": "Venom Facts",
+      "izlenme": 1719117,
+      "tarih": "2026-12-14",
+      "hayvan": "Elephant",
+      "dil": "en"
+    },
+    {
+      "baslik": "How An Elephant Trunk Works 🤔​#shorts #elephant #animalfacts #wildlife #3danimation #tamilfacts",
+      "kanal": "PP INTERESTING FACTS",
+      "izlenme": 1242786,
+      "tarih": "2026-12-19",
+      "hayvan": "Elephant",
+      "dil": "en"
+    },
+    {
+      "baslik": "How Honey Badgers Survive Venom Strong Enough To Drop Elephants #shorts",
+      "kanal": "UltraMinds",
+      "izlenme": 1154083,
+      "tarih": "2026-11-24",
+      "hayvan": "Elephant",
+      "dil": "en"
+    },
+    {
+      "baslik": "How An Elephant Trunk Works 🤔#shorts #elephant #animalfacts #sciencefacts #wildlife #tamilfacts",
+      "kanal": "Ps Interesting Facts",
+      "izlenme": 989979,
+      "tarih": "2026-12-08",
+      "hayvan": "Elephant",
+      "dil": "en"
+    },
+    {
+      "baslik": "Why Blue Whales Can't Swallow Humans 💀",
+      "kanal": "Aman Rawat 🇮🇳",
+      "izlenme": 880032,
+      "tarih": "2026-12-17",
+      "hayvan": "Whale",
+      "dil": "en"
+    },
+    {
+      "baslik": "Jungle Ka Dabang Honey Badger 🦡#shorts #animalfacts #wildlife",
+      "kanal": "FactsbyKaran",
+      "izlenme": 848216,
+      "tarih": "2026-12-05",
+      "hayvan": "Honey badger",
+      "dil": "en"
+    },
+    {
+      "baslik": "You Won't Believe These Lion Facts! 😲 #shorts #lion #funny",
+      "kanal": "FACTS OF RASU",
+      "izlenme": 775634,
+      "tarih": "2026-12-07",
+      "hayvan": "Lion",
+      "dil": "en"
+    },
+    {
+      "baslik": "Why do tigers stop preying on wild animals? #shorts",
+      "kanal": "Mad About Facts-MAF",
+      "izlenme": 769761,
+      "tarih": "2026-12-13",
+      "hayvan": "Tiger",
+      "dil": "en"
+    },
+    {
+      "baslik": "The Funniest Baby Elephant Moments 🤣🐘 Part(4)",
+      "kanal": "Pawzory",
+      "izlenme": 736939,
+      "tarih": "2026-12-11",
+      "hayvan": "Elephant",
+      "dil": "en"
+    },
+    {
+      "baslik": "This Fish Lives Inside a Sea Cucumber (Pearlfish Explained).#shorts",
+      "kanal": "A Facts",
+      "izlenme": 646891,
+      "tarih": "2026-12-16",
+      "hayvan": "Sea cucumber",
+      "dil": "en"
+    },
+    {
+      "baslik": "30 Haathi Jitna Bhaari? Blue Whale Ke Facts 🐋 #Shorts",
+      "kanal": "GyanLab 2D",
+      "izlenme": 620713,
+      "tarih": "2026-11-23",
+      "hayvan": "Blue whale",
+      "dil": "en"
+    },
+    {
+      "baslik": "Why A Blue Whale Can't Swallow You 🐋😱#viral#usa#short#",
+      "kanal": "ZipStories",
+      "izlenme": 402494,
+      "tarih": "2026-12-15",
+      "hayvan": "Blue whale",
+      "dil": "en"
+    },
+    {
+      "baslik": "Teeth In The Wrong Place #shark",
+      "kanal": "NoWayNature",
+      "izlenme": 355082,
+      "tarih": "2026-12-13",
+      "hayvan": "Shark",
+      "dil": "en"
+    },
+    {
+      "baslik": "Swallowed Alive By A Whale For 40 Seconds  #facts #3danimation animation #sciencefacts",
+      "kanal": "The Still Lens",
+      "izlenme": 172489,
+      "tarih": "2026-12-17",
+      "hayvan": "Whale",
+      "dil": "en"
+    },
+    {
+      "baslik": "This Shark Eats Its Siblings Before Birth #didyouknow #curiosity #explained #animalfacts #shorts",
+      "kanal": "Mr Rabbit Knows",
+      "izlenme": 117205,
+      "tarih": "2026-12-13",
+      "hayvan": "Shark",
+      "dil": "en"
+    },
+    {
+      "baslik": "Dünyadaki TEK Tüysüz Devekuşu🦖 #shorts",
+      "kanal": "Meraklı Primat",
+      "izlenme": 70353,
+      "tarih": "2026-12-09",
+      "hayvan": "Ostrich",
+      "dil": "tr"
+    },
+    {
+      "baslik": "Bilim İnsanları Neden Okyanusa Timsah Attı? 🧪 #ilginç #bilim #shorts",
+      "kanal": "VAY CANINA!",
+      "izlenme": 47980,
+      "tarih": "2026-11-25",
+      "hayvan": "Crocodile",
+      "dil": "tr"
+    },
+    {
+      "baslik": "This Fish Lives Inside a Sea Cucumber's Butt 🐟",
+      "kanal": "Clue Capsule",
+      "izlenme": 39700,
+      "tarih": "2026-12-18",
+      "hayvan": "Sea cucumber",
+      "dil": "en"
+    },
+    {
+      "baslik": "Balina Ölünce Ne Olur? Deniz Canlıları Belgeseli",
+      "kanal": "Bilgi Ağacı",
+      "izlenme": 37223,
+      "tarih": "2026-12-02",
+      "hayvan": "Whale",
+      "dil": "tr"
+    },
+    {
+      "baslik": "🦈 Did You Know Sharks Can Replace Their Teeth Again and Again? 😱🔥 #Shorts",
+      "kanal": "sp_shorts_15",
+      "izlenme": 33203,
+      "tarih": "2026-12-15",
+      "hayvan": "Shark",
+      "dil": "en"
+    },
+    {
+      "baslik": "Even the Biggest Aquariums Can't Keep This Shark! #fish #animalfacts #shorts",
+      "kanal": "Mystique Gyaan",
+      "izlenme": 31594,
+      "tarih": "2026-12-14",
+      "hayvan": "Shark",
+      "dil": "en"
+    },
+    {
+      "baslik": "Orca vs Great White: Who Actually Wins? 🦈 #shorts",
+      "kanal": "Primalogy",
+      "izlenme": 27592,
+      "tarih": "2026-12-16",
+      "hayvan": "Great white shark",
+      "dil": "en"
+    },
+    {
+      "baslik": "5 Things You Didn't Know About Sea Otters 🤫🐾 #otters",
+      "kanal": "TIMEWALK DIARIES",
+      "izlenme": 27372,
+      "tarih": "2026-12-15",
+      "hayvan": "Sea otter",
+      "dil": "en"
+    },
+    {
+      "baslik": "Why This Octopus Turns Into A Deadly Sea Snake?! 🐙🐍 #shorts #animals #nature #facts",
+      "kanal": "The Why Farm",
+      "izlenme": 26074,
+      "tarih": "2026-12-18",
+      "hayvan": "Octopus",
+      "dil": "en"
+    },
+    {
+      "baslik": "What Happens If a Whale Swallows You WHOLE? 🐋 #shorts",
+      "kanal": "3D Hubba",
+      "izlenme": 23097,
+      "tarih": "2026-12-19",
+      "hayvan": "Whale",
+      "dil": "en"
+    }
+  ]
+}

@@ -5,6 +5,7 @@
 # Günlük görev yukarıdan aşağı sıradaki 2 işaretsiz konuyu alır.
 # İşaretsiz konu 5'in altına inince 10 yeni konu eklenir (~6 deniz, ~4 kara).
 
+- [ ] (deniz) Sea cucumber ejects its organs at attackers (çatışma) (stok yok: denenmedi; 'cucumber' etiketi sebze salatalık getirir)
 - [x] (kara) Wolf (trend 2026-11-30; özgün bir şaşırtıcı bilgi seç) -> senaryolar/025-wolves-hunt-sea-otters.json
 - [x] (kara) Horned lizard squirts blood from its eyes at coyotes (çatışma; arama ifadesi: "kan fışkırtan kertenkele") -> senaryolar/019-horned-lizard-blood-squirt.json
 - [x] (deniz) Sacculina barnacle turns crabs into zombie caretakers (parazit; hayvan: crab) -> senaryolar/020-sacculina-zombie-crab.json
@@ -47,7 +48,6 @@
 - [ ] (deniz) Anglerfish male fuses to female (stok yok)
 - [x] (kara) Rock python killed by swallowing a porcupine (çatışma) -> senaryolar/038-python-swallows-porcupine.json
 - [x] (deniz) Dolphins call each other by name -> senaryolar/039-dolphins-names-whistle.json (yedek; iki denemede akvaryum balığı ve boş deniz manzarası, onaylanmadı)
-- [ ] (deniz) Sea cucumber ejects its organs at attackers (çatışma) (stok yok: denenmedi; 'cucumber' etiketi sebze salatalık getirir)
 - [ ] (deniz) Boxer crab fights with anemone gloves (çatışma) (stok yok: denenmedi; çok nadir, 'crab' etiketi başka yengeç getirir)
 - [x] (deniz) Great white shark launches out of the water to ambush seals (çatışma; arama ifadesi: "büyük beyaz köpekbalığı") -> senaryolar/040-great-white-shark-seal-ambush.json (yedek; iki denemede maket ve çocuklu duvar resmi, büyük beyaz hiç gelmedi; onaylanmadı)
 - [x] (kara) Cape buffalo herds fight back and kill lions (çatışma) -> senaryolar/043-buffalo-charges-lion-pride.json (iki denemede bizon, ahırdaki inek, su mandası geldi; onaylanmadı)
