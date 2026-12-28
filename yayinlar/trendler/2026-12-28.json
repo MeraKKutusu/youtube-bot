@@ -1,0 +1,317 @@
+{
+  "tarih": "2026-12-28",
+  "kota": 808,
+  "toplanan": 392,
+  "incelenen": 115,
+  "hayvanli": 34,
+  "konular": [
+    {
+      "hayvan": "Elephant",
+      "tur": "kara",
+      "izlenme": 6774345,
+      "video": 3,
+      "kanal": 3,
+      "durum": "kullanildi"
+    },
+    {
+      "hayvan": "Shark",
+      "tur": "deniz",
+      "izlenme": 2518682,
+      "video": 7,
+      "kanal": 7,
+      "durum": "kullanildi"
+    },
+    {
+      "hayvan": "Whale",
+      "tur": "deniz",
+      "izlenme": 2497934,
+      "video": 7,
+      "kanal": 7,
+      "durum": "kullanildi"
+    },
+    {
+      "hayvan": "Lion",
+      "tur": "kara",
+      "izlenme": 3033636,
+      "video": 3,
+      "kanal": 3,
+      "durum": "kullanildi"
+    },
+    {
+      "hayvan": "Snake",
+      "tur": "kara",
+      "izlenme": 1425516,
+      "video": 2,
+      "kanal": 2,
+      "durum": "kullanildi"
+    }
+  ],
+  "kaliplar": [
+    {
+      "kalip": "soru",
+      "ad": "Soruyla açılış",
+      "sablon": "Bu hayvan neden ...? / Sence ... ne yapar?",
+      "oran": 0.56,
+      "kat": 1.23,
+      "video": 19
+    },
+    {
+      "kalip": "unlem",
+      "ad": "Ünlem / büyük harf vurgusu",
+      "sablon": "Kısa ve tek kelimelik vurgu",
+      "oran": 0.24,
+      "kat": 1.18,
+      "video": 8
+    },
+    {
+      "kalip": "sayi",
+      "ad": "Sayıyla somutluk",
+      "sablon": "3 kalp, 1 ton, 400 yıl gibi tek ve net bir sayı",
+      "oran": 0.21,
+      "kat": 0.77,
+      "video": 7
+    }
+  ],
+  "en_cok": [
+    {
+      "baslik": "This is how wolves protect their entire pack. #wolves #wolvespack #wildlife #animalfacts #shorts",
+      "kanal": "Mindset  Mastery",
+      "izlenme": 6151295,
+      "tarih": "2026-11-28",
+      "hayvan": "Wolf",
+      "dil": "en"
+    },
+    {
+      "baslik": "How Elephants Drink Water! 🐘💦#shorts #facts",
+      "kanal": "Xara Shorts",
+      "izlenme": 4240776,
+      "tarih": "2026-12-07",
+      "hayvan": "Elephant",
+      "dil": "en"
+    },
+    {
+      "baslik": "How An Elephant Trunk Works 🤔​#shorts #elephant #animalfacts #wildlife #3danimation #tamilfacts",
+      "kanal": "PP INTERESTING FACTS",
+      "izlenme": 1729506,
+      "tarih": "2026-12-19",
+      "hayvan": "Elephant",
+      "dil": "en"
+    },
+    {
+      "baslik": "Unbelievable Superpower of Sharks",
+      "kanal": "Facts' Mine",
+      "izlenme": 1325514,
+      "tarih": "2026-12-21",
+      "hayvan": "Shark",
+      "dil": "en"
+    },
+    {
+      "baslik": "You Won't Believe These Lion Facts! 😲 #shorts #lion #funny",
+      "kanal": "FACTS OF RASU",
+      "izlenme": 1274129,
+      "tarih": "2026-12-07",
+      "hayvan": "Lion",
+      "dil": "en"
+    },
+    {
+      "baslik": "Male Lions Get Rid of Other Lions’ Cubs 😳",
+      "kanal": "Racco3D",
+      "izlenme": 1179622,
+      "tarih": "2026-12-22",
+      "hayvan": "Lion",
+      "dil": "en"
+    },
+    {
+      "baslik": "Why Blue Whales Can't Swallow Humans 💀",
+      "kanal": "Aman Rawat 🇮🇳",
+      "izlenme": 931244,
+      "tarih": "2026-12-17",
+      "hayvan": "Whale",
+      "dil": "en"
+    },
+    {
+      "baslik": "The Bird That Outsmarts Snakes With a Secret Door#shorts #foryou",
+      "kanal": "NextGen Tech 67",
+      "izlenme": 904918,
+      "tarih": "2026-12-21",
+      "hayvan": "Snake",
+      "dil": "en"
+    },
+    {
+      "baslik": "The Funniest Baby Elephant Moments 🤣🐘 Part(4)",
+      "kanal": "Pawzory",
+      "izlenme": 804063,
+      "tarih": "2026-12-11",
+      "hayvan": "Elephant",
+      "dil": "en"
+    },
+    {
+      "baslik": "Why Whales Don't Swim Like Fish 🐋 #nature #facts",
+      "kanal": "Bee Curious",
+      "izlenme": 703871,
+      "tarih": "2026-12-21",
+      "hayvan": "Whale",
+      "dil": "en"
+    },
+    {
+      "baslik": "Swallowed Alive By A Whale For 40 Seconds  #facts #3danimation animation #sciencefacts",
+      "kanal": "The Still Lens",
+      "izlenme": 658059,
+      "tarih": "2026-12-17",
+      "hayvan": "Whale",
+      "dil": "en"
+    },
+    {
+      "baslik": "Why Lions Eat Grass & Deer Eat Meat?! #shorts #wildlife #sciencefacts #animalfacts #factsinhindi",
+      "kanal": "Factz Xtreme",
+      "izlenme": 579885,
+      "tarih": "2026-12-13",
+      "hayvan": "Lion",
+      "dil": "en"
+    },
+    {
+      "baslik": "How Fast Can a Snake Move & Run?  #shorts #snake #wildlife",
+      "kanal": "Factz Xtreme",
+      "izlenme": 520598,
+      "tarih": "2026-12-08",
+      "hayvan": "Snake",
+      "dil": "en"
+    },
+    {
+      "baslik": "Cut a Starfish in Half, It Becomes Two! ⭐🐟#shorts",
+      "kanal": "Nk ruhan ",
+      "izlenme": 342599,
+      "tarih": "2026-12-22",
+      "hayvan": "Starfish",
+      "dil": "en"
+    },
+    {
+      "baslik": "Shark Never Forget Him🦈❤️‍🩹 #shorts #shark #ocean #life",
+      "kanal": "Curiox Roy",
+      "izlenme": 319560,
+      "tarih": "2026-12-19",
+      "hayvan": "Shark",
+      "dil": "en"
+    },
+    {
+      "baslik": "How a Tiny Shark Leaves a Round Bite on a Whale",
+      "kanal": "Loop Studio",
+      "izlenme": 310726,
+      "tarih": "2026-12-22",
+      "hayvan": "Shark",
+      "dil": "en"
+    },
+    {
+      "baslik": "This Anglerfish's Mate Melts Into Her Body",
+      "kanal": "Algo Picks",
+      "izlenme": 297453,
+      "tarih": "2026-12-18",
+      "hayvan": "Anglerfish",
+      "dil": "en"
+    },
+    {
+      "baslik": "How an Octopus Escapes a Shark 🐙🦈 #shorts",
+      "kanal": "Momos Clips",
+      "izlenme": 245601,
+      "tarih": "2026-12-24",
+      "hayvan": "Octopus",
+      "dil": "en"
+    },
+    {
+      "baslik": "How Baby Sharks Grow Inside Their Mother",
+      "kanal": "Mowzo Guy",
+      "izlenme": 212971,
+      "tarih": "2026-12-21",
+      "hayvan": "Shark",
+      "dil": "en"
+    },
+    {
+      "baslik": "How Male Seahorses Give Birth to 1,500 Babies",
+      "kanal": "Axel Facts",
+      "izlenme": 193955,
+      "tarih": "2026-12-23",
+      "hayvan": "Seahorse",
+      "dil": "en"
+    },
+    {
+      "baslik": "3 Ocean Animals That Saved Humans From Sharks #shorts",
+      "kanal": "Field Oddities",
+      "izlenme": 175834,
+      "tarih": "2026-12-19",
+      "hayvan": "Shark",
+      "dil": "en"
+    },
+    {
+      "baslik": "🦀 How Does a Hermit Crab Change Its Shell? | Amazing Nature Facts in 3D #shorts #sciencefacts",
+      "kanal": "Helium Prep",
+      "izlenme": 163828,
+      "tarih": "2026-12-24",
+      "hayvan": "Crab",
+      "dil": "en"
+    },
+    {
+      "baslik": "Why Newborn Sea Otters Float Like Corks in Seaweed 🦦🌊 #shorts #wildlife",
+      "kanal": "Calm Wilds AI",
+      "izlenme": 130024,
+      "tarih": "2026-12-20",
+      "hayvan": "Sea otter",
+      "dil": "en"
+    },
+    {
+      "baslik": "How Cookiecutter Sharks Bite Whales 😨#shorts #shark #animalfacts #ocean #3danimation #tamilfacts",
+      "kanal": "MM INTERESTING FACTS",
+      "izlenme": 111538,
+      "tarih": "2026-12-21",
+      "hayvan": "Shark",
+      "dil": "en"
+    },
+    {
+      "baslik": "The Fish That Hides Inside a Sea Cucumber! 😱🐟 #Shorts",
+      "kanal": "Sharp AI\n\n",
+      "izlenme": 85975,
+      "tarih": "2026-12-23",
+      "hayvan": "Sea cucumber",
+      "dil": "en"
+    },
+    {
+      "baslik": "Dünyadaki TEK Tüysüz Devekuşu🦖 #shorts",
+      "kanal": "Meraklı Primat",
+      "izlenme": 79081,
+      "tarih": "2026-12-09",
+      "hayvan": "Ostrich",
+      "dil": "tr"
+    },
+    {
+      "baslik": "This Fish Chokes Sharks With Instant SLIME — Then Ties Itself In A Knot! 🐟🤢 #shorts",
+      "kanal": "Kens3D",
+      "izlenme": 62539,
+      "tarih": "2026-12-22",
+      "hayvan": "Shark",
+      "dil": "en"
+    },
+    {
+      "baslik": "How to Survive Being Swallowed by a Whale 🐋 #shorts",
+      "kanal": "Survive This",
+      "izlenme": 59952,
+      "tarih": "2026-12-07",
+      "hayvan": "Whale",
+      "dil": "en"
+    },
+    {
+      "baslik": "You Are the Giant Squid. This Is What Hunts You 🦑",
+      "kanal": "DeepSea Files",
+      "izlenme": 58511,
+      "tarih": "2026-12-21",
+      "hayvan": "Giant squid",
+      "dil": "en"
+    },
+    {
+      "baslik": "Whale Ki Awaaz Hazaaron KM Door Kaise Pahunchti Hai? 🐋 | Science Facts #shorts #shortsfeed #short",
+      "kanal": "Meanwhile Fact",
+      "izlenme": 56525,
+      "tarih": "2026-12-24",
+      "hayvan": "Whale",
+      "dil": "en"
+    }
+  ]
+}
